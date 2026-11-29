@@ -559,6 +559,39 @@
     }
    ],
    "practice_note": "DOJ Super Intelligence Task Force (announced Nov 5, 2026) — centralizes criminal and civil enforcement involving advanced AI under Associate AG Stanley Woodward and Associate Deputy AG Stephen Weiss; absorbs the January 2026 AI Litigation Task Force; develops guidance on prosecuting unlawful AI-related conduct and evaluating compliance measures; no new offense created, enforcement under existing statutes; FCA exposure where AI is used in government payment claims, cybersecurity certifications, or contract representations; EO 14434 sixty-day deadline for proposed legislative language on a federal definition of the term falls November 28, 2026"
+  },
+  {
+   "guid": "ep-acebacdf-9af2-48c2-9e0c-aebe1ca5430e",
+   "slug": "against-the-fraud-daily-sunday-november-29-2026-2026-11-29",
+   "title": "Against the Fraud Daily - Sunday, November 29, 2026",
+   "date": "2026-11-29",
+   "duration_secs": 869,
+   "hosts": [
+    "Alex",
+    "Jordan"
+   ],
+   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-acebacdf-9af2-48c2-9e0c-aebe1ca5430e.mp3",
+   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+   "transcript_path": "transcripts/2026-11-29-against-the-fraud-daily.md",
+   "notes_path": "episodes/2026-11-29.md",
+   "cases": [
+    {
+     "name": "Oklahoma Heart Hospital entities — $4.2M FCA settlement (announced Nov 24, 2026, W.D. Okla.): Aug 1, 2015–Jul 31, 2021, non-emergency outpatient percutaneous cardiac interventions and CT scans without contrast for May-Thurner Syndrome alleged not reasonable and necessary; billed to Medicare, Medicaid, TRICARE, VA; qui tam by former Oklahoma Heart Hospital South employee, government intervened; no admission of liability; allegations only",
+     "sources": [
+      "https://www.justice.gov/usao-wdok/pr/oklahoma-hospitals-and-physician-group-pay-42-million-settle-allegations-submitting",
+      "https://www.beckershospitalreview.com/legal-regulatory-issues/oklahoma-heart-hospital-settles-false-claims-case-for-4-2m/",
+      "https://www.goodsurance.com/news/2026-11-28-oklahoma-heart-hospital-cardiac-false-claims-settlement"
+     ]
+    },
+    {
+     "name": "Fundsz / CFTC Notice of Covered Action No. 2026-009 (posted Nov 24, 2026): award claims due Feb 22, 2027; default judgment Sept 15, 2026 (M.D. Fla.) ordered Brian Early and Alisha Ann Kingrey to pay $15,732,455 restitution + $15,752,455 civil penalty; consent orders July 30, 2026 for Estate of Rene Larralde and Juan Pablo Valcarce",
+     "sources": [
+      "https://www.cftc.gov/PressRoom/PressReleases/9305-26?combine=&field_press_release_types_value=All&field_release_number_value=9305-26&prtid=All&year=all",
+      "https://www.whistleblower.gov/notices/2026-009"
+     ]
+    }
+   ],
+   "practice_note": "Gose v. Native American Services Corp., 11th Cir. Nov 12, 2026 (No. 25-12009, per curiam) — summary reversal of M.D. Fla. dismissal of FCA qui tam claims on Appointments Clause grounds; Zafirov (Sept 1, 2026) controls; vacated and remanded for Take Care/Vesting Clause arguments; second appellate confirmation in three months that the Appointments Clause attack fails in the Eleventh Circuit"
   }
  ]
 }
