@@ -626,6 +626,49 @@
     }
    ],
    "practice_note": "DOJ Fraud Whistleblower Incentive Program (WHIP), announced Oct 20, 2026 \u2014 first whistleblower program paying awards at the charging stage: $10,000\u2013$30,000 per distinct tip, $25M Treasury funding, three-year pilot; covers federal health care offenses + fraud on USDA, Labor, HHS, HUD, Education, VA, War, SBA programs; 'meaningfully participated' participants excluded; compliance/audit personnel info generally not 'original' unless 120+ days since internal report; awards entirely discretionary; tips at america.gov/fraud; sequencing advice vs. qui tam (civil, 15\u201330% share, years-long)"
+  },
+  {
+   "guid": "ep-3659b81f-94a1-4f9d-b805-8a25119b3afa",
+   "slug": "against-the-fraud-daily-tuesday-december-1-2026-2026-12-01",
+   "title": "Against the Fraud Daily - Tuesday, December 1, 2026",
+   "date": "2026-12-01",
+   "duration_secs": 914,
+   "hosts": [
+    "Alex",
+    "Jordan"
+   ],
+   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-3659b81f-94a1-4f9d-b805-8a25119b3afa.mp3",
+   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+   "transcript_path": "transcripts/2026-12-01-against-the-fraud-daily.md",
+   "notes_path": "episodes/2026-12-01.md",
+   "cases": [
+    {
+     "name": "Karl Storz Endoscopy-America Inc. \u2014 $53M FCA settlement (announced Nov 30, 2026, DOJ OPA + USAO D.N.J.): alleged kickbacks to hospitals and health care providers 2014\u20132019 via Centers of Excellence program (free/heavily discounted equipment), no-cost loans/loaner equipment, meals and hospitality, support for providers' educational/charitable efforts, research grants to physicians; $46,350,538.76 to the United States, $6,649,461.24 to states; qui tam by Victoria Browning and Charissa Shalat, former KSEA compliance department employees (No. 2:20-08730, D.N.J.), $8,750,000 share (~16.5%); allegations only, no determination of liability",
+     "sources": [
+      "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+      "https://www.justice.gov/usao-nj/pr/medical-device-company-pay-53-million-resolve-false-claims-act-allegations-relating",
+      "https://www.counselhouse.org/news/karl-storz-u-s-unit-agrees-to-53m-settlement-over-alleged-device-kickbacks-and"
+     ]
+    },
+    {
+     "name": "Fifth Circuit concurrences in U.S. ex rel. Jackson v. Ventavia Research Group (Nov 13, 2026): Judges Willett and Elrod question whether the qui tam device violates Article II; four current Fifth Circuit judges have now publicly questioned qui tam constitutionality; Fifth Circuit still bound by Riley v. St. Luke's (2001 en banc); contrast Eleventh Circuit Zafirov (Sept 1, 2026) upholding qui tam and Gose summary reversal (Nov 12, 2026); possible circuit split and Supreme Court review",
+     "sources": [
+      "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
+      "https://www.jdsupra.com/legalnews/more-fifth-circuit-judges-question-the-2941022/",
+      "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o9vm/fifth-circuit-judges-signal-growing-appetite-to-revisit-constitutionality-of-fals/",
+      "https://doitforthecaselaw.com/decisions/eleventh-circuit-25-12009/"
+     ]
+    },
+    {
+     "name": "AI washing enforcement: SEC Enforcement Director David Woodcock (Oct 30, 2026 interviews with Reuters and Law360) signals continued scrutiny of corporate AI disclosures, both overstatements and omissions; template case Nate Inc. / Albert Saniger (SEC Litigation Release 26282, Apr 2025): raised over $42M claiming AI automated purchases, automation rate above 90% claimed vs. essentially zero percent alleged, contract workers manually completing orders; parallel DOJ criminal charges; company dissolved Jan 2023",
+     "sources": [
+      "https://www.debevoise.com/insights/publications/2026/11/sec-enforcement-director-signals-continued-scrutin",
+      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26282",
+      "https://www.sec.gov/files/preparing-quality-tcr.pdf"
+     ]
+    }
+   ],
+   "practice_note": "Fifth Circuit concurrences in U.S. ex rel. Jackson v. Ventavia Research Group (Nov 13, 2026) \u2014 Judges Willett and Elrod question whether the qui tam device violates Article II; four current Fifth Circuit judges have now publicly questioned qui tam constitutionality; panel did not decide the issue and the Fifth Circuit remains bound by Riley v. St. Luke's (2001 en banc); contrast Eleventh Circuit Zafirov (Sept 1, 2026) and Gose summary reversal (Nov 12, 2026); expect defendants to raise Article II challenges, brief Riley/Zafirov, and watch for a circuit split and Supreme Court review; Polansky dismissal power remains the law today"
   }
  ]
 }
