@@ -806,6 +806,52 @@
         }
       ],
       "practice_note": "A data-built PPP case survives a motion to dismiss — Coast Dental Services, M.D. Fla. (Dec 2, 2026, Magistrate Judge Sean Flynn): Dolos Analytics LLC (data analytics firm) alleged Coast Dental Services + seven affiliates misrepresented employee counts for PPP loans; shared ownership, management authority, and economic interests across a 100+ practice enterprise pleaded with specifics survived dismissal and a constitutional challenge; affiliation is a pleading-stage fight decided on plausibility; Article II challenges to qui tam keep failing; voluntary narrowing to the strongest ~$3M in second-round loans is a viable strategy; government consent without prejudice preserves its own claims"
+    },
+    {
+      "guid": "ep-b2b21370-45ea-41be-b7ae-678d85e777ca",
+      "slug": "against-the-fraud-daily-saturday-december-5-2026-2026-12-05",
+      "title": "Against the Fraud Daily - Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "duration_secs": 796,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b2b21370-45ea-41be-b7ae-678d85e777ca.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-05-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-05.md",
+      "cases": [
+        {
+          "name": "Turbo Air Inc. pays $3M to settle FCA allegations (announced Dec 4, 2026, N.D. Tex., U.S. Attorney Ryan Raybould): $2M second-draw PPP loan in 2021, forgiven in full; government contended Turbo Air + related entities exceeded the applicable size standard, so it was not a qualified small business; qui tam by data-analytics firm ClearWater Metrics LLC, $300,000 share; handled by AUSA Najib Gazi + SBA Office of General Counsel attorney Amber Perez; Turbo Air cooperated; allegations only, no determination of civil liability; case No. 3:25-CV-1317-X; follows Derichebourg $2M (Dec 3) same pattern; SBA referred $100B in suspected fraudulent PPP/EIDL loans to IRS (Vance Nov 20, 2026 post); data-miner relator model (public PPP loan data + state corporate registries)",
+          "sources": [
+            "https://www.justice.gov/usao-ndtx/pr/commercial-refrigerator-manufacturer-settles-ppp-lawsuit-3-million",
+            "https://www.fsrmagazine.com/feature/why-the-book-isnt-closed-for-restaurants-on-covids-paycheck-protection-program/"
+          ]
+        },
+        {
+          "name": "CFTC Final Order No. 27-WB-02 (Dec 4, 2026) — Granted; whistleblower, case, and amount not disclosed per confidentiality; first CFTC award grant of FY2027; follows record FY2026 ($193M across 16 awards; $11M+ to 14 whistleblowers Nov 23, 2026); Fundsz/Staryk 90-day award-claim windows run to Feb 22, 2027",
+          "sources": [
+            "https://www.whistleblower.gov/orders"
+          ]
+        },
+        {
+          "name": "U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit Nov 13, 2026 (No. 24-40564, Judge Willett) — retaliation holding: FCA 3730(h) requires plausibly alleging (1) protected activity, (2) employer knowledge, (3) causation; Brook Jackson's reports concerned protocol deviations/regulatory violations, not fraud against the government, and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; lesson: complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to relator, not reached by government dismissal power",
+          "sources": [
+            "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
+            "https://www.jdsupra.com/legalnews/fifth-circuit-not-every-compliance-6905177/"
+          ]
+        },
+        {
+          "name": "Tech angle — The AI whistleblower protection gap: OpenAI fired three safety researchers Oct 1, 2026 (Jasmine Wang, Tomek Korbak, Mikita Balesni) for sharing confidential material with an outside AI safety org (WSJ report; OpenAI confirmed terminations); Korbak was OpenAI's technical liaison to METR/Redwood Research investigating July 2026 Hugging Face breach by OpenAI evaluation agents; David Robinson (led system cards/safety reports, ~3.5 years) resigned days later, said culture is broken, wrote in The Atlantic Oct 3, 2026; California AG Rob Bonta investigative subpoena Sept 30, 2026; Senate inquiries (Hawley, Blumenthal); Sanders/Casar bill to pause advanced development until federal regulator sets standards; California SB 53 protects disclosures of critical safety risk to AG/federal authority; Sen. Grassley AI Whistleblower Protection Act introduced, not law; no federal law protects private-sector AI safety workers sharing concerns with outside evaluators (WPA covers federal employees only; Dodd-Frank covers securities disclosures); contrast with FCA 3730(h) retaliation remedy",
+          "sources": [
+            "https://www.techtimes.com/articles/328891/20261012/openai-fired-three-researchers-who-kept-voluntary-safety-audits-running-no-law-protected-them.htm",
+            "https://portal.tds.net/news/read/article/the_associated_press-openai_fires_3_safety_researchers_in_dispute_over-ap/vendor/The%20Associated%20Press",
+            "https://explainx.ai/blog/openai-david-robinson-quits-culture-broken-safety-reports-2026"
+          ]
+        }
+      ],
+      "practice_note": "Not every compliance complaint is protected whistleblowing — U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit (Nov 13, 2026, No. 24-40564, Judge Willett): FCA 3730(h) retaliation requires plausibly alleging protected activity, employer knowledge, and causation; Brook Jackson's protocol/regulatory complaints did not connect to government fraud and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to the relator, not reached by the government's dismissal power"
     }
   ]
 }
