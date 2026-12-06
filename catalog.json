@@ -852,6 +852,65 @@
         }
       ],
       "practice_note": "Not every compliance complaint is protected whistleblowing — U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit (Nov 13, 2026, No. 24-40564, Judge Willett): FCA 3730(h) retaliation requires plausibly alleging protected activity, employer knowledge, and causation; Brook Jackson's protocol/regulatory complaints did not connect to government fraud and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to the relator, not reached by the government's dismissal power"
+    },
+    {
+      "guid": "ep-dd149830-a900-43d6-aa2c-4b6e672ed121",
+      "slug": "against-the-fraud-daily-sunday-december-6-2026-2026-12-06",
+      "title": "Against the Fraud Daily - Sunday, December 6, 2026",
+      "date": "2026-12-06",
+      "duration_secs": 830,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-dd149830-a900-43d6-aa2c-4b6e672ed121.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-06-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-06.md",
+      "cases": [
+        {
+          "name": "SEC v. Freedom Holding Corp. and CEO Timur Turlov (civil fraud charges filed Dec 4, 2026, S.D.N.Y. No. 26-CV-10652, Litigation Release No. 26699) — since at least 2019, Freedom allegedly misled investors about its overseas brokerage business, claiming access to U.S. IPO shares (including Airbnb) it never obtained; never obtained a single IPO share of the 264 it claimed; failed to execute trades for millions of IPO shares and billions of other U.S. shares; listed nonexistent securities on customer statements, charged commissions, improperly recognized hundreds of millions in commission revenue; failed to record liabilities; value of U.S. shares owed to customers rose from ~$400M in 2020 to almost $4B in 2026; SEC seeks injunctions, disgorgement with prejudgment interest, civil penalties, officer-and-director bar against Turlov; Turlov also charged with misleading auditors; Freedom denies allegations, says no customer or investor suffered harm; shares fell ~25% Dec 4, wiping out ~$2.8B market value; Turlov elected FIDE president Sept 2026 (110-85 over Wadim Rosenstein); Hindenburg Research Aug 15, 2023 report flagged fake revenue and non-execution of trades (former executive quote); board-commissioned external review (Morgan Lewis + Forensic Risk Alliance, Jan 25, 2024) found allegations not supported by evidence; SEC questioning since 2021; Wells notice March 2026; 65-page complaint; civil charges only, no court ruling",
+          "sources": [
+            "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+            "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04",
+            "http://www.fool.com/investing/2026/12/05/freedom-holding-stock-just-crashed-25-after-an-sec-lawsuit-here-s-what-shareholders-need-to-know/",
+            "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
+            "https://www.sec.gov/Archives/edgar/data/924805/000092480524000010/ex991frhc-externalreviewpr.htm"
+          ]
+        },
+        {
+          "name": "Galata Chemicals LLC (subsidiary of Artek Surfin Chemicals Ltd.) agrees to pay $2,902,879 to resolve FCA allegations (announced Dec 4, 2026, USAO D.N.J.) — Feb 2021 PPP loan of $1,999,900, certified no more than 300 employees, but counting foreign affiliates headcount exceeded 300; loan forgiven principal + interest; relator K3 Analytics LLC (data analytics firm) receives ~$290,287 (10%); case U.S. ex rel. K3 Analytics LLC v. Galata Chemicals LLC (D.N.J.); allegations only, no determination of liability; Galata cooperated; third PPP settlement in three days after Derichebourg (Dec 3) and Turbo Air (Dec 4)",
+          "sources": [
+            "https://courtscast.com/us-galata-chemicals-ppp-false-claims-settlement/",
+            "https://wisevoter.com/world/us/nj/2026/12/04/galata-chemicals-settles-ppp-loan-false-claims-case",
+            "https://courtpls.com/"
+          ]
+        },
+        {
+          "name": "Operation Ghostbusters — DOJ Fraud Section and FBI with Kenyan authorities arrested five suspects in Kenya in a 'ghost student' scheme that stole $1.8M in federal student aid through fraudulent applications using stolen identities; sixth suspect sought; student aid fraud is a WHIP priority area",
+          "sources": [
+            "https://courtpls.com/"
+          ]
+        },
+        {
+          "name": "CFTC final rule approved Sept 11, 2026 (Release No. 9297-26, Rule 165.9(d)) — 30% presumption for whistleblower awards of $5M or less, subject to Commission discretion and regulatory factors, modeled on SEC Rule 21F-6(c), effective 30 days after Federal Register publication; context: FY2026 record $193M across 16 awards, 1,695 tips/complaints/referrals, 107 award applications, first FY2027 grant Dec 4 (Final Order No. 27-WB-02); presumption governs amount, not eligibility — Kitchen/Jennions original-source denials (D.C. Cir. June 5, 2026) still apply",
+          "sources": [
+            "https://www.cftc.gov/PressRoom/PressReleases/9297-26",
+            "https://www.jdsupra.com/legalnews/the-desk-december-edition-9055932/",
+            "https://www.whistleblowerllc.com/sec-cftc-whistleblower-awards-2026/",
+            "https://thewellermengroup.com/cftc-denies-whistleblower-payout-as-dc-circuit-narrows-original-source-rule/"
+          ]
+        },
+        {
+          "name": "Tech angle — How a phantom-share fraud gets found and proved: short-seller forensic research (Hindenburg 2023, former executive, Belize IPO pipeline) plus regulatory trade reconciliation: customer statements vs. exchange executions, clearing and custody records; commission revenue vs. trades actually executed; running liability ledger ($400M to $4B); lesson that a company-commissioned external review clearing the company (Jan 2024) is not a regulatory finding; SEC whistleblower program pays 10-30%",
+          "sources": [
+            "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+            "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04",
+            "https://www.sec.gov/Archives/edgar/data/924805/000092480524000010/ex991frhc-externalreviewpr.htm"
+          ]
+        }
+      ],
+      "practice_note": "CFTC 30% presumption for smaller whistleblower awards — final rule approved Sept 11, 2026 (Release No. 9297-26, Rule 165.9(d)): presumption of a 30% award when the maximum possible award is $5M or less, subject to Commission discretion and regulatory factors, modeled on SEC Rule 21F-6(c); context is a record FY2026 ($193M across 16 awards, 1,695 tips, 107 applications) and the first FY2027 grant Dec 4; the presumption governs amount, not eligibility — Kitchen/Jennions original-source denials (D.C. Cir. June 5, 2026) still apply; for the biggest cases the Commission still weighs the usual factors"
     }
   ]
 }
