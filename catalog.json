@@ -950,6 +950,34 @@
     }
    ],
    "practice_note": "Sen. Grassley Nov 24, 2026 letter challenging DOJ September 2026 policy to consider/revisit dismissal of declined qui tam cases, citing Crescent Dunes ($275M Treasury grant allegation; DOJ declined June 2023, moved to dismiss Nov 2024, granted July 2025 without merits ruling, appeal pending); post-declination dismissal historically <0.3% of nearly 5,000 cases 2020\u20132025; DOJ response due Dec 8, 2026"
+  },
+  {
+   "guid": "ep-3ca62467-2aa0-41d4-b298-6b79e8bf59bf",
+   "slug": "against-the-fraud-daily-tuesday-december-8-2026-2026-12-08",
+   "title": "Against the Fraud Daily - Tuesday, December 8, 2026",
+   "date": "2026-12-08",
+   "duration_secs": 741,
+   "hosts": [
+    "Alex",
+    "Jordan"
+   ],
+   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-3ca62467-2aa0-41d4-b298-6b79e8bf59bf.mp3",
+   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+   "transcript_path": "transcripts/2026-12-08-against-the-fraud-daily.md",
+   "notes_path": "episodes/2026-12-08.md",
+   "cases": [
+    {
+     "name": "31 foreign nationals indicted in alleged ACA enrollment fraud scheme (W.D. Mo., announced Dec 7, 2026)",
+     "amount": "~$730M Treasury premium payments; at least $9M alleged commissions",
+     "source": "https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme"
+    },
+    {
+     "name": "Rhythm Management Group / Rhonda Bray FCA settlement with factual admissions (S.D.N.Y., announced Dec 7, 2026)",
+     "amount": "$7.5M plus interest",
+     "source": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-75-million-settlement-diagnostic-testing-facility-and-its-former"
+    }
+   ],
+   "practice_note": "Rhythm Management Group $7.5M FCA settlement with extensive factual admissions \u2014 remote cardiac monitoring claims listed a frequently empty Brooklyn office as place of service (Feb 2017\u2013Apr 2021), New York rate about five times Maryland/D.C.; a real service can carry a false payment-condition field, and admissions change follow-on risk"
   }
  ]
 }
