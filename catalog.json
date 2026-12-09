@@ -1,983 +1,1012 @@
 {
- "show": "Against the Fraud Daily",
- "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
- "episodes": [
-  {
-   "guid": "ep-df92d4c5-ba77-48ce-8fdc-d702e458529a",
-   "slug": "against-the-fraud-daily-monday-november-9-2026-2026-11-09",
-   "title": "Against the Fraud Daily - Monday, November 9, 2026",
-   "date": "2026-11-09",
-   "duration_secs": 349,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-df92d4c5-ba77-48ce-8fdc-d702e458529a.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-09-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-09.md",
-   "cases": [
+  "show": "Against the Fraud Daily",
+  "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+  "episodes": [
     {
-     "name": "ILC Dover / ILC Astrospace",
-     "amount": "$13M",
-     "relator": "Philip Root",
-     "source": "https://www.justice.gov/opa/pr/defense-and-aerospace-contractors-ilc-dover-and-ilc-astrospace-agree-pay-13m-resolve"
+      "guid": "ep-df92d4c5-ba77-48ce-8fdc-d702e458529a",
+      "slug": "against-the-fraud-daily-monday-november-9-2026-2026-11-09",
+      "title": "Against the Fraud Daily - Monday, November 9, 2026",
+      "date": "2026-11-09",
+      "duration_secs": 349,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-df92d4c5-ba77-48ce-8fdc-d702e458529a.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-09-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-09.md",
+      "cases": [
+        {
+          "name": "ILC Dover / ILC Astrospace",
+          "amount": "$13M",
+          "relator": "Philip Root",
+          "source": "https://www.justice.gov/opa/pr/defense-and-aerospace-contractors-ilc-dover-and-ilc-astrospace-agree-pay-13m-resolve"
+        },
+        {
+          "name": "Lockheed Martin",
+          "amount": "~$29.5M",
+          "relator": "Tim Booher",
+          "source": "https://www.justice.gov/usao-ndtx/pr/lockheed-martin-agrees-pay-295m-resolve-alleged-employment-discrimination-violations"
+        }
+      ],
+      "practice_note": "CMMC Phase II non-deadline (Nov 10, 2026); Phase I / DFARS 252.204-7012 / NIST 800-171 still in force",
+      "pilot": true
     },
     {
-     "name": "Lockheed Martin",
-     "amount": "~$29.5M",
-     "relator": "Tim Booher",
-     "source": "https://www.justice.gov/usao-ndtx/pr/lockheed-martin-agrees-pay-295m-resolve-alleged-employment-discrimination-violations"
+      "guid": "ep-85c74da8-5596-44c3-a0fa-6cadfe939825",
+      "slug": "against-the-fraud-daily-tuesday-november-10-2026-2026-11-10",
+      "title": "Against the Fraud Daily - Tuesday, November 10, 2026",
+      "date": "2026-11-10",
+      "duration_secs": 486,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-85c74da8-5596-44c3-a0fa-6cadfe939825.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-10-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-10.md",
+      "cases": [
+        {
+          "name": "Lab Genomics LLC / Leena Dalal",
+          "amount": "$1.25M",
+          "relator": "Sunil Wadhwa and Ken Newton",
+          "source": "https://www.justice.gov/usao-edca/pr/california-laboratory-and-its-owner-pay-125m-settle-allegations-kickbacks-marketers"
+        },
+        {
+          "name": "Quest Diagnostics",
+          "amount": "$13,014,576 plus interest",
+          "relator": "Gerard Abate, Lori Anderson, Douglas S. Rabin",
+          "source": "https://oig.hhs.gov/fraud/enforcement/quest-diagnostics-inc-pays-over-13-million-to-settle-allegations-of-providing-illegal-kickbacks-to-doctors-and-health-care-executives/"
+        }
+      ],
+      "practice_note": "Eleventh Circuit, United States ex rel. Zafirov v. Florida Medical Associates (Sep 1, 2026): qui tam provisions survive Appointments Clause challenge; Take Care and Vesting Clause challenges remanded"
+    },
+    {
+      "guid": "ep-875e437a-ac79-4d38-a480-2f878d19e4ca",
+      "slug": "against-the-fraud-daily-wednesday-november-11-2026-2026-11-11",
+      "title": "Against the Fraud Daily - Wednesday, November 11, 2026",
+      "date": "2026-11-11",
+      "duration_secs": 471,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-875e437a-ac79-4d38-a480-2f878d19e4ca.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-11-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-11.md",
+      "cases": [
+        {
+          "name": "Premier Medical Group, P.C.",
+          "amount": "$2.8M",
+          "source": "https://www.justice.gov/usao-mdtn/pr/premier-medical-group-agrees-pay-28-million-resolve-false-claims-act-allegations-0"
+        }
+      ],
+      "practice_note": "DOJ/HHS Healthcare FCA Self-Disclosure Pilot Program (announced Oct 22, 2026): 1.25-1.6x base repayment, no admissions, no CIA, submissions due Apr 22, 2027; DOJ Civil Division head Brett Shumate resigned Nov 9, 2026"
+    },
+    {
+      "guid": "ep-c72f99b6-75f1-472c-8265-1aa0c9f2e61d",
+      "slug": "against-the-fraud-daily-thursday-november-12-2026-2026-11-12",
+      "title": "Against the Fraud Daily - Thursday, November 12, 2026",
+      "date": "2026-11-12",
+      "duration_secs": 523,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-c72f99b6-75f1-472c-8265-1aa0c9f2e61d.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-12-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-12.md",
+      "cases": [
+        {
+          "name": "Dana-Farber Cancer Institute",
+          "amount": "$15M",
+          "relator": "Sholto David",
+          "source": "https://www.justice.gov/usao-ma/media/1421001/dl"
+        }
+      ],
+      "practice_note": "M.D. Fla., U.S. ex rel. 3DQA LLC v. Theken Companies (2026): nine-figure qui tam dismissed with prejudice on first-to-file; FCA anti-retaliation provision does not cover post-employment conduct"
+    },
+    {
+      "guid": "ep-d4c8d617-359a-4cf2-a08e-d80ef9c1fb4f",
+      "slug": "against-the-fraud-daily-friday-november-13-2026-2026-11-13",
+      "title": "Against the Fraud Daily - Friday, November 13, 2026",
+      "date": "2026-11-13",
+      "duration_secs": 623,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-d4c8d617-359a-4cf2-a08e-d80ef9c1fb4f.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-13-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-13.md",
+      "cases": [
+        {
+          "name": "Clarksville Pain Institute / Pain Institute of Nashville",
+          "amount": "$1.5M",
+          "relator": "Krista Nicholson",
+          "source": "https://www.justice.gov/usao-mdtn/pr/clarksville-pain-management-clinic-and-managers-agree-pay-15-million-resolve-false"
+        }
+      ],
+      "practice_note": "Deloitte $21.5M Civil Rights Fraud Initiative settlement (Aug 25, 2026): organizational relator American Alliance for Equal Rights received $4.3M (20%); separate Florida and Indiana settlements $1.2M each; cooperation credit under DOJ guidelines"
+    },
+    {
+      "guid": "ep-ab4ee7f9-6def-4236-9850-80fd26ae1277",
+      "slug": "against-the-fraud-daily-saturday-november-14-2026-2026-11-14",
+      "title": "Against the Fraud Daily - Saturday, November 14, 2026",
+      "date": "2026-11-14",
+      "duration_secs": 627,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-ab4ee7f9-6def-4236-9850-80fd26ae1277.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-14-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-14.md",
+      "cases": [
+        {
+          "name": "Johnson Controls Inc. / Johnson Controls Fire Protection LP / Johnson Controls Security Solutions LLC",
+          "amount": "$5M",
+          "relator": "Kelly Vance and David Thomas",
+          "source": "https://www.justice.gov/opa/pr/hvac-supplier-johnson-controls-inc-and-two-subsidiaries-agree-pay-5-million-settle"
+        }
+      ],
+      "practice_note": "Fifth Circuit affirmed dismissal of Brook Jackson v. Ventavia Research Group / Pfizer / Icon qui tam (Nov 13, 2026, Judge Willett), applying Polansky v. Executive Health Resources (2023); government declined intervention Jan 2022, later moved to intervene to dismiss; lesson: DOJ dismissal latitude is wide, late-intervention fight is uphill, build the retaliation record early"
+    },
+    {
+      "guid": "ep-56c92b16-3428-438c-bd7b-48f8e7eba814",
+      "slug": "against-the-fraud-daily-sunday-november-15-2026-2026-11-15",
+      "title": "Against the Fraud Daily - Sunday, November 15, 2026",
+      "date": "2026-11-15",
+      "duration_secs": 536,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-56c92b16-3428-438c-bd7b-48f8e7eba814.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-15-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-15.md",
+      "cases": [
+        {
+          "name": "Michael Bacon (former Wells Fargo chief security officer) v. SEC",
+          "amount": "$179.5M preliminary award cut to $54.5M",
+          "relator": "Michael Bacon",
+          "source": "https://www.whistleblow.co/news/wells-fargo-whistleblower-sec-award-3rd-circuit/"
+        }
+      ],
+      "practice_note": "Smith v. U.S. Department of Housing and Urban Development (D. Guam Oct. 29, 2026): Jarkesy applied to the Administrative False Claims Act, $735,372 HUD award vacated on Seventh Amendment jury-trial grounds; single district court decision, not nationwide; FY2025 NDAA raised AFCA per-claim cap from $150K to $1M"
+    },
+    {
+      "guid": "ep-4cdd7b89-ad7a-411e-bd27-33defcf0a2a2",
+      "slug": "against-the-fraud-daily-monday-november-16-2026-2026-11-16",
+      "title": "Against the Fraud Daily - Monday, November 16, 2026",
+      "date": "2026-11-16",
+      "duration_secs": 600,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-4cdd7b89-ad7a-411e-bd27-33defcf0a2a2.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-16-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-16.md",
+      "cases": [
+        {
+          "name": "SEC fiscal 2026 enforcement results",
+          "amount": "$158M+ awarded to 65 whistleblowers; $731M returned to harmed investors",
+          "relator": null,
+          "source": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026"
+        },
+        {
+          "name": "Interstate Group Holdings (Defense Personal Property Program survey scores)",
+          "amount": "$325,000",
+          "relator": null,
+          "source": "https://www.justice.gov/usao-sdil/pr/moving-company-agrees-settle-allegations-providing-payments-and-gifts-military-members"
+        }
+      ],
+      "practice_note": "CFTC final rule (effective Oct 16, 2026) creates a 30% presumption for whistleblower awards of $5M or less (~82% of meritorious awards expected to qualify); caution from Estate of Jennions v. CFTC (D.C. Cir. July 28, 2026) \u2014 award denial upheld where a media article, not the tip, prompted the investigation"
+    },
+    {
+      "guid": "ep-40a89f47-98ea-46b3-8230-6ec0cf81b1db",
+      "slug": "against-the-fraud-daily-tuesday-november-17-2026-2026-11-17",
+      "title": "Against the Fraud Daily - Tuesday, November 17, 2026",
+      "date": "2026-11-17",
+      "duration_secs": 538,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-40a89f47-98ea-46b3-8230-6ec0cf81b1db.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-17-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-17.md",
+      "cases": [
+        {
+          "name": "Firewater Investigations / Lancaster Services / Manhattan Legacy Services (PPP double-dip)",
+          "amount": "$1,005,186 combined",
+          "relator": null,
+          "source": "https://www.justice.gov/usao-edtn/pr/three-government-contractors-pay-more-1-million-following-improper-use-ppp-loans"
+        }
+      ],
+      "practice_note": "Eleventh Circuit, Brent Berry v. Native American Services Corp. (Nov 12, 2026): summary reversal of Appointments Clause dismissal under Zafirov; Take Care and Vesting Clause arguments remanded; five circuits have now rejected Appointments Clause challenges to qui tam"
+    },
+    {
+      "guid": "ep-f151354f-ccd2-40f5-9a6e-8839ae119a33",
+      "slug": "against-the-fraud-daily-wednesday-november-18-2026-2026-11-18",
+      "title": "Against the Fraud Daily - Wednesday, November 18, 2026",
+      "date": "2026-11-18",
+      "duration_secs": 643,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-f151354f-ccd2-40f5-9a6e-8839ae119a33.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-18-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-18.md",
+      "cases": [
+        {
+          "name": "InnovAge Holding Corp. (PACE senior care)",
+          "amount": "$36,000,000",
+          "relator": "Monita Poudyal and Karen Lapcewich ($4.5M share)",
+          "source": "https://www.justice.gov/usao-co/pr/pace-organization-innovage-agrees-pay-36m-resolve-false-claims-act-allegations-failing"
+        }
+      ],
+      "practice_note": "Capitated-payment FCA theory: the false claim is the fixed monthly PACE payment collected while care was not delivered; no corporate integrity agreement mentioned in the announcement; two relators/two suits resolved as one coordinated settlement with a single combined share"
+    },
+    {
+      "guid": "ep-9209e79a-f2d5-4b31-ad22-16b1359b75af",
+      "slug": "against-the-fraud-daily-thursday-november-19-2026-2026-11-19",
+      "title": "Against the Fraud Daily - Thursday, November 19, 2026",
+      "date": "2026-11-19",
+      "duration_secs": 590,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-9209e79a-f2d5-4b31-ad22-16b1359b75af.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-19-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-19.md",
+      "cases": [
+        {
+          "name": "Anthony \"Andy\" Sanborn / Win Win Win LLC d/b/a Concord Casino (EIDL pandemic relief misuse)",
+          "amount": "$510,454.44",
+          "relator": "No qui tam relator; government investigation (FBI, IRS-CI, U.S. Postal Inspection Service)",
+          "source": "https://www.justice.gov/usao-nh/pr/andy-sanborn-pays-more-500000-resolve-false-claims-act-allegations-related-misuse"
+        }
+      ],
+      "practice_note": "SEC Office of the Whistleblower FY2026 annual report: 29 awards reduced for unreasonable delay in reporting; 140 denials; Foot Locker $148,000 Rule 21F-17(a) penalty for separation agreements purporting to waive whistleblower award rights; 30% award presumption under Rule 21F-6(c) when maximum award is $5M or less"
+    },
+    {
+      "guid": "ep-6ebfaae8-7464-4003-8cda-db2b6884e7ac",
+      "slug": "against-the-fraud-daily-friday-november-20-2026-2026-11-20",
+      "title": "Against the Fraud Daily - Friday, November 20, 2026",
+      "date": "2026-11-20",
+      "duration_secs": 572,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-6ebfaae8-7464-4003-8cda-db2b6884e7ac.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-20-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-20.md",
+      "cases": [
+        {
+          "name": "Ruby Scott / Delta Home Health Care LLC (Medicare fraud fueled by illegal kickbacks)",
+          "amount": "$1,652,130.67 restitution",
+          "relator": "No qui tam relator; criminal prosecution (jury conviction May 2026, E.D. Mich.)",
+          "source": "https://www.justice.gov/opa/pr/michigan-home-health-care-agency-owner-sentenced-4-years-prison-16m-medicare-fraud-scheme"
+        }
+      ],
+      "practice_note": "Regeneron / Eylea causation: Nov 19, 2026 D. Mass. ruling that DOJ need not prove 'but-for' causation for the false-certification theory; Judge Saylor's but-for ruling for the AKS 'resulting from' theory affirmed by the First Circuit Feb 18, 2026 (joining Sixth and Eighth Circuits; Third Circuit requires only a 'link'); Judge Gorton's opposite conclusion in Teva; plead both theories"
+    },
+    {
+      "guid": "ep-e8c5cd3f-bd53-4b76-a88a-f732d1a22810",
+      "slug": "against-the-fraud-daily-saturday-november-21-2026-2026-11-21",
+      "title": "Against the Fraud Daily - Saturday, November 21, 2026",
+      "date": "2026-11-21",
+      "duration_secs": 674,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-e8c5cd3f-bd53-4b76-a88a-f732d1a22810.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-21-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-21.md",
+      "cases": [
+        {
+          "name": "Honeywell Aerospace Inc. ($2,042,518 cyber-FCA settlement; now a securities class action in D. Ariz., lead plaintiff deadline Nov 23, 2026)",
+          "amount": "$2,042,518 settlement",
+          "relator": "Rachel Tenney, former Honeywell IT employee; $375,823 share (qui tam No. 3:22-cv-129, W.D.N.C.)",
+          "source": "https://www.justice.gov/usao-wdnc/pr/honeywell-aerospace-inc-agrees-pay-over-2m-settle-false-claims-act-allegations-failing"
+        }
+      ],
+      "practice_note": "DOJ Justice Manual revisions Sept 18, 2026: Section 1-19.000 limits guidance-only FCA enforcement (enforcement must rest on legal requirements; guidance still usable for scienter, standards, and contractual incorporation); Section 4-4.111 requires a dismissal assessment in every declined qui tam and widens the first Granston factor from 'curbing meritless qui tams that facially lack merit' to 'curbing meritless qui tams'; DOJ may re-evaluate dismissal as litigation progresses"
+    },
+    {
+      "guid": "ep-00096791-9c2e-40c6-947a-99ead4cbc23f",
+      "slug": "against-the-fraud-daily-sunday-november-22-2026-2026-11-22",
+      "title": "Against the Fraud Daily - Sunday, November 22, 2026",
+      "date": "2026-11-22",
+      "duration_secs": 693,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-00096791-9c2e-40c6-947a-99ead4cbc23f.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-22-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-22.md",
+      "cases": [
+        {
+          "name": "Policing Insider Trading in Prediction Markets Act of 2026 (H.R. 11092, introduced Nov 20, 2026) \u2014 DOJ whistleblower program paying 10-30% of sanctions over $1M in prediction-market fraud cases; CFTC Nov 13 stay of Kalshi TRUMPSAY markets; Gabriel Perez CFTC settlement Aug 28, 2026 ($107,539.02 disgorgement + $65,000 penalty, three-year ban)",
+          "amount": "10-30% of sanctions over $1M (proposed awards); $172,539.02 total Perez sanctions",
+          "relator": "No relator; proposed DOJ program and CFTC enforcement action (Perez settled without admitting findings)",
+          "source": "https://casten.house.gov/media/press-releases/casten-and-lieu-introduce-bill-to-combat-insider-trading-on-prediction-markets"
+        }
+      ],
+      "practice_note": "SEC 90-day award-claim deadline under Rule 21F-10(b): Release No. 104614 (Jan 15, 2026, claim filed ~18 months late, medical-issues excuse rejected, 'extraordinary circumstances' narrowly defined) and Release No. 105185 (Apr 9, 2026, one claimant three months late, another timely but info did not lead to the action); 29 FY2026 awards cut for unreasonable delay in reporting"
+    },
+    {
+      "guid": "ep-588e5018-01a8-4eb1-8c6e-5f32fae911df",
+      "slug": "against-the-fraud-daily-monday-november-23-2026-2026-11-23",
+      "title": "Against the Fraud Daily - Monday, November 23, 2026",
+      "date": "2026-11-23",
+      "duration_secs": 749,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-588e5018-01a8-4eb1-8c6e-5f32fae911df.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-23-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-23.md",
+      "cases": [
+        {
+          "name": "Backward Hat Capital alleged $560M Ponzi scheme (SEC press release 2026-116 and CFTC release 9328-26, Nov 20, 2026) \u2014 AI-driven FX arbitrage pitch, ~$560M raised from 2,000+ investors since July 2022; $250M+ Ponzi-like payments, $220M+ to founders; fake audit reports by Joseph Anderson; FBI arrests Nov 18, 2026; SDNY criminal charges; Kevin B. Duff appointed temporary receiver Nov 20, 2026",
+          "amount": "~$560M raised (SEC); $550M+ (CFTC); $600M+ (SDNY prosecutors); $250M+ Ponzi payments; $220M+ to founders",
+          "relator": "No relator; parallel SEC/CFTC civil actions and SDNY criminal prosecution; allegations only, no liability findings",
+          "source": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering"
+        }
+      ],
+      "practice_note": "CFTC Whistleblower Program FY2026 annual report (Oct 2026): record year \u2014 awards totaling over $193M, 28 final award determinations (most in a single fiscal year), 1,695 Form TCRs, 107 WB-APPs, $580M awarded since 2014, $4.5B in penalties remitted to Treasury; 10 awards in Sept 2026 totaling $150M+; Sept 11, 2026 final rule presuming 30% award when max award is $5M or less; backlog being cleared; one determination (26-WB-25) reduced an award citing frivolous filings"
+    },
+    {
+      "guid": "ep-295df2e9-7c12-4c76-a8b9-52da16354d5b",
+      "slug": "against-the-fraud-daily-tuesday-november-24-2026-2026-11-24",
+      "title": "Against the Fraud Daily - Tuesday, November 24, 2026",
+      "date": "2026-11-24",
+      "duration_secs": 1002,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-295df2e9-7c12-4c76-a8b9-52da16354d5b.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-24-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-24.md",
+      "cases": [
+        {
+          "name": "CFTC grants over $11M in whistleblower awards to 14 whistleblowers (announced Nov 23, 2026, release 9329-26) \u2014 original information led to successful enforcement action against an extensive fraudulent scheme; CFTC does not disclose the specific action or exact award amounts (confidentiality); six additional claimants denied; $590M+ awarded since 2014, $5.1B+ in sanctions; record year for the program",
+          "amount": "Over $11M to 14 whistleblowers; $590M+ awarded since 2014; $5.1B+ in sanctions",
+          "relator": "14 CFTC whistleblowers, identities confidential; awards 10-30% of sanctions collected, paid from the Customer Protection Fund",
+          "source": "https://www.cftc.gov/PressRoom/PressReleases/9329-26"
+        },
+        {
+          "name": "North Carolina tax return preparers sentenced in pandemic-relief fraud scheme (Nov 23, 2026) \u2014 Whitnee Leach (office manager) 43 months prison + $13,890,697 restitution; Jeannie Negron (preparer) 6 months + $73,514 restitution; business owner Nejlai Mitchell sentenced Oct 1 to 60 months; April 2022-May 2023 false returns claiming paid sick and family leave credits; ~$23.9M in fraudulent refund claims, IRS paid out more than $13M; part of DOJ/IRS National Tax Enforcement Surge (76 defendants, $490M+ intended loss)",
+          "amount": "~$23.9M in fraudulent refund claims; more than $13M paid out; $13,890,697 restitution (Leach)",
+          "relator": "No relator; criminal prosecution by the National Fraud Enforcement Division and IRS Criminal Investigation; all eight defendants pleaded guilty",
+          "source": "https://www.justice.gov/opa/pr/north-carolina-return-preparers-sentenced-prison-pandemic-relief-fraud-scheme"
+        }
+      ],
+      "practice_note": "Fifth Circuit, United States ex rel. Jackson v. Ventavia Research Group (No. 24-40564, Nov 13, 2026) \u2014 dismissal affirmed under Polansky, but Judge Willett's concurrence raises 'serious constitutional pause' over qui tam under Article II (Appointments Clause 'closer question'; Vesting and Take Care Clauses 'a distinct \u2014 and stronger \u2014 problem'); Chief Judge Elrod: concerns 'no doubt en banc worthy,' 'it may be time for our en banc court to revisit' Riley v. St. Luke's (5th Cir. 2001 en banc); Judges Ho and Duncan raised similar concerns in 2025 \u2014 four Fifth Circuit judges now questioning; overturning Riley would create a circuit split and the issue is likely to reach the Supreme Court"
+    },
+    {
+      "guid": "ep-dc294f56-10d6-4a37-88d4-ad722f59bc7a",
+      "slug": "against-the-fraud-daily-wednesday-november-25-2026-2026-11-25",
+      "title": "Against the Fraud Daily - Wednesday, November 25, 2026",
+      "date": "2026-11-25",
+      "duration_secs": 815,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-dc294f56-10d6-4a37-88d4-ad722f59bc7a.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-25-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-25.md",
+      "cases": [
+        {
+          "name": "DOJ largest-ever anti-scam crackdown (announced Nov 24, 2026) \u2014 400+ cases against 800+ defendants in 85 federal districts; $8B+ in intended victim losses recovered; Operation Blackout seized nearly $17B, 14,000+ devices, 29+ scam compounds dismantled; Operation Level Up prevented $143M+ in losses since March 6, 2026; Georgia prison jury-duty scam, Mexican list broker, Southeast Asian crypto scam centers charged; Executive Order 14390",
+          "amount": "$8B+ in intended victim losses recovered; nearly $17B seized/restrained by Operation Blackout",
+          "relator": "Criminal enforcement surge; no qui tam relator announced",
+          "source": "https://www.justice.gov/opa/pr/justice-department-announces-largest-ever-crackdown-scammers-targeting-over-800-defendants"
+        },
+        {
+          "name": "AcuMedGroup LLC and owner Cecilia Rusnak agree to pay $500,000 to resolve FCA allegations (announced Nov 24, 2026, M.D. Fla.) \u2014 submitted inflated VA acupuncture claims that did not meet minimum time requirements, Feb 24, 2016\u2013Mar 10, 2022; allegations only, no determination of liability",
+          "amount": "$500,000",
+          "relator": "No relator announced; investigated by USAO M.D. Fla. and VA OIG",
+          "source": "https://www.justice.gov/usao-mdfl/pr/acupuncture-provider-agrees-pay-500000-settle-false-claims-act-liability"
+        },
+        {
+          "name": "First Circuit revives PPP qui tam suit against private equity firms, United States ex rel. James R. Berkley v. Ocean State / New Harbor Capital (Nov 24, 2026) \u2014 reversal of D.R.I. summary judgment on the FCA public disclosure bar; Judge Seth R. Aframe writing; PPP loan misrepresentation allegations; New Harbor entities did not themselves apply for PPP loans",
+          "amount": "No amount stated; PPP loan misrepresentation allegations",
+          "relator": "James R. Berkley",
+          "source": "https://news.bloombergtax.com/health-law-and-business/whistleblower-gets-revival-of-suit-against-private-equity-firms"
+        },
+        {
+          "name": "Mortgage document fraud guilty pleas (Nov 23\u201324, 2026, M.D. Fla.) \u2014 Richard Exposito, licensed loan officer, conspiracy to commit bank fraud with document preparer Kiomy Torres (Dec 2016\u2013Jul 2019); Desean Ford, Jacksonville broker, false statement on VA-guaranteed loan with altered bank statements (+$90,000) and fake pay stubs/W-2s; loan funded $245,520, forfeiture $245,520; payroll company subpoena showed no record",
+          "amount": "$245,520 loan funded and forfeited (Ford)",
+          "relator": "Criminal pleas; no relator",
+          "source": "https://www.justice.gov/usao-mdfl/pr/licensed-mortgage-loan-officer-pleads-guilty-bank-fraud-conspiracy"
+        }
+      ],
+      "practice_note": "First Circuit, United States ex rel. James R. Berkley v. Ocean State / New Harbor Capital (Nov 24, 2026) \u2014 reversal of D.R.I. summary judgment (Chief Judge John J. McConnell Jr., Sept 26, 2025) that had held the suit barred by the FCA public disclosure bar; Judge Seth R. Aframe writing; bar turns on whether allegations are substantially similar to publicly disclosed information, with an original-source exception; contrast Golden Empire Mortgage (E.D. Cal. Aug 5, 2024), where a relator relying only on PandemicOversight.gov data was barred; repackaging a public database is likely barred, independent investigation plus non-public detail can survive"
+    },
+    {
+      "guid": "ep-70cc666c-fb6a-4557-ba43-9141c3333cf1",
+      "slug": "against-the-fraud-daily-thursday-november-26-2026-2026-11-26",
+      "title": "Against the Fraud Daily - Thursday, November 26, 2026",
+      "date": "2026-11-26",
+      "duration_secs": 660,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-70cc666c-fb6a-4557-ba43-9141c3333cf1.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-26-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-26.md",
+      "cases": [
+        {
+          "name": "United States ex rel. Veteran Marketing LLC v. Respironics, Inc. (Philips RS North America LLC), No. 2:21-cv-00853, E.D. Pa. \u2014 Chief Judge Wendy Beetlestone opinion issued Nov 24, 2026 (reported Nov 25): motion to dismiss denied in part, granted in part; whistleblower alleged Chinese-made CPAP masks and machines sold to the VA in violation of the Buy American Act and Trade Agreements Act; masks shipped from China in boxes marked 'Made in China,' 10-15 seconds of hand assembly, repackaged without the marking; CPAP blowers also made in China; sales via distributor First Nation Group LLC under FSS contracts (2010 and Dec 2018); 2018 emails warned not to ship samples directly to the VA because of 'Made in China' packaging; counts under 3729(a)(1)(A)-(B) survive under Rule 9(b); reverse false claim count (a)(1)(G) dismissed as redundant; government declined to intervene; allegations only",
+          "amount": "No amount stated; Buy American / Trade Agreements Act qui tam, motion to dismiss stage",
+          "relator": "Veteran Marketing LLC",
+          "source": "https://www.law360.co.uk/health/articles/2559912/philips-can-t-escape-fca-suit-over-chinese-made-cpaps"
+        },
+        {
+          "name": "YDH Express Inc. / YDH Int'l Inc. / owner Yizhao Hou agree to pay $300,000 and permanently cease using USPS (court-ordered settlement Nov 25, 2026, E.D.N.Y.) \u2014 shipped thousands of parcels bearing counterfeit USPS labels received from customers in China; suit filed May 2025; TRO May 16, 2025, preliminary injunction June 6, 2025; docket 25-CV-2719 (NCM); allegations only, no determination of liability",
+          "amount": "$300,000",
+          "relator": "No relator; government enforcement action (USAO E.D.N.Y., USPIS, CBP)",
+          "source": "https://www.justice.gov/usao-edny/pr/district-court-orders-queens-based-logistics-company-affiliate-and-their-owner-pay"
+        },
+        {
+          "name": "Article II constitutionality of qui tam \u2014 Beetlestone rejects Philips' Appointments Clause challenge (relators hold no continuing position, cannot be replaced; relies on Zafirov, 11th Cir. 2026) and Take Care/Vesting challenge (qui tam history plus government retained control: intervene, dismiss, veto settlement, stay discovery); contrast Fifth Circuit Jackson v. Ventavia concurrence (Nov 13, 2026, Judge Willett)",
+          "amount": "No amount stated; constitutional ruling in motion-to-dismiss opinion",
+          "relator": "Veteran Marketing LLC (constitutional challenge raised by defendant Philips)",
+          "source": "https://app.midpage.ai/document/veteran-marketing-llc-v-respironics--1201ef29-5213-4b71-897d-b32aa1ffd67e"
+        }
+      ],
+      "practice_note": "E.D. Pa., United States ex rel. Veteran Marketing LLC v. Respironics, Inc. (Philips), Chief Judge Wendy Beetlestone, opinion Nov 24, 2026 \u2014 rejects Article II constitutional challenge to qui tam: Appointments Clause (relators hold no continuing position, cannot be replaced by another relator; relies on Zafirov, 11th Cir. 2026) and Take Care/Vesting Clauses (qui tam history before and after the founding plus government retained control \u2014 intervene, dismiss, veto settlement, stay discovery); contrast Fifth Circuit Jackson v. Ventavia concurrence (Nov 13, 2026, Judge Willett, 'serious constitutional pause'; Chief Judge Elrod: en banc worthy); expect the Article II motion in declined qui tam cases and prepare the answer before filing"
+    },
+    {
+      "guid": "ep-51933fc1-f855-4785-b5cc-0809aa87562c",
+      "slug": "against-the-fraud-daily-friday-november-27-2026-2026-11-27",
+      "title": "Against the Fraud Daily - Friday, November 27, 2026",
+      "date": "2026-11-27",
+      "duration_secs": 779,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-51933fc1-f855-4785-b5cc-0809aa87562c.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-27-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-27.md",
+      "cases": [
+        {
+          "name": "NovaTech / NovaTechFx crypto Ponzi judgment \u2014 NY Supreme Court Justice Anar Rathod Patel signed monetary judgment Nov 24, 2026 (announced by NY AG Letitia James Nov 25), ordering founders Cynthia and Eddy Petion plus Nova Tech Ltd., NovaTech Advisors LLC, NovaPay LLC to pay $1,367,023,585 jointly and severally ($1,134,549,691 disgorgement + $232,473,894 prejudgment interest at 9%); hundreds of thousands of investors worldwide incl. 11,000 New Yorkers; targeted Haitian communities via Creole-language promotion and faith/community groups; promised 2-4% weekly returns; investors deposited $1,160,544,294 in crypto into NovaTech wallets; SEC Aug 2024 complaint alleged $650M+ from 200,000+ investors 2019-2023, only a small fraction traded; suit filed June 6, 2024 under Martin Act + Executive Law 63(12); default judgment Aug 4, 2025 after Petions fled, permanent industry ban; judgment is an order to pay, not money recovered; founders' whereabouts unknown",
+          "amount": "$1,367,023,585",
+          "relator": "No relator; New York Attorney General enforcement action",
+          "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-wins-13-billion-judgment-against-crypto-scammers-who"
+        },
+        {
+          "name": "Keith Williams (48) and son Jamari Lewis (28) of West Hempstead, NY pleaded guilty in E.D.N.Y. in $600M COVID tax-credit scheme (DOJ announced Nov 24, 2026) \u2014 8,000+ false employment tax returns claiming Employee Retention Credit and paid sick/family leave credit via purported credit repair business Credit Reset; IRS paid ~$46M; restitution $46,756,084.89; forfeiture $4,848,998.44 (Williams) and $671,511.11 (Lewis); Williams pleaded Nov 24 (conspiracy + wire fraud, up to 5 + 30 years), Lewis pleaded Nov 19 (wire fraud, up to 30 years), Lewis sentencing April 19, 2027; investigated by IRS-CI, USPIS, HSI",
+          "amount": "$600M sought; ~$46M paid by IRS",
+          "relator": "No relator; DOJ criminal prosecution",
+          "source": "https://www.justice.gov/opa/pr/new-york-father-and-son-plead-guilty-600m-covid-tax-fraud-scheme"
+        },
+        {
+          "name": "CFTC Notice of Covered Action No. 2026-008 (posted Nov 24, 2026) \u2014 90-day whistleblower award-claim window for Staryk/Magestic options fraud case, Form WB-APP claims due Feb 22, 2027; underlying default judgment Sept 14, 2026 (D. Conn. 24-CV-1561): $547,616 restitution + $5,907,720 civil penalty, 26 retail clients, ~$600,000 taken 2021-2022, trading never happened, Staryk already permanently banned; relief defendants Solerti-Coto and Global Financial Institution LLC disgorged $110,509.86; awards 10-30% of sanctions collected; clock starts at notice date, not judgment date",
+          "amount": "$6,455,336 court-ordered total (restitution + penalty)",
+          "relator": "Whistleblower award-claim window; no relator named",
+          "source": "https://www.whistleblower.gov/notices/2026-008"
+        },
+        {
+          "name": "FBI sting in United States v. Juan Ricardo Palacio Escobar (D.R.I. No. 1:26-cr-00096) \u2014 RansomwareHelp co-founder/CTO indicted Nov 18, 2026 on three wire fraud counts (announced Nov 25), allegedly secretly paid ransomware actors and billed victims more, scheme Oct 2020-June 2026; June 2026 FBI undercover operation posed as both victim company and ransomware gang; Palacio paid ~$6,000 in Bitcoin for decryption key, billed fake victim ~$13,260 + $2,750 diagnostic fee ($16,010 total); arrested Oct 22 in Las Vegas, released on pretrial conditions Nov 20; up to 20 years per count; indictment is allegation only",
+          "amount": "~$6,000 paid vs ~$16,010 billed in the sting; scheme proceeds used to buy Florida properties",
+          "relator": "No relator; DOJ criminal prosecution",
+          "source": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks"
+        }
+      ],
+      "practice_note": "CFTC Notice of Covered Action No. 2026-008 (posted Nov 24, 2026) \u2014 90-day whistleblower award-claim window for the Staryk/Magestic options fraud case; Form WB-APP claims due Feb 22, 2027; awards 10-30% of sanctions collected; the clock starts at the notice date, not the September 14, 2026 default judgment date; the notice is not a determination that a tip led to the action or that an award will be paid; same discipline as the SEC 90-day deadline \u2014 file the application tying the client's information to the enforcement action before the deadline"
+    },
+    {
+      "guid": "ep-93988c34-d097-4e7a-b985-9a8230efa6d6",
+      "slug": "against-the-fraud-daily-saturday-november-28-2026-2026-11-28",
+      "title": "Against the Fraud Daily - Saturday, November 28, 2026",
+      "date": "2026-11-28",
+      "duration_secs": 781,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-93988c34-d097-4e7a-b985-9a8230efa6d6.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-28-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-28.md",
+      "cases": [
+        {
+          "name": "Pines Care Research Center LLC \u2014 DOJ announced Nov 23, 2026 that a federal jury in S.D. Fla. convicted Dr. Jaynier Moya, 50 (co-owner, principal investigator), and coordinators Luis Montano, 56, and Yuniarka Garcia, 41, of wire fraud and conspiracy to commit wire fraud; Luis Cuza, 42, convicted of conspiracy; Alexandra Olivera, 38, pleaded guilty Aug 2026. Scheme from no later than 2019: fabricated data in clinical trials of prospective asthma treatments for an unnamed pharma sponsor \u2014 used ID documents of people who never participated to create false subject records, falsified records to show they took study medication and completed protocol testing, paid stand-ins to undergo tests and attributed that data to the purported subjects, submitted fabricated data to the sponsor to obtain payment for research not carried out. Sentencing Feb 9, 2027 for the four (max 80 years for Moya/Montano/Garcia, 20 years for Cuza); Olivera sentencing Dec 15, 2026. FDA Office of Criminal Investigations, Miami Field Office investigated; case first public June 10, 2026 indictment. Jury convictions, not allegations; latest in a run of South Florida clinical-trial data fraud prosecutions",
+          "amount": "No amount stated; criminal convictions \u2014 jury verdict, sentencing February 9, 2027",
+          "relator": "No relator; federal criminal prosecution (FDA OCI investigation)",
+          "source": "https://www.justice.gov/opa/pr/florida-doctor-and-medical-research-employees-convicted-falsifying-data-clinical-trials-new"
+        },
+        {
+          "name": "DOJ Super Intelligence Task Force (DOJ-SITF) \u2014 announced Nov 5, 2026 (Oct 13 internal memo), led by Associate AG Stanley Woodward and Associate Deputy AG Stephen Weiss; follows EO 14434 (Sept 29, 2026) directing use of 'Super Intelligence' for 'Artificial Intelligence'; absorbs the AI Litigation Task Force (Jan 2026); organizes criminal and civil AI enforcement, deconflicts investigations/cases, recommends priorities, point of contact with White House SI task force, coordinates affirmative civil litigation, develops guidance on prosecution and compliance evaluation; notification process for opening investigations and before charges/resolutions; no new offense created \u2014 enforcement under existing statutes; EO 60-day deadline for proposed legislative language on a federal SI definition falls Nov 28, 2026; FCA exposure angles: AI use in government payment claims, cybersecurity certifications, contract representations",
+          "amount": "No amount stated; announced government policy and enforcement coordination",
+          "relator": "No relator; DOJ policy announcement",
+          "source": "https://www.jdsupra.com/legalnews/doj-s-new-super-intelligence-task-force-6139622/"
+        }
+      ],
+      "practice_note": "DOJ Super Intelligence Task Force (announced Nov 5, 2026) \u2014 centralizes criminal and civil enforcement involving advanced AI under Associate AG Stanley Woodward and Associate Deputy AG Stephen Weiss; absorbs the January 2026 AI Litigation Task Force; develops guidance on prosecuting unlawful AI-related conduct and evaluating compliance measures; no new offense created, enforcement under existing statutes; FCA exposure where AI is used in government payment claims, cybersecurity certifications, or contract representations; EO 14434 sixty-day deadline for proposed legislative language on a federal definition of the term falls November 28, 2026"
+    },
+    {
+      "guid": "ep-acebacdf-9af2-48c2-9e0c-aebe1ca5430e",
+      "slug": "against-the-fraud-daily-sunday-november-29-2026-2026-11-29",
+      "title": "Against the Fraud Daily - Sunday, November 29, 2026",
+      "date": "2026-11-29",
+      "duration_secs": 869,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-acebacdf-9af2-48c2-9e0c-aebe1ca5430e.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-29-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-29.md",
+      "cases": [
+        {
+          "name": "Oklahoma Heart Hospital entities \u2014 $4.2M FCA settlement (announced Nov 24, 2026, W.D. Okla.): Aug 1, 2015\u2013Jul 31, 2021, non-emergency outpatient percutaneous cardiac interventions and CT scans without contrast for May-Thurner Syndrome alleged not reasonable and necessary; billed to Medicare, Medicaid, TRICARE, VA; qui tam by former Oklahoma Heart Hospital South employee, government intervened; no admission of liability; allegations only",
+          "sources": [
+            "https://www.justice.gov/usao-wdok/pr/oklahoma-hospitals-and-physician-group-pay-42-million-settle-allegations-submitting",
+            "https://www.beckershospitalreview.com/legal-regulatory-issues/oklahoma-heart-hospital-settles-false-claims-case-for-4-2m/",
+            "https://www.goodsurance.com/news/2026-11-28-oklahoma-heart-hospital-cardiac-false-claims-settlement"
+          ]
+        },
+        {
+          "name": "Fundsz / CFTC Notice of Covered Action No. 2026-009 (posted Nov 24, 2026): award claims due Feb 22, 2027; default judgment Sept 15, 2026 (M.D. Fla.) ordered Brian Early and Alisha Ann Kingrey to pay $15,732,455 restitution + $15,752,455 civil penalty; consent orders July 30, 2026 for Estate of Rene Larralde and Juan Pablo Valcarce",
+          "sources": [
+            "https://www.cftc.gov/PressRoom/PressReleases/9305-26?combine=&field_press_release_types_value=All&field_release_number_value=9305-26&prtid=All&year=all",
+            "https://www.whistleblower.gov/notices/2026-009"
+          ]
+        }
+      ],
+      "practice_note": "Gose v. Native American Services Corp., 11th Cir. Nov 12, 2026 (No. 25-12009, per curiam) \u2014 summary reversal of M.D. Fla. dismissal of FCA qui tam claims on Appointments Clause grounds; Zafirov (Sept 1, 2026) controls; vacated and remanded for Take Care/Vesting Clause arguments; second appellate confirmation in three months that the Appointments Clause attack fails in the Eleventh Circuit"
+    },
+    {
+      "guid": "ep-187562f0-4159-4d3c-abed-a1eebeea4c9c",
+      "slug": "against-the-fraud-daily-monday-november-30-2026-2026-11-30",
+      "title": "Against the Fraud Daily - Monday, November 30, 2026",
+      "date": "2026-11-30",
+      "duration_secs": 897,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-187562f0-4159-4d3c-abed-a1eebeea4c9c.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-11-30-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-11-30.md",
+      "cases": [
+        {
+          "name": "Independence Blue Cross \u2014 $22.5M FCA settlement (announced Sept 30, 2026, E.D. Pa.): Medicare Advantage risk adjustment, payment years 2017\u20132021; chart reviews added diagnosis codes providers had not reported but IBX allegedly did not withdraw provider-reported codes the same reviews did not substantiate, and certified data as accurate, complete, and truthful; $11.25M restitution; qui tam by Suzanne Crawford, former IBX risk adjustment director (filed under seal Nov 18, 2020, No. 20-cv-5818), $3,825,000 share (~17%); IBX denies contentions, no admission of liability; allegations only",
+          "sources": [
+            "https://www.justice.gov/opa/pr/independence-blue-cross-pay-225m-resolve-false-claims-act-allegations",
+            "https://www.frierlevitt.com/articles/independence-blue-cross-medicare-advantage-risk-adjustment-fca-settlement/",
+            "https://www.jdsupra.com/legalnews/independence-blue-cross-settles-alleged-1384757/",
+            "https://www.beckersasc.com/asc-coding-billing-and-collections/independence-blue-cross-to-pay-22-5m-over-inflated-diagnosis-codes/"
+          ]
+        },
+        {
+          "name": "Adelphi Technology LLC + researchers Elena Viugina and Vladimir Dobrokhotov pay $312,978.70 (announced Nov 16, 2026, W.D. Ky.): falsely certified federally funded SBIR/STTR research was performed in the U.S. while significant work was done overseas, including in Russia; awards from EPA, DOE, NASA; joint OIG investigation; allegations only",
+          "sources": [
+            "https://www.justice.gov/usao-wdky/pr/adelphi-technology-llc-and-researchers-pay-312978-settle-claims-federal-grant-research",
+            "https://oig.nasa.gov/news/adelphi-technology-llc-and-researchers-pay-312978-to-settle-claims-that-federal-grant-research-was-conducted-in-russia/"
+          ]
+        }
+      ],
+      "practice_note": "DOJ Fraud Whistleblower Incentive Program (WHIP), announced Oct 20, 2026 \u2014 first whistleblower program paying awards at the charging stage: $10,000\u2013$30,000 per distinct tip, $25M Treasury funding, three-year pilot; covers federal health care offenses + fraud on USDA, Labor, HHS, HUD, Education, VA, War, SBA programs; 'meaningfully participated' participants excluded; compliance/audit personnel info generally not 'original' unless 120+ days since internal report; awards entirely discretionary; tips at america.gov/fraud; sequencing advice vs. qui tam (civil, 15\u201330% share, years-long)"
+    },
+    {
+      "guid": "ep-3659b81f-94a1-4f9d-b805-8a25119b3afa",
+      "slug": "against-the-fraud-daily-tuesday-december-1-2026-2026-12-01",
+      "title": "Against the Fraud Daily - Tuesday, December 1, 2026",
+      "date": "2026-12-01",
+      "duration_secs": 914,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-3659b81f-94a1-4f9d-b805-8a25119b3afa.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-01-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-01.md",
+      "cases": [
+        {
+          "name": "Karl Storz Endoscopy-America Inc. \u2014 $53M FCA settlement (announced Nov 30, 2026, DOJ OPA + USAO D.N.J.): alleged kickbacks to hospitals and health care providers 2014\u20132019 via Centers of Excellence program (free/heavily discounted equipment), no-cost loans/loaner equipment, meals and hospitality, support for providers' educational/charitable efforts, research grants to physicians; $46,350,538.76 to the United States, $6,649,461.24 to states; qui tam by Victoria Browning and Charissa Shalat, former KSEA compliance department employees (No. 2:20-08730, D.N.J.), $8,750,000 share (~16.5%); allegations only, no determination of liability",
+          "sources": [
+            "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+            "https://www.justice.gov/usao-nj/pr/medical-device-company-pay-53-million-resolve-false-claims-act-allegations-relating",
+            "https://www.counselhouse.org/news/karl-storz-u-s-unit-agrees-to-53m-settlement-over-alleged-device-kickbacks-and"
+          ]
+        },
+        {
+          "name": "Fifth Circuit concurrences in U.S. ex rel. Jackson v. Ventavia Research Group (Nov 13, 2026): Judges Willett and Elrod question whether the qui tam device violates Article II; four current Fifth Circuit judges have now publicly questioned qui tam constitutionality; Fifth Circuit still bound by Riley v. St. Luke's (2001 en banc); contrast Eleventh Circuit Zafirov (Sept 1, 2026) upholding qui tam and Gose summary reversal (Nov 12, 2026); possible circuit split and Supreme Court review",
+          "sources": [
+            "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
+            "https://www.jdsupra.com/legalnews/more-fifth-circuit-judges-question-the-2941022/",
+            "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o9vm/fifth-circuit-judges-signal-growing-appetite-to-revisit-constitutionality-of-fals/",
+            "https://doitforthecaselaw.com/decisions/eleventh-circuit-25-12009/"
+          ]
+        },
+        {
+          "name": "AI washing enforcement: SEC Enforcement Director David Woodcock (Oct 30, 2026 interviews with Reuters and Law360) signals continued scrutiny of corporate AI disclosures, both overstatements and omissions; template case Nate Inc. / Albert Saniger (SEC Litigation Release 26282, Apr 2025): raised over $42M claiming AI automated purchases, automation rate above 90% claimed vs. essentially zero percent alleged, contract workers manually completing orders; parallel DOJ criminal charges; company dissolved Jan 2023",
+          "sources": [
+            "https://www.debevoise.com/insights/publications/2026/11/sec-enforcement-director-signals-continued-scrutin",
+            "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26282",
+            "https://www.sec.gov/files/preparing-quality-tcr.pdf"
+          ]
+        }
+      ],
+      "practice_note": "Fifth Circuit concurrences in U.S. ex rel. Jackson v. Ventavia Research Group (Nov 13, 2026) \u2014 Judges Willett and Elrod question whether the qui tam device violates Article II; four current Fifth Circuit judges have now publicly questioned qui tam constitutionality; panel did not decide the issue and the Fifth Circuit remains bound by Riley v. St. Luke's (2001 en banc); contrast Eleventh Circuit Zafirov (Sept 1, 2026) and Gose summary reversal (Nov 12, 2026); expect defendants to raise Article II challenges, brief Riley/Zafirov, and watch for a circuit split and Supreme Court review; Polansky dismissal power remains the law today"
+    },
+    {
+      "guid": "ep-67dfb80b-5153-47d0-a483-3308ccd3c9e2",
+      "slug": "against-the-fraud-daily-wednesday-december-2-2026-2026-12-02",
+      "title": "Against the Fraud Daily - Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "duration_secs": 870,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-67dfb80b-5153-47d0-a483-3308ccd3c9e2.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-02-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-02.md",
+      "cases": [
+        {
+          "name": "BMW import entities (BMW of North America LLC, BMW Manufacturing Co. LLC, BMW Consolidated Services Co. LLC) \u2014 $23,722,920.43 FCA settlement (announced Dec 1, 2026, DOJ OPA): Apr 2017\u2013Dec 2023, told CBP X7 roof rails' country of origin was Mexico when BMW knew and agreed supplier Minth would manufacture them in China; avoided Section 301 duties; second allegation: knew roof rails contained Chinese aluminum extrusions but failed to declare certain roof rails subject to antidumping/countervailing duty orders; BMW personnel visited Minth facilities in China; settlement credited voluntary self-disclosure and payment of amounts owed; handled by DOJ Civil Division Commercial Litigation Branch Fraud Section + USAO E.D. Mich., with CBP Office of Assistant Chief Counsel and Commerce OIG; Trade Fraud Task Force (launched 2025); no qui tam relator named; allegations only, no determination of liability; first customs/trade FCA case in the series",
+          "sources": [
+            "https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties",
+            "https://www.reuters.com/business/autos-transportation/bmw-pay-237-million-over-us-customs-duties-x7-roof-rails-2026-12-01/",
+            "https://www.counselhouse.org/news/bmw-units-to-pay-23-7m-over-alleged-misstatement-of-origin-on-x7-roof-rails"
+          ]
+        },
+        {
+          "name": "SEC + CFTC whistleblower awards topped $350M in FY2026 (Nov 30, 2026 analysis): SEC $158M+ to 65 whistleblowers; CFTC $193M across 16 awards (up from 2 awards / $4.6M in FY2025); 10 CFTC awards totaling $150M+ in Q4 Jul\u2013Sep 2026; Nov 23, 2026 CFTC awards over $11M to 14 whistleblowers in a single scheme; Staryk/Fundsz award-claim windows run to Feb 22, 2027",
+          "sources": [
+            "https://www.whistleblowerllc.com/sec-cftc-whistleblower-awards-2026/",
+            "https://www.whistleblower.gov/node/5516"
+          ]
+        },
+        {
+          "name": "Fourth Circuit, U.S. ex rel. Day v. Boeing et al. (unpublished, Dec 1, 2026, Judge Toby J. Heytens) \u2014 affirmed E.D. Va. dismissal of Roger Charles Day Jr.'s qui tam against Boeing, Lockheed Martin, Raytheon, General Dynamics, Northrop Grumman (alleged sole-source DLA parts procurement fraud; filed June 7, 2023); DOJ intervened Nov 1, 2023 to dismiss under 31 U.S.C. 3730(c)(2)(A); district court first granted, then vacated under Polansky (2023) for lack of reasons, then dismissed again in 2025 (Judge Robert E. Payne) after DOJ supplied reasons; Fourth Circuit: no reversible error in dismissal or in denying Day's motions to remove the United States as a party / DOJ as counsel; Day is a federal inmate serving a 105-year sentence for wire fraud; unpublished = persuasive, not binding",
+          "sources": [
+            "https://news.bloombergtax.com/ip-law/justice-department-stops-bid-to-revive-defense-parts-fraud-suit",
+            "https://caselaw.findlaw.com/court/us-dis-crt-e-d-vir/117126966.html",
+            "https://www.wansom.ai/briefly/news/roger-c-day-jr-fourth-circuit-fca-appeal-dismissal_fcabdf10-64ac-4487-a844-39edbbd7fe49"
+          ]
+        },
+        {
+          "name": "Tech angle \u2014 CBP AI 'detective border': White House report 'The Great Transshipment Scam' (Aug 13, 2026, via Cooley/Law360 Oct 15, 2026) describes AI-enabled screening of shipment data, routing histories, product classifications to reveal 'inconsistencies that no human could catch at scale'; CBP uses 'the latest data analytics tools to uncover tariff evasion schemes' (undervaluation, misclassification, transshipment, AD/CVD violations, shell companies, double-dipping exemptions); Trade Fraud Task Force launched Aug 2025 (DOJ civil + criminal, DHS, CBP, HSI), surpassed $1B in civil and criminal recoveries; pattern case Ceratizit USA $54.4M (Dec 2025, largest customs FCA settlement to date, Taiwan transshipment of Chinese tungsten carbide, qui tam whistleblower received $9.75M)",
+          "sources": [
+            "https://www.cooley.com/-/media/cooley/pdf/2026-10-20-law360-importer-risk-rises-as-ai-enters-trade-fraud-enforcement.pdf",
+            "https://www.legal500.com/intelligence/united-states/criminal-law/doj%E2%80%99s-year%E2%80%91end-customs-fraud-enforcement-signals-what%E2%80%99s-ahead-in-2026",
+            "https://www.forensicrisk.com/news-and-insights/customs-fraud-enforcement-is-entering-a-new-phase"
+          ]
+        }
+      ],
+      "practice_note": "Fourth Circuit, U.S. ex rel. Day v. Boeing et al. (unpublished, Dec 1, 2026, Judge Toby J. Heytens) \u2014 affirmed E.D. Va. dismissal of Roger Charles Day Jr.'s qui tam against five defense contractors over the relator's objection; DOJ intervened Nov 1, 2023 to dismiss under 31 U.S.C. 3730(c)(2)(A); district court first granted, then vacated under Polansky (2023) for lack of reasons, then dismissed again in 2025 (Judge Robert E. Payne) after DOJ supplied reasons; Fourth Circuit: no reversible error; Polansky is not a rubber stamp but once the government supplies a reasoned basis courts sustain dismissal; the government is the dominant party and a relator cannot remove the United States or its counsel; same power applies whether the government enters a case to end it (Day) or dismisses a case it first declined (Jackson v. Ventavia); unpublished = persuasive, not binding; best protection for a relator is a specific, well-documented complaint"
+    },
+    {
+      "guid": "ep-b10983a1-4235-49d5-8641-c8505a383232",
+      "slug": "against-the-fraud-daily-thursday-december-3-2026-2026-12-03",
+      "title": "Against the Fraud Daily - Thursday, December 3, 2026",
+      "date": "2026-12-03",
+      "duration_secs": 895,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b10983a1-4235-49d5-8641-c8505a383232.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-03-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-03.md",
+      "cases": [
+        {
+          "name": "Albany bank fraud and identity theft conspiracy (announced Dec 2, 2026, N.D.N.Y.): Quayshaun Graham (35, Schenectady), Shahar Hassan (31, Palisades Park, NJ), Betrice Rucker (40, Mooresville, NC) arrested in alleged $5.2M+ nationwide scheme targeting banks and hundreds of account holders; impersonated wealthy individuals, set up accounts in victims' names, liquidated preexisting home equity lines of credit, obtained fraudulent loans, dumped proceeds into bogus accounts and transferred them out; scheme allegedly since 2018; case began when a TSA employee flagged a bag with fake IDs using eight stolen identities; seized Porsche Cayenne, Range Rover, two Mercedes, six-carat diamond ring; bank fraud conspiracy + aggravated identity theft charges (mandatory two-year consecutive term, fine up to $250,000); indictments are allegations only",
+          "sources": [
+            "https://www.justice.gov/usao-ndny/pr/media-advisory-news-conference-3",
+            "https://cwalbany.com/newsletter-daily/albany-federal-officials-announce-indictment-in-nationwide-bank-fraud-identity-theft-case-john-a-sarcone-iii-craig-tremaroli"
+          ]
+        },
+        {
+          "name": "Mount Vernon sweepstakes fraud (indictment unsealed Dec 2, 2026, S.D.N.Y.): nine Jamaican-born defendants (Bernard siblings Howard, Kenrick, Sandy; Reheem Anderson, Donte Clue, Renae Cross, Taval Whittaker, Brianna Honeyghan, Demi Moore) charged in $9M+ scheme targeting at least 16 elderly victims since Dec 2021; fake Publishers Clearing House prizes, phony taxes/fees, fake government correspondence; Howard Bernard used retired PCH executive's name and signed fabricated winning checks with it; victims incl. 77-year-old WV man ($3M+), 73-year-old PA man ($1M+), 83-year-old woman hospitalized after breakdown; mail/wire fraud + money laundering charges; Howard Bernard also aggravated identity theft; indictments are allegations only",
+          "sources": [
+            "https://www.justice.gov/usao-sdny/pr/nine-jamaican-born-individuals-charged-9-million-sweepstakes-fraud-scheme-targeting",
+            "https://www.lohud.com/story/news/crime/2026/12/02/fbi-busts-mount-vernon-based-sweepstakes-fraudsters-accused-of-stealing-9-million/93052112007/"
+          ]
+        },
+        {
+          "name": "Kitchen v. CFTC, No. 25-1098 (D.C. Cir. June 5, 2026) and Estate of Stephen M. Jennions v. CFTC, No. 25-1106 (D.C. Cir. July 28, 2026) \u2014 both upheld CFTC denials of whistleblower awards tied to the five-bank FX benchmark cases ($1.475B in penalties); original information must be specific, credible, timely and actually lead to the enforcement action; a Bloomberg article, not the tips, triggered the investigation; media-derived info doesn't count unless the tipster is the source; derivative-source argument failed for lack of evidence; lesson: file early, specifically, via formal TCR",
+          "sources": [
+            "https://law.justia.com/cases/federal/appellate-courts/cadc/25-1098/25-1098-2026-06-05.html",
+            "http://law.co/app/cases/9000004525/the-estate-of-stephen-m-jennions-v-cftc",
+            "https://www.jdsupra.com/legalnews/d-c-circuit-upholds-cftc-denial-of-4438298/"
+          ]
+        },
+        {
+          "name": "Tech angle \u2014 Dallas $370M bank account takeover conspiracy (N.D. Tex., indictment returned Aug 26, 2026, unsealed Nov 3, 2026): 14 defendants led by Muhamed Dieye, 35; spreadsheet of ~3,000 victims holding $373M+ (balances, not amount stolen); July 2023\u2013Nov 2024: obtained PII, produced/trafficked counterfeit IDs, impersonated victims, spoofed and SIM-swapped phone lines, intercepted security codes, used corrupt bank/telecom insiders; accounts at Truist, Bank of America, First Bank, Woodforest, JPMorgan Chase, Charles Schwab; attempted $2M wire to Emirates Islamic Bank; Dieye arrested at JFK boarding one-way flight to Malaysia; Diplomatic Security Service lead; defenses: carrier PIN/port freeze, hardware security keys, credit freeze",
+          "sources": [
+            "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-indicts-fourteen-defendants-370-million-nationwide-bank-account",
+            "https://www.privacyaffairs.com/bank-account-takeover-sim-swap-indictment/",
+            "https://www.amlift.tech/news/usao-ndtx-dieye-370m-bank-account-takeover-indictment-2026-11-03"
+          ]
+        }
+      ],
+      "practice_note": "Two D.C. Circuit decisions in 2026 upheld CFTC denials of whistleblower awards \u2014 Kitchen v. CFTC, No. 25-1098 (June 5, 2026) and Estate of Stephen M. Jennions v. CFTC, No. 25-1106 (July 28, 2026), both tied to the five-bank FX benchmark cases ($1.475B in penalties); original information must be derived from independent knowledge or analysis, not already known to the Commission from another source, and not derived exclusively from the news media unless the whistleblower is the source \u2014 and it must actually lead to the successful enforcement action; a general suspicion sent years before the investigation that the agency never sees or uses does not count even if it turns out right; file early, file specifically, file via a formal TCR, and document what was given and when"
+    },
+    {
+      "guid": "ep-5ab0ff24-4255-4cdb-bba0-877b94005c30",
+      "slug": "against-the-fraud-daily-friday-december-4-2026-2026-12-04",
+      "title": "Against the Fraud Daily - Friday, December 4, 2026",
+      "date": "2026-12-04",
+      "duration_secs": 754,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-5ab0ff24-4255-4cdb-bba0-877b94005c30.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-04-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-04.md",
+      "cases": [
+        {
+          "name": "Derichebourg Recycling USA Inc. pays $2M to settle FCA allegations (announced Dec 3, 2026, W.D. Okla.): Jan 2021 second-draw PPP loan application falsely represented the company was not affiliated with any other business under SBA regulation; because of the affiliation it did not qualify; loan approved, funded, then forgiveness sought and obtained from SBA; qui tam lawsuit in Oklahoma City federal court, government intervened, allegations to be dismissed as part of settlement; no admission of liability; SBA OIG + Office of General Counsel investigated; AUSA Ronald R. Gallegos prosecuted; announcement by U.S. Attorney Robert J. Troester; release does not name the affiliated business, the whistleblower, the loan amount, or the relator share; allegations only, no determination of liability; second-draw PPP limited to borrowers with no more than 300 employees including affiliates",
+          "sources": [
+            "https://www.justice.gov/usao-wdok/pr/texas-based-company-pays-2-million-settle-allegations-submitting-false-claim-obtain",
+            "https://wisevoter.com/world/us/ok/2026/12/03/derichebourg-recycling-2-million-ppp-loan-settlement"
+          ]
+        },
+        {
+          "name": "Coast Dental Services \u2014 M.D. Fla., Magistrate Judge Sean Flynn, Dec 2, 2026 order denying motion to dismiss; relator Dolos Analytics LLC (Delaware data analytics firm) filed qui tam Oct 2024 alleging Coast Dental Services + seven affiliates misrepresented employee counts to qualify for PPP loans; centralized business model, 100+ practices, shared ownership interests, management authority, economic interests; Oct 2026 Dolos voluntarily dismissed claims against five defendants, pursuing only second-round PPP claims (~$3M: Coast Dental $2M, Coast Dental of Georgia $915,700, Coast Dental of Texas $99,400; Georgia/Texas loans forgiven, Coast Dental's outstanding as of April amended complaint); defendants argued failure to plead fraud + FCA qui tam provisions unconstitutional \u2014 Flynn rejected both, finding sufficient FCA allegations and plausible affiliate status; government consented Dec 2 to partial dismissal without prejudice to the United States; ruling allows suit to proceed, does not establish fraud",
+          "sources": [
+            "https://www.beckersdental.com/dso-dpms/coast-dental-must-face-3m-pandemic-relief-fraud-lawsuit/",
+            "https://news.bloomberglaw.com/federal-contracting/florida-dentist-practice-must-defend-against-pandemic-fraud-suit"
+          ]
+        },
+        {
+          "name": "Tech angle \u2014 How affiliation gets proved from public records: state corporate registries (ownership, officers, boards) cross-referenced against SBA's published PPP loan data; shared officers/directors, overlapping addresses, common management, single brand, centralized business model as the evidence pattern; Dolos Analytics as data-miner relator model; SBA expanding Palantir software (announced July 14, 2026) using AI to surface leads and support criminal enforcement; 150,000+ pandemic borrowers suspended; DOJ FOCUS initiative (launched April 30, 2026) invites data miners to present methodology to Civil Fraud Section; qui tam filings record 1,297 in FY2025 (up from 980 in FY2024); DOJ FY2025: 200+ pandemic-related FCA settlements/judgments exceeding $230M; heightened Rule 9(b) pleading still applies \u2014 a statistical pattern is a lead, not a verdict",
+          "sources": [
+            "https://www.goodwinlaw.com/en/pdf/en/insights/publications/2026/08/alerts-practices-gie-sba-analytics-initiative-accelerate-relief-fraud-enforcement",
+            "https://www.hoyerlawgroup.com/ai-driven-data-mining-is-changing-who-can-blow-the-whistle-on-fraud/",
+            "https://news.bloombergtax.com/tax-management-memo/dojs-ppp-enforcement-is-evolving-is-your-company-prepared-yet"
+          ]
+        }
+      ],
+      "practice_note": "A data-built PPP case survives a motion to dismiss \u2014 Coast Dental Services, M.D. Fla. (Dec 2, 2026, Magistrate Judge Sean Flynn): Dolos Analytics LLC (data analytics firm) alleged Coast Dental Services + seven affiliates misrepresented employee counts for PPP loans; shared ownership, management authority, and economic interests across a 100+ practice enterprise pleaded with specifics survived dismissal and a constitutional challenge; affiliation is a pleading-stage fight decided on plausibility; Article II challenges to qui tam keep failing; voluntary narrowing to the strongest ~$3M in second-round loans is a viable strategy; government consent without prejudice preserves its own claims"
+    },
+    {
+      "guid": "ep-b2b21370-45ea-41be-b7ae-678d85e777ca",
+      "slug": "against-the-fraud-daily-saturday-december-5-2026-2026-12-05",
+      "title": "Against the Fraud Daily - Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "duration_secs": 796,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b2b21370-45ea-41be-b7ae-678d85e777ca.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-05-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-05.md",
+      "cases": [
+        {
+          "name": "Turbo Air Inc. pays $3M to settle FCA allegations (announced Dec 4, 2026, N.D. Tex., U.S. Attorney Ryan Raybould): $2M second-draw PPP loan in 2021, forgiven in full; government contended Turbo Air + related entities exceeded the applicable size standard, so it was not a qualified small business; qui tam by data-analytics firm ClearWater Metrics LLC, $300,000 share; handled by AUSA Najib Gazi + SBA Office of General Counsel attorney Amber Perez; Turbo Air cooperated; allegations only, no determination of civil liability; case No. 3:25-CV-1317-X; follows Derichebourg $2M (Dec 3) same pattern; SBA referred $100B in suspected fraudulent PPP/EIDL loans to IRS (Vance Nov 20, 2026 post); data-miner relator model (public PPP loan data + state corporate registries)",
+          "sources": [
+            "https://www.justice.gov/usao-ndtx/pr/commercial-refrigerator-manufacturer-settles-ppp-lawsuit-3-million",
+            "https://www.fsrmagazine.com/feature/why-the-book-isnt-closed-for-restaurants-on-covids-paycheck-protection-program/"
+          ]
+        },
+        {
+          "name": "CFTC Final Order No. 27-WB-02 (Dec 4, 2026) \u2014 Granted; whistleblower, case, and amount not disclosed per confidentiality; first CFTC award grant of FY2027; follows record FY2026 ($193M across 16 awards; $11M+ to 14 whistleblowers Nov 23, 2026); Fundsz/Staryk 90-day award-claim windows run to Feb 22, 2027",
+          "sources": [
+            "https://www.whistleblower.gov/orders"
+          ]
+        },
+        {
+          "name": "U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit Nov 13, 2026 (No. 24-40564, Judge Willett) \u2014 retaliation holding: FCA 3730(h) requires plausibly alleging (1) protected activity, (2) employer knowledge, (3) causation; Brook Jackson's reports concerned protocol deviations/regulatory violations, not fraud against the government, and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; lesson: complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to relator, not reached by government dismissal power",
+          "sources": [
+            "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
+            "https://www.jdsupra.com/legalnews/fifth-circuit-not-every-compliance-6905177/"
+          ]
+        },
+        {
+          "name": "Tech angle \u2014 The AI whistleblower protection gap: OpenAI fired three safety researchers Oct 1, 2026 (Jasmine Wang, Tomek Korbak, Mikita Balesni) for sharing confidential material with an outside AI safety org (WSJ report; OpenAI confirmed terminations); Korbak was OpenAI's technical liaison to METR/Redwood Research investigating July 2026 Hugging Face breach by OpenAI evaluation agents; David Robinson (led system cards/safety reports, ~3.5 years) resigned days later, said culture is broken, wrote in The Atlantic Oct 3, 2026; California AG Rob Bonta investigative subpoena Sept 30, 2026; Senate inquiries (Hawley, Blumenthal); Sanders/Casar bill to pause advanced development until federal regulator sets standards; California SB 53 protects disclosures of critical safety risk to AG/federal authority; Sen. Grassley AI Whistleblower Protection Act introduced, not law; no federal law protects private-sector AI safety workers sharing concerns with outside evaluators (WPA covers federal employees only; Dodd-Frank covers securities disclosures); contrast with FCA 3730(h) retaliation remedy",
+          "sources": [
+            "https://www.techtimes.com/articles/328891/20261012/openai-fired-three-researchers-who-kept-voluntary-safety-audits-running-no-law-protected-them.htm",
+            "https://portal.tds.net/news/read/article/the_associated_press-openai_fires_3_safety_researchers_in_dispute_over-ap/vendor/The%20Associated%20Press",
+            "https://explainx.ai/blog/openai-david-robinson-quits-culture-broken-safety-reports-2026"
+          ]
+        }
+      ],
+      "practice_note": "Not every compliance complaint is protected whistleblowing \u2014 U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit (Nov 13, 2026, No. 24-40564, Judge Willett): FCA 3730(h) retaliation requires plausibly alleging protected activity, employer knowledge, and causation; Brook Jackson's protocol/regulatory complaints did not connect to government fraud and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to the relator, not reached by the government's dismissal power"
+    },
+    {
+      "guid": "ep-dd149830-a900-43d6-aa2c-4b6e672ed121",
+      "slug": "against-the-fraud-daily-sunday-december-6-2026-2026-12-06",
+      "title": "Against the Fraud Daily - Sunday, December 6, 2026",
+      "date": "2026-12-06",
+      "duration_secs": 830,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-dd149830-a900-43d6-aa2c-4b6e672ed121.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-06-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-06.md",
+      "cases": [
+        {
+          "name": "SEC v. Freedom Holding Corp. and CEO Timur Turlov (civil fraud charges filed Dec 4, 2026, S.D.N.Y. No. 26-CV-10652, Litigation Release No. 26699) \u2014 since at least 2019, Freedom allegedly misled investors about its overseas brokerage business, claiming access to U.S. IPO shares (including Airbnb) it never obtained; never obtained a single IPO share of the 264 it claimed; failed to execute trades for millions of IPO shares and billions of other U.S. shares; listed nonexistent securities on customer statements, charged commissions, improperly recognized hundreds of millions in commission revenue; failed to record liabilities; value of U.S. shares owed to customers rose from ~$400M in 2020 to almost $4B in 2026; SEC seeks injunctions, disgorgement with prejudgment interest, civil penalties, officer-and-director bar against Turlov; Turlov also charged with misleading auditors; Freedom denies allegations, says no customer or investor suffered harm; shares fell ~25% Dec 4, wiping out ~$2.8B market value; Turlov elected FIDE president Sept 2026 (110-85 over Wadim Rosenstein); Hindenburg Research Aug 15, 2023 report flagged fake revenue and non-execution of trades (former executive quote); board-commissioned external review (Morgan Lewis + Forensic Risk Alliance, Jan 25, 2024) found allegations not supported by evidence; SEC questioning since 2021; Wells notice March 2026; 65-page complaint; civil charges only, no court ruling",
+          "sources": [
+            "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+            "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04",
+            "http://www.fool.com/investing/2026/12/05/freedom-holding-stock-just-crashed-25-after-an-sec-lawsuit-here-s-what-shareholders-need-to-know/",
+            "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
+            "https://www.sec.gov/Archives/edgar/data/924805/000092480524000010/ex991frhc-externalreviewpr.htm"
+          ]
+        },
+        {
+          "name": "Galata Chemicals LLC (subsidiary of Artek Surfin Chemicals Ltd.) agrees to pay $2,902,879 to resolve FCA allegations (announced Dec 4, 2026, USAO D.N.J.) \u2014 Feb 2021 PPP loan of $1,999,900, certified no more than 300 employees, but counting foreign affiliates headcount exceeded 300; loan forgiven principal + interest; relator K3 Analytics LLC (data analytics firm) receives ~$290,287 (10%); case U.S. ex rel. K3 Analytics LLC v. Galata Chemicals LLC (D.N.J.); allegations only, no determination of liability; Galata cooperated; third PPP settlement in three days after Derichebourg (Dec 3) and Turbo Air (Dec 4)",
+          "sources": [
+            "https://courtscast.com/us-galata-chemicals-ppp-false-claims-settlement/",
+            "https://wisevoter.com/world/us/nj/2026/12/04/galata-chemicals-settles-ppp-loan-false-claims-case",
+            "https://courtpls.com/"
+          ]
+        },
+        {
+          "name": "Operation Ghostbusters \u2014 DOJ Fraud Section and FBI with Kenyan authorities arrested five suspects in Kenya in a 'ghost student' scheme that stole $1.8M in federal student aid through fraudulent applications using stolen identities; sixth suspect sought; student aid fraud is a WHIP priority area",
+          "sources": [
+            "https://courtpls.com/"
+          ]
+        },
+        {
+          "name": "CFTC final rule approved Sept 11, 2026 (Release No. 9297-26, Rule 165.9(d)) \u2014 30% presumption for whistleblower awards of $5M or less, subject to Commission discretion and regulatory factors, modeled on SEC Rule 21F-6(c), effective 30 days after Federal Register publication; context: FY2026 record $193M across 16 awards, 1,695 tips/complaints/referrals, 107 award applications, first FY2027 grant Dec 4 (Final Order No. 27-WB-02); presumption governs amount, not eligibility \u2014 Kitchen/Jennions original-source denials (D.C. Cir. June 5, 2026) still apply",
+          "sources": [
+            "https://www.cftc.gov/PressRoom/PressReleases/9297-26",
+            "https://www.jdsupra.com/legalnews/the-desk-december-edition-9055932/",
+            "https://www.whistleblowerllc.com/sec-cftc-whistleblower-awards-2026/",
+            "https://thewellermengroup.com/cftc-denies-whistleblower-payout-as-dc-circuit-narrows-original-source-rule/"
+          ]
+        },
+        {
+          "name": "Tech angle \u2014 How a phantom-share fraud gets found and proved: short-seller forensic research (Hindenburg 2023, former executive, Belize IPO pipeline) plus regulatory trade reconciliation: customer statements vs. exchange executions, clearing and custody records; commission revenue vs. trades actually executed; running liability ledger ($400M to $4B); lesson that a company-commissioned external review clearing the company (Jan 2024) is not a regulatory finding; SEC whistleblower program pays 10-30%",
+          "sources": [
+            "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+            "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04",
+            "https://www.sec.gov/Archives/edgar/data/924805/000092480524000010/ex991frhc-externalreviewpr.htm"
+          ]
+        }
+      ],
+      "practice_note": "CFTC 30% presumption for smaller whistleblower awards \u2014 final rule approved Sept 11, 2026 (Release No. 9297-26, Rule 165.9(d)): presumption of a 30% award when the maximum possible award is $5M or less, subject to Commission discretion and regulatory factors, modeled on SEC Rule 21F-6(c); context is a record FY2026 ($193M across 16 awards, 1,695 tips, 107 applications) and the first FY2027 grant Dec 4; the presumption governs amount, not eligibility \u2014 Kitchen/Jennions original-source denials (D.C. Cir. June 5, 2026) still apply; for the biggest cases the Commission still weighs the usual factors"
+    },
+    {
+      "guid": "ep-666dac48-7336-4226-8246-fdfbfa8f8ad1",
+      "slug": "against-the-fraud-daily-monday-december-7-2026-2026-12-07",
+      "title": "Against the Fraud Daily - Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "duration_secs": 767,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-666dac48-7336-4226-8246-fdfbfa8f8ad1.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-07-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-07.md",
+      "cases": [
+        {
+          "name": "Emylee Thai / ApolloMDx LLC \u2014 returned from Vietnam to S.D. Tex. (DOJ announced Dec 4, 2026); superseding indictment alleges ~$142M false Medicare genetic-testing claims Dec 2019\u2013May 2022, medically unnecessary, kickback-induced, fabricated doctors' orders, ~$95M paid; separate indictment alleges directing remote deletion of seized-device data; allegedly cut GPS ankle monitor and fled by private plane to Vietnam on false identity; sixth FBI Most Wanted Fraudsters return; indictment is allegation only, presumed innocent",
+          "sources": [
+            "https://www.justice.gov/usao-sdtx/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
+            "https://kxno.iheart.com/content/2026-12-04-fbis-most-wanted-fraudster-returned-to-us-after-cutting-off-ankle-monitor-fleeing-to-vietnam/"
+          ]
+        },
+        {
+          "name": "Dr. Richard Keech \u2014 pleaded guilty Dec 3, 2026 to one count health care fraud; medical director for Blue Cross Hospice and Atlantica Management; false terminal-illness certifications May 2021\u2013Oct 2025, ~$10.1M Medicare loss, 94% live discharges; sentencing Aug 5, 2027, max 10 years",
+          "sources": [
+            "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
+            "https://www.justice.gov/usao-cdca/pr/former-medical-director-north-hollywood-hospice-companies-pleads-guilty-101-million"
+          ]
+        },
+        {
+          "name": "Tech angle \u2014 laboratory/genetic-testing fraud analytics: claim-level patterns, ordering-provider mismatches, fabricated orders, kickback trails; CMS Center for Program Integrity advanced analytics, >$73.2M lab payment denials and ~$38.8M suspensions in 2026",
+          "sources": [
+            "https://www.cms.gov/files/document/cpi-genetic-testing-fraud-scheme-factsheet.pdf",
+            "https://www.justice.gov/usao-sdtx/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme"
+          ]
+        }
+      ],
+      "practice_note": "Sen. Grassley Nov 24, 2026 letter challenging DOJ September 2026 policy to consider/revisit dismissal of declined qui tam cases, citing Crescent Dunes ($275M Treasury grant allegation; DOJ declined June 2023, moved to dismiss Nov 2024, granted July 2025 without merits ruling, appeal pending); post-declination dismissal historically <0.3% of nearly 5,000 cases 2020\u20132025; DOJ response due Dec 8, 2026"
+    },
+    {
+      "guid": "ep-3ca62467-2aa0-41d4-b298-6b79e8bf59bf",
+      "slug": "against-the-fraud-daily-tuesday-december-8-2026-2026-12-08",
+      "title": "Against the Fraud Daily - Tuesday, December 8, 2026",
+      "date": "2026-12-08",
+      "duration_secs": 741,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-3ca62467-2aa0-41d4-b298-6b79e8bf59bf.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-08-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-08.md",
+      "cases": [
+        {
+          "name": "31 foreign nationals indicted in alleged ACA enrollment fraud scheme (W.D. Mo., announced Dec 7, 2026)",
+          "amount": "~$730M Treasury premium payments; at least $9M alleged commissions",
+          "source": "https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme"
+        },
+        {
+          "name": "Rhythm Management Group / Rhonda Bray FCA settlement with factual admissions (S.D.N.Y., announced Dec 7, 2026)",
+          "amount": "$7.5M plus interest",
+          "source": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-75-million-settlement-diagnostic-testing-facility-and-its-former"
+        }
+      ],
+      "practice_note": "Rhythm Management Group $7.5M FCA settlement with extensive factual admissions \u2014 remote cardiac monitoring claims listed a frequently empty Brooklyn office as place of service (Feb 2017\u2013Apr 2021), New York rate about five times Maryland/D.C.; a real service can carry a false payment-condition field, and admissions change follow-on risk"
+    },
+    {
+      "guid": "ep-1d1723fc-ae20-4a62-9e4a-44b3c82f2ac2",
+      "slug": "against-the-fraud-daily-wednesday-december-9-2026-2026-12-09",
+      "title": "Against the Fraud Daily - Wednesday, December 9, 2026",
+      "date": "2026-12-09",
+      "duration_secs": 908,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-1d1723fc-ae20-4a62-9e4a-44b3c82f2ac2.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-09-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-09.md",
+      "cases": [
+        {
+          "name": "SOH of Texas, Samson Liu, PLLC (SOH Dental) FCA settlement (N.D. Tex., announced Dec 8, 2026)",
+          "amount": "$3.9M",
+          "relator": "Dr. Rahul Patel ($975,000)",
+          "source": "https://www.justice.gov/usao-ndtx/pr/former-operator-texas-dental-practices-agrees-pay-39-million-resolve-allegations-false"
+        },
+        {
+          "name": "Heritage Products, Inc. PPP FCA settlement (D. Del., announced Dec 8, 2026)",
+          "amount": "$1,788,010.41",
+          "source": "https://www.justice.gov/usao-de/pr/indiana-company-pay-more-178-million-resolve-false-claims-act-allegations-related"
+        }
+      ],
+      "practice_note": "AKS-to-FCA bridge (42 U.S.C. 1320a-7b(g)): a real service can carry legal falsity; circuit split on 'resulting from' causation (connection vs but-for in Sixth/Eighth Circuits); Patel $975K = 25% of $3.9M sits at the boundary of intervened/declined relator-share ranges and does not alone prove intervention"
     }
-   ],
-   "practice_note": "CMMC Phase II non-deadline (Nov 10, 2026); Phase I / DFARS 252.204-7012 / NIST 800-171 still in force",
-   "pilot": true
-  },
-  {
-   "guid": "ep-85c74da8-5596-44c3-a0fa-6cadfe939825",
-   "slug": "against-the-fraud-daily-tuesday-november-10-2026-2026-11-10",
-   "title": "Against the Fraud Daily - Tuesday, November 10, 2026",
-   "date": "2026-11-10",
-   "duration_secs": 486,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-85c74da8-5596-44c3-a0fa-6cadfe939825.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-10-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-10.md",
-   "cases": [
-    {
-     "name": "Lab Genomics LLC / Leena Dalal",
-     "amount": "$1.25M",
-     "relator": "Sunil Wadhwa and Ken Newton",
-     "source": "https://www.justice.gov/usao-edca/pr/california-laboratory-and-its-owner-pay-125m-settle-allegations-kickbacks-marketers"
-    },
-    {
-     "name": "Quest Diagnostics",
-     "amount": "$13,014,576 plus interest",
-     "relator": "Gerard Abate, Lori Anderson, Douglas S. Rabin",
-     "source": "https://oig.hhs.gov/fraud/enforcement/quest-diagnostics-inc-pays-over-13-million-to-settle-allegations-of-providing-illegal-kickbacks-to-doctors-and-health-care-executives/"
-    }
-   ],
-   "practice_note": "Eleventh Circuit, United States ex rel. Zafirov v. Florida Medical Associates (Sep 1, 2026): qui tam provisions survive Appointments Clause challenge; Take Care and Vesting Clause challenges remanded"
-  },
-  {
-   "guid": "ep-875e437a-ac79-4d38-a480-2f878d19e4ca",
-   "slug": "against-the-fraud-daily-wednesday-november-11-2026-2026-11-11",
-   "title": "Against the Fraud Daily - Wednesday, November 11, 2026",
-   "date": "2026-11-11",
-   "duration_secs": 471,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-875e437a-ac79-4d38-a480-2f878d19e4ca.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-11-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-11.md",
-   "cases": [
-    {
-     "name": "Premier Medical Group, P.C.",
-     "amount": "$2.8M",
-     "source": "https://www.justice.gov/usao-mdtn/pr/premier-medical-group-agrees-pay-28-million-resolve-false-claims-act-allegations-0"
-    }
-   ],
-   "practice_note": "DOJ/HHS Healthcare FCA Self-Disclosure Pilot Program (announced Oct 22, 2026): 1.25-1.6x base repayment, no admissions, no CIA, submissions due Apr 22, 2027; DOJ Civil Division head Brett Shumate resigned Nov 9, 2026"
-  },
-  {
-   "guid": "ep-c72f99b6-75f1-472c-8265-1aa0c9f2e61d",
-   "slug": "against-the-fraud-daily-thursday-november-12-2026-2026-11-12",
-   "title": "Against the Fraud Daily - Thursday, November 12, 2026",
-   "date": "2026-11-12",
-   "duration_secs": 523,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-c72f99b6-75f1-472c-8265-1aa0c9f2e61d.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-12-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-12.md",
-   "cases": [
-    {
-     "name": "Dana-Farber Cancer Institute",
-     "amount": "$15M",
-     "relator": "Sholto David",
-     "source": "https://www.justice.gov/usao-ma/media/1421001/dl"
-    }
-   ],
-   "practice_note": "M.D. Fla., U.S. ex rel. 3DQA LLC v. Theken Companies (2026): nine-figure qui tam dismissed with prejudice on first-to-file; FCA anti-retaliation provision does not cover post-employment conduct"
-  },
-  {
-   "guid": "ep-d4c8d617-359a-4cf2-a08e-d80ef9c1fb4f",
-   "slug": "against-the-fraud-daily-friday-november-13-2026-2026-11-13",
-   "title": "Against the Fraud Daily - Friday, November 13, 2026",
-   "date": "2026-11-13",
-   "duration_secs": 623,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-d4c8d617-359a-4cf2-a08e-d80ef9c1fb4f.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-13-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-13.md",
-   "cases": [
-    {
-     "name": "Clarksville Pain Institute / Pain Institute of Nashville",
-     "amount": "$1.5M",
-     "relator": "Krista Nicholson",
-     "source": "https://www.justice.gov/usao-mdtn/pr/clarksville-pain-management-clinic-and-managers-agree-pay-15-million-resolve-false"
-    }
-   ],
-   "practice_note": "Deloitte $21.5M Civil Rights Fraud Initiative settlement (Aug 25, 2026): organizational relator American Alliance for Equal Rights received $4.3M (20%); separate Florida and Indiana settlements $1.2M each; cooperation credit under DOJ guidelines"
-  },
-  {
-   "guid": "ep-ab4ee7f9-6def-4236-9850-80fd26ae1277",
-   "slug": "against-the-fraud-daily-saturday-november-14-2026-2026-11-14",
-   "title": "Against the Fraud Daily - Saturday, November 14, 2026",
-   "date": "2026-11-14",
-   "duration_secs": 627,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-ab4ee7f9-6def-4236-9850-80fd26ae1277.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-14-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-14.md",
-   "cases": [
-    {
-     "name": "Johnson Controls Inc. / Johnson Controls Fire Protection LP / Johnson Controls Security Solutions LLC",
-     "amount": "$5M",
-     "relator": "Kelly Vance and David Thomas",
-     "source": "https://www.justice.gov/opa/pr/hvac-supplier-johnson-controls-inc-and-two-subsidiaries-agree-pay-5-million-settle"
-    }
-   ],
-   "practice_note": "Fifth Circuit affirmed dismissal of Brook Jackson v. Ventavia Research Group / Pfizer / Icon qui tam (Nov 13, 2026, Judge Willett), applying Polansky v. Executive Health Resources (2023); government declined intervention Jan 2022, later moved to intervene to dismiss; lesson: DOJ dismissal latitude is wide, late-intervention fight is uphill, build the retaliation record early"
-  },
-  {
-   "guid": "ep-56c92b16-3428-438c-bd7b-48f8e7eba814",
-   "slug": "against-the-fraud-daily-sunday-november-15-2026-2026-11-15",
-   "title": "Against the Fraud Daily - Sunday, November 15, 2026",
-   "date": "2026-11-15",
-   "duration_secs": 536,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-56c92b16-3428-438c-bd7b-48f8e7eba814.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-15-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-15.md",
-   "cases": [
-    {
-     "name": "Michael Bacon (former Wells Fargo chief security officer) v. SEC",
-     "amount": "$179.5M preliminary award cut to $54.5M",
-     "relator": "Michael Bacon",
-     "source": "https://www.whistleblow.co/news/wells-fargo-whistleblower-sec-award-3rd-circuit/"
-    }
-   ],
-   "practice_note": "Smith v. U.S. Department of Housing and Urban Development (D. Guam Oct. 29, 2026): Jarkesy applied to the Administrative False Claims Act, $735,372 HUD award vacated on Seventh Amendment jury-trial grounds; single district court decision, not nationwide; FY2025 NDAA raised AFCA per-claim cap from $150K to $1M"
-  },
-  {
-   "guid": "ep-4cdd7b89-ad7a-411e-bd27-33defcf0a2a2",
-   "slug": "against-the-fraud-daily-monday-november-16-2026-2026-11-16",
-   "title": "Against the Fraud Daily - Monday, November 16, 2026",
-   "date": "2026-11-16",
-   "duration_secs": 600,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-4cdd7b89-ad7a-411e-bd27-33defcf0a2a2.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-16-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-16.md",
-   "cases": [
-    {
-     "name": "SEC fiscal 2026 enforcement results",
-     "amount": "$158M+ awarded to 65 whistleblowers; $731M returned to harmed investors",
-     "relator": null,
-     "source": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026"
-    },
-    {
-     "name": "Interstate Group Holdings (Defense Personal Property Program survey scores)",
-     "amount": "$325,000",
-     "relator": null,
-     "source": "https://www.justice.gov/usao-sdil/pr/moving-company-agrees-settle-allegations-providing-payments-and-gifts-military-members"
-    }
-   ],
-   "practice_note": "CFTC final rule (effective Oct 16, 2026) creates a 30% presumption for whistleblower awards of $5M or less (~82% of meritorious awards expected to qualify); caution from Estate of Jennions v. CFTC (D.C. Cir. July 28, 2026) \u2014 award denial upheld where a media article, not the tip, prompted the investigation"
-  },
-  {
-   "guid": "ep-40a89f47-98ea-46b3-8230-6ec0cf81b1db",
-   "slug": "against-the-fraud-daily-tuesday-november-17-2026-2026-11-17",
-   "title": "Against the Fraud Daily - Tuesday, November 17, 2026",
-   "date": "2026-11-17",
-   "duration_secs": 538,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-40a89f47-98ea-46b3-8230-6ec0cf81b1db.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-17-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-17.md",
-   "cases": [
-    {
-     "name": "Firewater Investigations / Lancaster Services / Manhattan Legacy Services (PPP double-dip)",
-     "amount": "$1,005,186 combined",
-     "relator": null,
-     "source": "https://www.justice.gov/usao-edtn/pr/three-government-contractors-pay-more-1-million-following-improper-use-ppp-loans"
-    }
-   ],
-   "practice_note": "Eleventh Circuit, Brent Berry v. Native American Services Corp. (Nov 12, 2026): summary reversal of Appointments Clause dismissal under Zafirov; Take Care and Vesting Clause arguments remanded; five circuits have now rejected Appointments Clause challenges to qui tam"
-  },
-  {
-   "guid": "ep-f151354f-ccd2-40f5-9a6e-8839ae119a33",
-   "slug": "against-the-fraud-daily-wednesday-november-18-2026-2026-11-18",
-   "title": "Against the Fraud Daily - Wednesday, November 18, 2026",
-   "date": "2026-11-18",
-   "duration_secs": 643,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-f151354f-ccd2-40f5-9a6e-8839ae119a33.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-18-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-18.md",
-   "cases": [
-    {
-     "name": "InnovAge Holding Corp. (PACE senior care)",
-     "amount": "$36,000,000",
-     "relator": "Monita Poudyal and Karen Lapcewich ($4.5M share)",
-     "source": "https://www.justice.gov/usao-co/pr/pace-organization-innovage-agrees-pay-36m-resolve-false-claims-act-allegations-failing"
-    }
-   ],
-   "practice_note": "Capitated-payment FCA theory: the false claim is the fixed monthly PACE payment collected while care was not delivered; no corporate integrity agreement mentioned in the announcement; two relators/two suits resolved as one coordinated settlement with a single combined share"
-  },
-  {
-   "guid": "ep-9209e79a-f2d5-4b31-ad22-16b1359b75af",
-   "slug": "against-the-fraud-daily-thursday-november-19-2026-2026-11-19",
-   "title": "Against the Fraud Daily - Thursday, November 19, 2026",
-   "date": "2026-11-19",
-   "duration_secs": 590,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-9209e79a-f2d5-4b31-ad22-16b1359b75af.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-19-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-19.md",
-   "cases": [
-    {
-     "name": "Anthony \"Andy\" Sanborn / Win Win Win LLC d/b/a Concord Casino (EIDL pandemic relief misuse)",
-     "amount": "$510,454.44",
-     "relator": "No qui tam relator; government investigation (FBI, IRS-CI, U.S. Postal Inspection Service)",
-     "source": "https://www.justice.gov/usao-nh/pr/andy-sanborn-pays-more-500000-resolve-false-claims-act-allegations-related-misuse"
-    }
-   ],
-   "practice_note": "SEC Office of the Whistleblower FY2026 annual report: 29 awards reduced for unreasonable delay in reporting; 140 denials; Foot Locker $148,000 Rule 21F-17(a) penalty for separation agreements purporting to waive whistleblower award rights; 30% award presumption under Rule 21F-6(c) when maximum award is $5M or less"
-  },
-  {
-   "guid": "ep-6ebfaae8-7464-4003-8cda-db2b6884e7ac",
-   "slug": "against-the-fraud-daily-friday-november-20-2026-2026-11-20",
-   "title": "Against the Fraud Daily - Friday, November 20, 2026",
-   "date": "2026-11-20",
-   "duration_secs": 572,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-6ebfaae8-7464-4003-8cda-db2b6884e7ac.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-20-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-20.md",
-   "cases": [
-    {
-     "name": "Ruby Scott / Delta Home Health Care LLC (Medicare fraud fueled by illegal kickbacks)",
-     "amount": "$1,652,130.67 restitution",
-     "relator": "No qui tam relator; criminal prosecution (jury conviction May 2026, E.D. Mich.)",
-     "source": "https://www.justice.gov/opa/pr/michigan-home-health-care-agency-owner-sentenced-4-years-prison-16m-medicare-fraud-scheme"
-    }
-   ],
-   "practice_note": "Regeneron / Eylea causation: Nov 19, 2026 D. Mass. ruling that DOJ need not prove 'but-for' causation for the false-certification theory; Judge Saylor's but-for ruling for the AKS 'resulting from' theory affirmed by the First Circuit Feb 18, 2026 (joining Sixth and Eighth Circuits; Third Circuit requires only a 'link'); Judge Gorton's opposite conclusion in Teva; plead both theories"
-  },
-  {
-   "guid": "ep-e8c5cd3f-bd53-4b76-a88a-f732d1a22810",
-   "slug": "against-the-fraud-daily-saturday-november-21-2026-2026-11-21",
-   "title": "Against the Fraud Daily - Saturday, November 21, 2026",
-   "date": "2026-11-21",
-   "duration_secs": 674,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-e8c5cd3f-bd53-4b76-a88a-f732d1a22810.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-21-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-21.md",
-   "cases": [
-    {
-     "name": "Honeywell Aerospace Inc. ($2,042,518 cyber-FCA settlement; now a securities class action in D. Ariz., lead plaintiff deadline Nov 23, 2026)",
-     "amount": "$2,042,518 settlement",
-     "relator": "Rachel Tenney, former Honeywell IT employee; $375,823 share (qui tam No. 3:22-cv-129, W.D.N.C.)",
-     "source": "https://www.justice.gov/usao-wdnc/pr/honeywell-aerospace-inc-agrees-pay-over-2m-settle-false-claims-act-allegations-failing"
-    }
-   ],
-   "practice_note": "DOJ Justice Manual revisions Sept 18, 2026: Section 1-19.000 limits guidance-only FCA enforcement (enforcement must rest on legal requirements; guidance still usable for scienter, standards, and contractual incorporation); Section 4-4.111 requires a dismissal assessment in every declined qui tam and widens the first Granston factor from 'curbing meritless qui tams that facially lack merit' to 'curbing meritless qui tams'; DOJ may re-evaluate dismissal as litigation progresses"
-  },
-  {
-   "guid": "ep-00096791-9c2e-40c6-947a-99ead4cbc23f",
-   "slug": "against-the-fraud-daily-sunday-november-22-2026-2026-11-22",
-   "title": "Against the Fraud Daily - Sunday, November 22, 2026",
-   "date": "2026-11-22",
-   "duration_secs": 693,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-00096791-9c2e-40c6-947a-99ead4cbc23f.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-22-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-22.md",
-   "cases": [
-    {
-     "name": "Policing Insider Trading in Prediction Markets Act of 2026 (H.R. 11092, introduced Nov 20, 2026) \u2014 DOJ whistleblower program paying 10-30% of sanctions over $1M in prediction-market fraud cases; CFTC Nov 13 stay of Kalshi TRUMPSAY markets; Gabriel Perez CFTC settlement Aug 28, 2026 ($107,539.02 disgorgement + $65,000 penalty, three-year ban)",
-     "amount": "10-30% of sanctions over $1M (proposed awards); $172,539.02 total Perez sanctions",
-     "relator": "No relator; proposed DOJ program and CFTC enforcement action (Perez settled without admitting findings)",
-     "source": "https://casten.house.gov/media/press-releases/casten-and-lieu-introduce-bill-to-combat-insider-trading-on-prediction-markets"
-    }
-   ],
-   "practice_note": "SEC 90-day award-claim deadline under Rule 21F-10(b): Release No. 104614 (Jan 15, 2026, claim filed ~18 months late, medical-issues excuse rejected, 'extraordinary circumstances' narrowly defined) and Release No. 105185 (Apr 9, 2026, one claimant three months late, another timely but info did not lead to the action); 29 FY2026 awards cut for unreasonable delay in reporting"
-  },
-  {
-   "guid": "ep-588e5018-01a8-4eb1-8c6e-5f32fae911df",
-   "slug": "against-the-fraud-daily-monday-november-23-2026-2026-11-23",
-   "title": "Against the Fraud Daily - Monday, November 23, 2026",
-   "date": "2026-11-23",
-   "duration_secs": 749,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-588e5018-01a8-4eb1-8c6e-5f32fae911df.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-23-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-23.md",
-   "cases": [
-    {
-     "name": "Backward Hat Capital alleged $560M Ponzi scheme (SEC press release 2026-116 and CFTC release 9328-26, Nov 20, 2026) \u2014 AI-driven FX arbitrage pitch, ~$560M raised from 2,000+ investors since July 2022; $250M+ Ponzi-like payments, $220M+ to founders; fake audit reports by Joseph Anderson; FBI arrests Nov 18, 2026; SDNY criminal charges; Kevin B. Duff appointed temporary receiver Nov 20, 2026",
-     "amount": "~$560M raised (SEC); $550M+ (CFTC); $600M+ (SDNY prosecutors); $250M+ Ponzi payments; $220M+ to founders",
-     "relator": "No relator; parallel SEC/CFTC civil actions and SDNY criminal prosecution; allegations only, no liability findings",
-     "source": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering"
-    }
-   ],
-   "practice_note": "CFTC Whistleblower Program FY2026 annual report (Oct 2026): record year \u2014 awards totaling over $193M, 28 final award determinations (most in a single fiscal year), 1,695 Form TCRs, 107 WB-APPs, $580M awarded since 2014, $4.5B in penalties remitted to Treasury; 10 awards in Sept 2026 totaling $150M+; Sept 11, 2026 final rule presuming 30% award when max award is $5M or less; backlog being cleared; one determination (26-WB-25) reduced an award citing frivolous filings"
-  },
-  {
-   "guid": "ep-295df2e9-7c12-4c76-a8b9-52da16354d5b",
-   "slug": "against-the-fraud-daily-tuesday-november-24-2026-2026-11-24",
-   "title": "Against the Fraud Daily - Tuesday, November 24, 2026",
-   "date": "2026-11-24",
-   "duration_secs": 1002,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-295df2e9-7c12-4c76-a8b9-52da16354d5b.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-24-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-24.md",
-   "cases": [
-    {
-     "name": "CFTC grants over $11M in whistleblower awards to 14 whistleblowers (announced Nov 23, 2026, release 9329-26) \u2014 original information led to successful enforcement action against an extensive fraudulent scheme; CFTC does not disclose the specific action or exact award amounts (confidentiality); six additional claimants denied; $590M+ awarded since 2014, $5.1B+ in sanctions; record year for the program",
-     "amount": "Over $11M to 14 whistleblowers; $590M+ awarded since 2014; $5.1B+ in sanctions",
-     "relator": "14 CFTC whistleblowers, identities confidential; awards 10-30% of sanctions collected, paid from the Customer Protection Fund",
-     "source": "https://www.cftc.gov/PressRoom/PressReleases/9329-26"
-    },
-    {
-     "name": "North Carolina tax return preparers sentenced in pandemic-relief fraud scheme (Nov 23, 2026) \u2014 Whitnee Leach (office manager) 43 months prison + $13,890,697 restitution; Jeannie Negron (preparer) 6 months + $73,514 restitution; business owner Nejlai Mitchell sentenced Oct 1 to 60 months; April 2022-May 2023 false returns claiming paid sick and family leave credits; ~$23.9M in fraudulent refund claims, IRS paid out more than $13M; part of DOJ/IRS National Tax Enforcement Surge (76 defendants, $490M+ intended loss)",
-     "amount": "~$23.9M in fraudulent refund claims; more than $13M paid out; $13,890,697 restitution (Leach)",
-     "relator": "No relator; criminal prosecution by the National Fraud Enforcement Division and IRS Criminal Investigation; all eight defendants pleaded guilty",
-     "source": "https://www.justice.gov/opa/pr/north-carolina-return-preparers-sentenced-prison-pandemic-relief-fraud-scheme"
-    }
-   ],
-   "practice_note": "Fifth Circuit, United States ex rel. Jackson v. Ventavia Research Group (No. 24-40564, Nov 13, 2026) \u2014 dismissal affirmed under Polansky, but Judge Willett's concurrence raises 'serious constitutional pause' over qui tam under Article II (Appointments Clause 'closer question'; Vesting and Take Care Clauses 'a distinct \u2014 and stronger \u2014 problem'); Chief Judge Elrod: concerns 'no doubt en banc worthy,' 'it may be time for our en banc court to revisit' Riley v. St. Luke's (5th Cir. 2001 en banc); Judges Ho and Duncan raised similar concerns in 2025 \u2014 four Fifth Circuit judges now questioning; overturning Riley would create a circuit split and the issue is likely to reach the Supreme Court"
-  },
-  {
-   "guid": "ep-dc294f56-10d6-4a37-88d4-ad722f59bc7a",
-   "slug": "against-the-fraud-daily-wednesday-november-25-2026-2026-11-25",
-   "title": "Against the Fraud Daily - Wednesday, November 25, 2026",
-   "date": "2026-11-25",
-   "duration_secs": 815,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-dc294f56-10d6-4a37-88d4-ad722f59bc7a.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-25-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-25.md",
-   "cases": [
-    {
-     "name": "DOJ largest-ever anti-scam crackdown (announced Nov 24, 2026) \u2014 400+ cases against 800+ defendants in 85 federal districts; $8B+ in intended victim losses recovered; Operation Blackout seized nearly $17B, 14,000+ devices, 29+ scam compounds dismantled; Operation Level Up prevented $143M+ in losses since March 6, 2026; Georgia prison jury-duty scam, Mexican list broker, Southeast Asian crypto scam centers charged; Executive Order 14390",
-     "amount": "$8B+ in intended victim losses recovered; nearly $17B seized/restrained by Operation Blackout",
-     "relator": "Criminal enforcement surge; no qui tam relator announced",
-     "source": "https://www.justice.gov/opa/pr/justice-department-announces-largest-ever-crackdown-scammers-targeting-over-800-defendants"
-    },
-    {
-     "name": "AcuMedGroup LLC and owner Cecilia Rusnak agree to pay $500,000 to resolve FCA allegations (announced Nov 24, 2026, M.D. Fla.) \u2014 submitted inflated VA acupuncture claims that did not meet minimum time requirements, Feb 24, 2016\u2013Mar 10, 2022; allegations only, no determination of liability",
-     "amount": "$500,000",
-     "relator": "No relator announced; investigated by USAO M.D. Fla. and VA OIG",
-     "source": "https://www.justice.gov/usao-mdfl/pr/acupuncture-provider-agrees-pay-500000-settle-false-claims-act-liability"
-    },
-    {
-     "name": "First Circuit revives PPP qui tam suit against private equity firms, United States ex rel. James R. Berkley v. Ocean State / New Harbor Capital (Nov 24, 2026) \u2014 reversal of D.R.I. summary judgment on the FCA public disclosure bar; Judge Seth R. Aframe writing; PPP loan misrepresentation allegations; New Harbor entities did not themselves apply for PPP loans",
-     "amount": "No amount stated; PPP loan misrepresentation allegations",
-     "relator": "James R. Berkley",
-     "source": "https://news.bloombergtax.com/health-law-and-business/whistleblower-gets-revival-of-suit-against-private-equity-firms"
-    },
-    {
-     "name": "Mortgage document fraud guilty pleas (Nov 23\u201324, 2026, M.D. Fla.) \u2014 Richard Exposito, licensed loan officer, conspiracy to commit bank fraud with document preparer Kiomy Torres (Dec 2016\u2013Jul 2019); Desean Ford, Jacksonville broker, false statement on VA-guaranteed loan with altered bank statements (+$90,000) and fake pay stubs/W-2s; loan funded $245,520, forfeiture $245,520; payroll company subpoena showed no record",
-     "amount": "$245,520 loan funded and forfeited (Ford)",
-     "relator": "Criminal pleas; no relator",
-     "source": "https://www.justice.gov/usao-mdfl/pr/licensed-mortgage-loan-officer-pleads-guilty-bank-fraud-conspiracy"
-    }
-   ],
-   "practice_note": "First Circuit, United States ex rel. James R. Berkley v. Ocean State / New Harbor Capital (Nov 24, 2026) \u2014 reversal of D.R.I. summary judgment (Chief Judge John J. McConnell Jr., Sept 26, 2025) that had held the suit barred by the FCA public disclosure bar; Judge Seth R. Aframe writing; bar turns on whether allegations are substantially similar to publicly disclosed information, with an original-source exception; contrast Golden Empire Mortgage (E.D. Cal. Aug 5, 2024), where a relator relying only on PandemicOversight.gov data was barred; repackaging a public database is likely barred, independent investigation plus non-public detail can survive"
-  },
-  {
-   "guid": "ep-70cc666c-fb6a-4557-ba43-9141c3333cf1",
-   "slug": "against-the-fraud-daily-thursday-november-26-2026-2026-11-26",
-   "title": "Against the Fraud Daily - Thursday, November 26, 2026",
-   "date": "2026-11-26",
-   "duration_secs": 660,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-70cc666c-fb6a-4557-ba43-9141c3333cf1.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-26-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-26.md",
-   "cases": [
-    {
-     "name": "United States ex rel. Veteran Marketing LLC v. Respironics, Inc. (Philips RS North America LLC), No. 2:21-cv-00853, E.D. Pa. \u2014 Chief Judge Wendy Beetlestone opinion issued Nov 24, 2026 (reported Nov 25): motion to dismiss denied in part, granted in part; whistleblower alleged Chinese-made CPAP masks and machines sold to the VA in violation of the Buy American Act and Trade Agreements Act; masks shipped from China in boxes marked 'Made in China,' 10-15 seconds of hand assembly, repackaged without the marking; CPAP blowers also made in China; sales via distributor First Nation Group LLC under FSS contracts (2010 and Dec 2018); 2018 emails warned not to ship samples directly to the VA because of 'Made in China' packaging; counts under 3729(a)(1)(A)-(B) survive under Rule 9(b); reverse false claim count (a)(1)(G) dismissed as redundant; government declined to intervene; allegations only",
-     "amount": "No amount stated; Buy American / Trade Agreements Act qui tam, motion to dismiss stage",
-     "relator": "Veteran Marketing LLC",
-     "source": "https://www.law360.co.uk/health/articles/2559912/philips-can-t-escape-fca-suit-over-chinese-made-cpaps"
-    },
-    {
-     "name": "YDH Express Inc. / YDH Int'l Inc. / owner Yizhao Hou agree to pay $300,000 and permanently cease using USPS (court-ordered settlement Nov 25, 2026, E.D.N.Y.) \u2014 shipped thousands of parcels bearing counterfeit USPS labels received from customers in China; suit filed May 2025; TRO May 16, 2025, preliminary injunction June 6, 2025; docket 25-CV-2719 (NCM); allegations only, no determination of liability",
-     "amount": "$300,000",
-     "relator": "No relator; government enforcement action (USAO E.D.N.Y., USPIS, CBP)",
-     "source": "https://www.justice.gov/usao-edny/pr/district-court-orders-queens-based-logistics-company-affiliate-and-their-owner-pay"
-    },
-    {
-     "name": "Article II constitutionality of qui tam \u2014 Beetlestone rejects Philips' Appointments Clause challenge (relators hold no continuing position, cannot be replaced; relies on Zafirov, 11th Cir. 2026) and Take Care/Vesting challenge (qui tam history plus government retained control: intervene, dismiss, veto settlement, stay discovery); contrast Fifth Circuit Jackson v. Ventavia concurrence (Nov 13, 2026, Judge Willett)",
-     "amount": "No amount stated; constitutional ruling in motion-to-dismiss opinion",
-     "relator": "Veteran Marketing LLC (constitutional challenge raised by defendant Philips)",
-     "source": "https://app.midpage.ai/document/veteran-marketing-llc-v-respironics--1201ef29-5213-4b71-897d-b32aa1ffd67e"
-    }
-   ],
-   "practice_note": "E.D. Pa., United States ex rel. Veteran Marketing LLC v. Respironics, Inc. (Philips), Chief Judge Wendy Beetlestone, opinion Nov 24, 2026 \u2014 rejects Article II constitutional challenge to qui tam: Appointments Clause (relators hold no continuing position, cannot be replaced by another relator; relies on Zafirov, 11th Cir. 2026) and Take Care/Vesting Clauses (qui tam history before and after the founding plus government retained control \u2014 intervene, dismiss, veto settlement, stay discovery); contrast Fifth Circuit Jackson v. Ventavia concurrence (Nov 13, 2026, Judge Willett, 'serious constitutional pause'; Chief Judge Elrod: en banc worthy); expect the Article II motion in declined qui tam cases and prepare the answer before filing"
-  },
-  {
-   "guid": "ep-51933fc1-f855-4785-b5cc-0809aa87562c",
-   "slug": "against-the-fraud-daily-friday-november-27-2026-2026-11-27",
-   "title": "Against the Fraud Daily - Friday, November 27, 2026",
-   "date": "2026-11-27",
-   "duration_secs": 779,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-51933fc1-f855-4785-b5cc-0809aa87562c.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-27-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-27.md",
-   "cases": [
-    {
-     "name": "NovaTech / NovaTechFx crypto Ponzi judgment \u2014 NY Supreme Court Justice Anar Rathod Patel signed monetary judgment Nov 24, 2026 (announced by NY AG Letitia James Nov 25), ordering founders Cynthia and Eddy Petion plus Nova Tech Ltd., NovaTech Advisors LLC, NovaPay LLC to pay $1,367,023,585 jointly and severally ($1,134,549,691 disgorgement + $232,473,894 prejudgment interest at 9%); hundreds of thousands of investors worldwide incl. 11,000 New Yorkers; targeted Haitian communities via Creole-language promotion and faith/community groups; promised 2-4% weekly returns; investors deposited $1,160,544,294 in crypto into NovaTech wallets; SEC Aug 2024 complaint alleged $650M+ from 200,000+ investors 2019-2023, only a small fraction traded; suit filed June 6, 2024 under Martin Act + Executive Law 63(12); default judgment Aug 4, 2025 after Petions fled, permanent industry ban; judgment is an order to pay, not money recovered; founders' whereabouts unknown",
-     "amount": "$1,367,023,585",
-     "relator": "No relator; New York Attorney General enforcement action",
-     "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-wins-13-billion-judgment-against-crypto-scammers-who"
-    },
-    {
-     "name": "Keith Williams (48) and son Jamari Lewis (28) of West Hempstead, NY pleaded guilty in E.D.N.Y. in $600M COVID tax-credit scheme (DOJ announced Nov 24, 2026) \u2014 8,000+ false employment tax returns claiming Employee Retention Credit and paid sick/family leave credit via purported credit repair business Credit Reset; IRS paid ~$46M; restitution $46,756,084.89; forfeiture $4,848,998.44 (Williams) and $671,511.11 (Lewis); Williams pleaded Nov 24 (conspiracy + wire fraud, up to 5 + 30 years), Lewis pleaded Nov 19 (wire fraud, up to 30 years), Lewis sentencing April 19, 2027; investigated by IRS-CI, USPIS, HSI",
-     "amount": "$600M sought; ~$46M paid by IRS",
-     "relator": "No relator; DOJ criminal prosecution",
-     "source": "https://www.justice.gov/opa/pr/new-york-father-and-son-plead-guilty-600m-covid-tax-fraud-scheme"
-    },
-    {
-     "name": "CFTC Notice of Covered Action No. 2026-008 (posted Nov 24, 2026) \u2014 90-day whistleblower award-claim window for Staryk/Magestic options fraud case, Form WB-APP claims due Feb 22, 2027; underlying default judgment Sept 14, 2026 (D. Conn. 24-CV-1561): $547,616 restitution + $5,907,720 civil penalty, 26 retail clients, ~$600,000 taken 2021-2022, trading never happened, Staryk already permanently banned; relief defendants Solerti-Coto and Global Financial Institution LLC disgorged $110,509.86; awards 10-30% of sanctions collected; clock starts at notice date, not judgment date",
-     "amount": "$6,455,336 court-ordered total (restitution + penalty)",
-     "relator": "Whistleblower award-claim window; no relator named",
-     "source": "https://www.whistleblower.gov/notices/2026-008"
-    },
-    {
-     "name": "FBI sting in United States v. Juan Ricardo Palacio Escobar (D.R.I. No. 1:26-cr-00096) \u2014 RansomwareHelp co-founder/CTO indicted Nov 18, 2026 on three wire fraud counts (announced Nov 25), allegedly secretly paid ransomware actors and billed victims more, scheme Oct 2020-June 2026; June 2026 FBI undercover operation posed as both victim company and ransomware gang; Palacio paid ~$6,000 in Bitcoin for decryption key, billed fake victim ~$13,260 + $2,750 diagnostic fee ($16,010 total); arrested Oct 22 in Las Vegas, released on pretrial conditions Nov 20; up to 20 years per count; indictment is allegation only",
-     "amount": "~$6,000 paid vs ~$16,010 billed in the sting; scheme proceeds used to buy Florida properties",
-     "relator": "No relator; DOJ criminal prosecution",
-     "source": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks"
-    }
-   ],
-   "practice_note": "CFTC Notice of Covered Action No. 2026-008 (posted Nov 24, 2026) \u2014 90-day whistleblower award-claim window for the Staryk/Magestic options fraud case; Form WB-APP claims due Feb 22, 2027; awards 10-30% of sanctions collected; the clock starts at the notice date, not the September 14, 2026 default judgment date; the notice is not a determination that a tip led to the action or that an award will be paid; same discipline as the SEC 90-day deadline \u2014 file the application tying the client's information to the enforcement action before the deadline"
-  },
-  {
-   "guid": "ep-93988c34-d097-4e7a-b985-9a8230efa6d6",
-   "slug": "against-the-fraud-daily-saturday-november-28-2026-2026-11-28",
-   "title": "Against the Fraud Daily - Saturday, November 28, 2026",
-   "date": "2026-11-28",
-   "duration_secs": 781,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-93988c34-d097-4e7a-b985-9a8230efa6d6.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-28-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-28.md",
-   "cases": [
-    {
-     "name": "Pines Care Research Center LLC \u2014 DOJ announced Nov 23, 2026 that a federal jury in S.D. Fla. convicted Dr. Jaynier Moya, 50 (co-owner, principal investigator), and coordinators Luis Montano, 56, and Yuniarka Garcia, 41, of wire fraud and conspiracy to commit wire fraud; Luis Cuza, 42, convicted of conspiracy; Alexandra Olivera, 38, pleaded guilty Aug 2026. Scheme from no later than 2019: fabricated data in clinical trials of prospective asthma treatments for an unnamed pharma sponsor \u2014 used ID documents of people who never participated to create false subject records, falsified records to show they took study medication and completed protocol testing, paid stand-ins to undergo tests and attributed that data to the purported subjects, submitted fabricated data to the sponsor to obtain payment for research not carried out. Sentencing Feb 9, 2027 for the four (max 80 years for Moya/Montano/Garcia, 20 years for Cuza); Olivera sentencing Dec 15, 2026. FDA Office of Criminal Investigations, Miami Field Office investigated; case first public June 10, 2026 indictment. Jury convictions, not allegations; latest in a run of South Florida clinical-trial data fraud prosecutions",
-     "amount": "No amount stated; criminal convictions \u2014 jury verdict, sentencing February 9, 2027",
-     "relator": "No relator; federal criminal prosecution (FDA OCI investigation)",
-     "source": "https://www.justice.gov/opa/pr/florida-doctor-and-medical-research-employees-convicted-falsifying-data-clinical-trials-new"
-    },
-    {
-     "name": "DOJ Super Intelligence Task Force (DOJ-SITF) \u2014 announced Nov 5, 2026 (Oct 13 internal memo), led by Associate AG Stanley Woodward and Associate Deputy AG Stephen Weiss; follows EO 14434 (Sept 29, 2026) directing use of 'Super Intelligence' for 'Artificial Intelligence'; absorbs the AI Litigation Task Force (Jan 2026); organizes criminal and civil AI enforcement, deconflicts investigations/cases, recommends priorities, point of contact with White House SI task force, coordinates affirmative civil litigation, develops guidance on prosecution and compliance evaluation; notification process for opening investigations and before charges/resolutions; no new offense created \u2014 enforcement under existing statutes; EO 60-day deadline for proposed legislative language on a federal SI definition falls Nov 28, 2026; FCA exposure angles: AI use in government payment claims, cybersecurity certifications, contract representations",
-     "amount": "No amount stated; announced government policy and enforcement coordination",
-     "relator": "No relator; DOJ policy announcement",
-     "source": "https://www.jdsupra.com/legalnews/doj-s-new-super-intelligence-task-force-6139622/"
-    }
-   ],
-   "practice_note": "DOJ Super Intelligence Task Force (announced Nov 5, 2026) \u2014 centralizes criminal and civil enforcement involving advanced AI under Associate AG Stanley Woodward and Associate Deputy AG Stephen Weiss; absorbs the January 2026 AI Litigation Task Force; develops guidance on prosecuting unlawful AI-related conduct and evaluating compliance measures; no new offense created, enforcement under existing statutes; FCA exposure where AI is used in government payment claims, cybersecurity certifications, or contract representations; EO 14434 sixty-day deadline for proposed legislative language on a federal definition of the term falls November 28, 2026"
-  },
-  {
-   "guid": "ep-acebacdf-9af2-48c2-9e0c-aebe1ca5430e",
-   "slug": "against-the-fraud-daily-sunday-november-29-2026-2026-11-29",
-   "title": "Against the Fraud Daily - Sunday, November 29, 2026",
-   "date": "2026-11-29",
-   "duration_secs": 869,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-acebacdf-9af2-48c2-9e0c-aebe1ca5430e.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-29-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-29.md",
-   "cases": [
-    {
-     "name": "Oklahoma Heart Hospital entities \u2014 $4.2M FCA settlement (announced Nov 24, 2026, W.D. Okla.): Aug 1, 2015\u2013Jul 31, 2021, non-emergency outpatient percutaneous cardiac interventions and CT scans without contrast for May-Thurner Syndrome alleged not reasonable and necessary; billed to Medicare, Medicaid, TRICARE, VA; qui tam by former Oklahoma Heart Hospital South employee, government intervened; no admission of liability; allegations only",
-     "sources": [
-      "https://www.justice.gov/usao-wdok/pr/oklahoma-hospitals-and-physician-group-pay-42-million-settle-allegations-submitting",
-      "https://www.beckershospitalreview.com/legal-regulatory-issues/oklahoma-heart-hospital-settles-false-claims-case-for-4-2m/",
-      "https://www.goodsurance.com/news/2026-11-28-oklahoma-heart-hospital-cardiac-false-claims-settlement"
-     ]
-    },
-    {
-     "name": "Fundsz / CFTC Notice of Covered Action No. 2026-009 (posted Nov 24, 2026): award claims due Feb 22, 2027; default judgment Sept 15, 2026 (M.D. Fla.) ordered Brian Early and Alisha Ann Kingrey to pay $15,732,455 restitution + $15,752,455 civil penalty; consent orders July 30, 2026 for Estate of Rene Larralde and Juan Pablo Valcarce",
-     "sources": [
-      "https://www.cftc.gov/PressRoom/PressReleases/9305-26?combine=&field_press_release_types_value=All&field_release_number_value=9305-26&prtid=All&year=all",
-      "https://www.whistleblower.gov/notices/2026-009"
-     ]
-    }
-   ],
-   "practice_note": "Gose v. Native American Services Corp., 11th Cir. Nov 12, 2026 (No. 25-12009, per curiam) \u2014 summary reversal of M.D. Fla. dismissal of FCA qui tam claims on Appointments Clause grounds; Zafirov (Sept 1, 2026) controls; vacated and remanded for Take Care/Vesting Clause arguments; second appellate confirmation in three months that the Appointments Clause attack fails in the Eleventh Circuit"
-  },
-  {
-   "guid": "ep-187562f0-4159-4d3c-abed-a1eebeea4c9c",
-   "slug": "against-the-fraud-daily-monday-november-30-2026-2026-11-30",
-   "title": "Against the Fraud Daily - Monday, November 30, 2026",
-   "date": "2026-11-30",
-   "duration_secs": 897,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-187562f0-4159-4d3c-abed-a1eebeea4c9c.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-11-30-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-11-30.md",
-   "cases": [
-    {
-     "name": "Independence Blue Cross \u2014 $22.5M FCA settlement (announced Sept 30, 2026, E.D. Pa.): Medicare Advantage risk adjustment, payment years 2017\u20132021; chart reviews added diagnosis codes providers had not reported but IBX allegedly did not withdraw provider-reported codes the same reviews did not substantiate, and certified data as accurate, complete, and truthful; $11.25M restitution; qui tam by Suzanne Crawford, former IBX risk adjustment director (filed under seal Nov 18, 2020, No. 20-cv-5818), $3,825,000 share (~17%); IBX denies contentions, no admission of liability; allegations only",
-     "sources": [
-      "https://www.justice.gov/opa/pr/independence-blue-cross-pay-225m-resolve-false-claims-act-allegations",
-      "https://www.frierlevitt.com/articles/independence-blue-cross-medicare-advantage-risk-adjustment-fca-settlement/",
-      "https://www.jdsupra.com/legalnews/independence-blue-cross-settles-alleged-1384757/",
-      "https://www.beckersasc.com/asc-coding-billing-and-collections/independence-blue-cross-to-pay-22-5m-over-inflated-diagnosis-codes/"
-     ]
-    },
-    {
-     "name": "Adelphi Technology LLC + researchers Elena Viugina and Vladimir Dobrokhotov pay $312,978.70 (announced Nov 16, 2026, W.D. Ky.): falsely certified federally funded SBIR/STTR research was performed in the U.S. while significant work was done overseas, including in Russia; awards from EPA, DOE, NASA; joint OIG investigation; allegations only",
-     "sources": [
-      "https://www.justice.gov/usao-wdky/pr/adelphi-technology-llc-and-researchers-pay-312978-settle-claims-federal-grant-research",
-      "https://oig.nasa.gov/news/adelphi-technology-llc-and-researchers-pay-312978-to-settle-claims-that-federal-grant-research-was-conducted-in-russia/"
-     ]
-    }
-   ],
-   "practice_note": "DOJ Fraud Whistleblower Incentive Program (WHIP), announced Oct 20, 2026 \u2014 first whistleblower program paying awards at the charging stage: $10,000\u2013$30,000 per distinct tip, $25M Treasury funding, three-year pilot; covers federal health care offenses + fraud on USDA, Labor, HHS, HUD, Education, VA, War, SBA programs; 'meaningfully participated' participants excluded; compliance/audit personnel info generally not 'original' unless 120+ days since internal report; awards entirely discretionary; tips at america.gov/fraud; sequencing advice vs. qui tam (civil, 15\u201330% share, years-long)"
-  },
-  {
-   "guid": "ep-3659b81f-94a1-4f9d-b805-8a25119b3afa",
-   "slug": "against-the-fraud-daily-tuesday-december-1-2026-2026-12-01",
-   "title": "Against the Fraud Daily - Tuesday, December 1, 2026",
-   "date": "2026-12-01",
-   "duration_secs": 914,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-3659b81f-94a1-4f9d-b805-8a25119b3afa.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-01-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-01.md",
-   "cases": [
-    {
-     "name": "Karl Storz Endoscopy-America Inc. \u2014 $53M FCA settlement (announced Nov 30, 2026, DOJ OPA + USAO D.N.J.): alleged kickbacks to hospitals and health care providers 2014\u20132019 via Centers of Excellence program (free/heavily discounted equipment), no-cost loans/loaner equipment, meals and hospitality, support for providers' educational/charitable efforts, research grants to physicians; $46,350,538.76 to the United States, $6,649,461.24 to states; qui tam by Victoria Browning and Charissa Shalat, former KSEA compliance department employees (No. 2:20-08730, D.N.J.), $8,750,000 share (~16.5%); allegations only, no determination of liability",
-     "sources": [
-      "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
-      "https://www.justice.gov/usao-nj/pr/medical-device-company-pay-53-million-resolve-false-claims-act-allegations-relating",
-      "https://www.counselhouse.org/news/karl-storz-u-s-unit-agrees-to-53m-settlement-over-alleged-device-kickbacks-and"
-     ]
-    },
-    {
-     "name": "Fifth Circuit concurrences in U.S. ex rel. Jackson v. Ventavia Research Group (Nov 13, 2026): Judges Willett and Elrod question whether the qui tam device violates Article II; four current Fifth Circuit judges have now publicly questioned qui tam constitutionality; Fifth Circuit still bound by Riley v. St. Luke's (2001 en banc); contrast Eleventh Circuit Zafirov (Sept 1, 2026) upholding qui tam and Gose summary reversal (Nov 12, 2026); possible circuit split and Supreme Court review",
-     "sources": [
-      "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
-      "https://www.jdsupra.com/legalnews/more-fifth-circuit-judges-question-the-2941022/",
-      "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o9vm/fifth-circuit-judges-signal-growing-appetite-to-revisit-constitutionality-of-fals/",
-      "https://doitforthecaselaw.com/decisions/eleventh-circuit-25-12009/"
-     ]
-    },
-    {
-     "name": "AI washing enforcement: SEC Enforcement Director David Woodcock (Oct 30, 2026 interviews with Reuters and Law360) signals continued scrutiny of corporate AI disclosures, both overstatements and omissions; template case Nate Inc. / Albert Saniger (SEC Litigation Release 26282, Apr 2025): raised over $42M claiming AI automated purchases, automation rate above 90% claimed vs. essentially zero percent alleged, contract workers manually completing orders; parallel DOJ criminal charges; company dissolved Jan 2023",
-     "sources": [
-      "https://www.debevoise.com/insights/publications/2026/11/sec-enforcement-director-signals-continued-scrutin",
-      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26282",
-      "https://www.sec.gov/files/preparing-quality-tcr.pdf"
-     ]
-    }
-   ],
-   "practice_note": "Fifth Circuit concurrences in U.S. ex rel. Jackson v. Ventavia Research Group (Nov 13, 2026) \u2014 Judges Willett and Elrod question whether the qui tam device violates Article II; four current Fifth Circuit judges have now publicly questioned qui tam constitutionality; panel did not decide the issue and the Fifth Circuit remains bound by Riley v. St. Luke's (2001 en banc); contrast Eleventh Circuit Zafirov (Sept 1, 2026) and Gose summary reversal (Nov 12, 2026); expect defendants to raise Article II challenges, brief Riley/Zafirov, and watch for a circuit split and Supreme Court review; Polansky dismissal power remains the law today"
-  },
-  {
-   "guid": "ep-67dfb80b-5153-47d0-a483-3308ccd3c9e2",
-   "slug": "against-the-fraud-daily-wednesday-december-2-2026-2026-12-02",
-   "title": "Against the Fraud Daily - Wednesday, December 2, 2026",
-   "date": "2026-12-02",
-   "duration_secs": 870,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-67dfb80b-5153-47d0-a483-3308ccd3c9e2.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-02-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-02.md",
-   "cases": [
-    {
-     "name": "BMW import entities (BMW of North America LLC, BMW Manufacturing Co. LLC, BMW Consolidated Services Co. LLC) \u2014 $23,722,920.43 FCA settlement (announced Dec 1, 2026, DOJ OPA): Apr 2017\u2013Dec 2023, told CBP X7 roof rails' country of origin was Mexico when BMW knew and agreed supplier Minth would manufacture them in China; avoided Section 301 duties; second allegation: knew roof rails contained Chinese aluminum extrusions but failed to declare certain roof rails subject to antidumping/countervailing duty orders; BMW personnel visited Minth facilities in China; settlement credited voluntary self-disclosure and payment of amounts owed; handled by DOJ Civil Division Commercial Litigation Branch Fraud Section + USAO E.D. Mich., with CBP Office of Assistant Chief Counsel and Commerce OIG; Trade Fraud Task Force (launched 2025); no qui tam relator named; allegations only, no determination of liability; first customs/trade FCA case in the series",
-     "sources": [
-      "https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties",
-      "https://www.reuters.com/business/autos-transportation/bmw-pay-237-million-over-us-customs-duties-x7-roof-rails-2026-12-01/",
-      "https://www.counselhouse.org/news/bmw-units-to-pay-23-7m-over-alleged-misstatement-of-origin-on-x7-roof-rails"
-     ]
-    },
-    {
-     "name": "SEC + CFTC whistleblower awards topped $350M in FY2026 (Nov 30, 2026 analysis): SEC $158M+ to 65 whistleblowers; CFTC $193M across 16 awards (up from 2 awards / $4.6M in FY2025); 10 CFTC awards totaling $150M+ in Q4 Jul\u2013Sep 2026; Nov 23, 2026 CFTC awards over $11M to 14 whistleblowers in a single scheme; Staryk/Fundsz award-claim windows run to Feb 22, 2027",
-     "sources": [
-      "https://www.whistleblowerllc.com/sec-cftc-whistleblower-awards-2026/",
-      "https://www.whistleblower.gov/node/5516"
-     ]
-    },
-    {
-     "name": "Fourth Circuit, U.S. ex rel. Day v. Boeing et al. (unpublished, Dec 1, 2026, Judge Toby J. Heytens) \u2014 affirmed E.D. Va. dismissal of Roger Charles Day Jr.'s qui tam against Boeing, Lockheed Martin, Raytheon, General Dynamics, Northrop Grumman (alleged sole-source DLA parts procurement fraud; filed June 7, 2023); DOJ intervened Nov 1, 2023 to dismiss under 31 U.S.C. 3730(c)(2)(A); district court first granted, then vacated under Polansky (2023) for lack of reasons, then dismissed again in 2025 (Judge Robert E. Payne) after DOJ supplied reasons; Fourth Circuit: no reversible error in dismissal or in denying Day's motions to remove the United States as a party / DOJ as counsel; Day is a federal inmate serving a 105-year sentence for wire fraud; unpublished = persuasive, not binding",
-     "sources": [
-      "https://news.bloombergtax.com/ip-law/justice-department-stops-bid-to-revive-defense-parts-fraud-suit",
-      "https://caselaw.findlaw.com/court/us-dis-crt-e-d-vir/117126966.html",
-      "https://www.wansom.ai/briefly/news/roger-c-day-jr-fourth-circuit-fca-appeal-dismissal_fcabdf10-64ac-4487-a844-39edbbd7fe49"
-     ]
-    },
-    {
-     "name": "Tech angle \u2014 CBP AI 'detective border': White House report 'The Great Transshipment Scam' (Aug 13, 2026, via Cooley/Law360 Oct 15, 2026) describes AI-enabled screening of shipment data, routing histories, product classifications to reveal 'inconsistencies that no human could catch at scale'; CBP uses 'the latest data analytics tools to uncover tariff evasion schemes' (undervaluation, misclassification, transshipment, AD/CVD violations, shell companies, double-dipping exemptions); Trade Fraud Task Force launched Aug 2025 (DOJ civil + criminal, DHS, CBP, HSI), surpassed $1B in civil and criminal recoveries; pattern case Ceratizit USA $54.4M (Dec 2025, largest customs FCA settlement to date, Taiwan transshipment of Chinese tungsten carbide, qui tam whistleblower received $9.75M)",
-     "sources": [
-      "https://www.cooley.com/-/media/cooley/pdf/2026-10-20-law360-importer-risk-rises-as-ai-enters-trade-fraud-enforcement.pdf",
-      "https://www.legal500.com/intelligence/united-states/criminal-law/doj%E2%80%99s-year%E2%80%91end-customs-fraud-enforcement-signals-what%E2%80%99s-ahead-in-2026",
-      "https://www.forensicrisk.com/news-and-insights/customs-fraud-enforcement-is-entering-a-new-phase"
-     ]
-    }
-   ],
-   "practice_note": "Fourth Circuit, U.S. ex rel. Day v. Boeing et al. (unpublished, Dec 1, 2026, Judge Toby J. Heytens) \u2014 affirmed E.D. Va. dismissal of Roger Charles Day Jr.'s qui tam against five defense contractors over the relator's objection; DOJ intervened Nov 1, 2023 to dismiss under 31 U.S.C. 3730(c)(2)(A); district court first granted, then vacated under Polansky (2023) for lack of reasons, then dismissed again in 2025 (Judge Robert E. Payne) after DOJ supplied reasons; Fourth Circuit: no reversible error; Polansky is not a rubber stamp but once the government supplies a reasoned basis courts sustain dismissal; the government is the dominant party and a relator cannot remove the United States or its counsel; same power applies whether the government enters a case to end it (Day) or dismisses a case it first declined (Jackson v. Ventavia); unpublished = persuasive, not binding; best protection for a relator is a specific, well-documented complaint"
-  },
-  {
-   "guid": "ep-b10983a1-4235-49d5-8641-c8505a383232",
-   "slug": "against-the-fraud-daily-thursday-december-3-2026-2026-12-03",
-   "title": "Against the Fraud Daily - Thursday, December 3, 2026",
-   "date": "2026-12-03",
-   "duration_secs": 895,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b10983a1-4235-49d5-8641-c8505a383232.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-03-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-03.md",
-   "cases": [
-    {
-     "name": "Albany bank fraud and identity theft conspiracy (announced Dec 2, 2026, N.D.N.Y.): Quayshaun Graham (35, Schenectady), Shahar Hassan (31, Palisades Park, NJ), Betrice Rucker (40, Mooresville, NC) arrested in alleged $5.2M+ nationwide scheme targeting banks and hundreds of account holders; impersonated wealthy individuals, set up accounts in victims' names, liquidated preexisting home equity lines of credit, obtained fraudulent loans, dumped proceeds into bogus accounts and transferred them out; scheme allegedly since 2018; case began when a TSA employee flagged a bag with fake IDs using eight stolen identities; seized Porsche Cayenne, Range Rover, two Mercedes, six-carat diamond ring; bank fraud conspiracy + aggravated identity theft charges (mandatory two-year consecutive term, fine up to $250,000); indictments are allegations only",
-     "sources": [
-      "https://www.justice.gov/usao-ndny/pr/media-advisory-news-conference-3",
-      "https://cwalbany.com/newsletter-daily/albany-federal-officials-announce-indictment-in-nationwide-bank-fraud-identity-theft-case-john-a-sarcone-iii-craig-tremaroli"
-     ]
-    },
-    {
-     "name": "Mount Vernon sweepstakes fraud (indictment unsealed Dec 2, 2026, S.D.N.Y.): nine Jamaican-born defendants (Bernard siblings Howard, Kenrick, Sandy; Reheem Anderson, Donte Clue, Renae Cross, Taval Whittaker, Brianna Honeyghan, Demi Moore) charged in $9M+ scheme targeting at least 16 elderly victims since Dec 2021; fake Publishers Clearing House prizes, phony taxes/fees, fake government correspondence; Howard Bernard used retired PCH executive's name and signed fabricated winning checks with it; victims incl. 77-year-old WV man ($3M+), 73-year-old PA man ($1M+), 83-year-old woman hospitalized after breakdown; mail/wire fraud + money laundering charges; Howard Bernard also aggravated identity theft; indictments are allegations only",
-     "sources": [
-      "https://www.justice.gov/usao-sdny/pr/nine-jamaican-born-individuals-charged-9-million-sweepstakes-fraud-scheme-targeting",
-      "https://www.lohud.com/story/news/crime/2026/12/02/fbi-busts-mount-vernon-based-sweepstakes-fraudsters-accused-of-stealing-9-million/93052112007/"
-     ]
-    },
-    {
-     "name": "Kitchen v. CFTC, No. 25-1098 (D.C. Cir. June 5, 2026) and Estate of Stephen M. Jennions v. CFTC, No. 25-1106 (D.C. Cir. July 28, 2026) \u2014 both upheld CFTC denials of whistleblower awards tied to the five-bank FX benchmark cases ($1.475B in penalties); original information must be specific, credible, timely and actually lead to the enforcement action; a Bloomberg article, not the tips, triggered the investigation; media-derived info doesn't count unless the tipster is the source; derivative-source argument failed for lack of evidence; lesson: file early, specifically, via formal TCR",
-     "sources": [
-      "https://law.justia.com/cases/federal/appellate-courts/cadc/25-1098/25-1098-2026-06-05.html",
-      "http://law.co/app/cases/9000004525/the-estate-of-stephen-m-jennions-v-cftc",
-      "https://www.jdsupra.com/legalnews/d-c-circuit-upholds-cftc-denial-of-4438298/"
-     ]
-    },
-    {
-     "name": "Tech angle \u2014 Dallas $370M bank account takeover conspiracy (N.D. Tex., indictment returned Aug 26, 2026, unsealed Nov 3, 2026): 14 defendants led by Muhamed Dieye, 35; spreadsheet of ~3,000 victims holding $373M+ (balances, not amount stolen); July 2023\u2013Nov 2024: obtained PII, produced/trafficked counterfeit IDs, impersonated victims, spoofed and SIM-swapped phone lines, intercepted security codes, used corrupt bank/telecom insiders; accounts at Truist, Bank of America, First Bank, Woodforest, JPMorgan Chase, Charles Schwab; attempted $2M wire to Emirates Islamic Bank; Dieye arrested at JFK boarding one-way flight to Malaysia; Diplomatic Security Service lead; defenses: carrier PIN/port freeze, hardware security keys, credit freeze",
-     "sources": [
-      "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-indicts-fourteen-defendants-370-million-nationwide-bank-account",
-      "https://www.privacyaffairs.com/bank-account-takeover-sim-swap-indictment/",
-      "https://www.amlift.tech/news/usao-ndtx-dieye-370m-bank-account-takeover-indictment-2026-11-03"
-     ]
-    }
-   ],
-   "practice_note": "Two D.C. Circuit decisions in 2026 upheld CFTC denials of whistleblower awards \u2014 Kitchen v. CFTC, No. 25-1098 (June 5, 2026) and Estate of Stephen M. Jennions v. CFTC, No. 25-1106 (July 28, 2026), both tied to the five-bank FX benchmark cases ($1.475B in penalties); original information must be derived from independent knowledge or analysis, not already known to the Commission from another source, and not derived exclusively from the news media unless the whistleblower is the source \u2014 and it must actually lead to the successful enforcement action; a general suspicion sent years before the investigation that the agency never sees or uses does not count even if it turns out right; file early, file specifically, file via a formal TCR, and document what was given and when"
-  },
-  {
-   "guid": "ep-5ab0ff24-4255-4cdb-bba0-877b94005c30",
-   "slug": "against-the-fraud-daily-friday-december-4-2026-2026-12-04",
-   "title": "Against the Fraud Daily - Friday, December 4, 2026",
-   "date": "2026-12-04",
-   "duration_secs": 754,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-5ab0ff24-4255-4cdb-bba0-877b94005c30.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-04-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-04.md",
-   "cases": [
-    {
-     "name": "Derichebourg Recycling USA Inc. pays $2M to settle FCA allegations (announced Dec 3, 2026, W.D. Okla.): Jan 2021 second-draw PPP loan application falsely represented the company was not affiliated with any other business under SBA regulation; because of the affiliation it did not qualify; loan approved, funded, then forgiveness sought and obtained from SBA; qui tam lawsuit in Oklahoma City federal court, government intervened, allegations to be dismissed as part of settlement; no admission of liability; SBA OIG + Office of General Counsel investigated; AUSA Ronald R. Gallegos prosecuted; announcement by U.S. Attorney Robert J. Troester; release does not name the affiliated business, the whistleblower, the loan amount, or the relator share; allegations only, no determination of liability; second-draw PPP limited to borrowers with no more than 300 employees including affiliates",
-     "sources": [
-      "https://www.justice.gov/usao-wdok/pr/texas-based-company-pays-2-million-settle-allegations-submitting-false-claim-obtain",
-      "https://wisevoter.com/world/us/ok/2026/12/03/derichebourg-recycling-2-million-ppp-loan-settlement"
-     ]
-    },
-    {
-     "name": "Coast Dental Services \u2014 M.D. Fla., Magistrate Judge Sean Flynn, Dec 2, 2026 order denying motion to dismiss; relator Dolos Analytics LLC (Delaware data analytics firm) filed qui tam Oct 2024 alleging Coast Dental Services + seven affiliates misrepresented employee counts to qualify for PPP loans; centralized business model, 100+ practices, shared ownership interests, management authority, economic interests; Oct 2026 Dolos voluntarily dismissed claims against five defendants, pursuing only second-round PPP claims (~$3M: Coast Dental $2M, Coast Dental of Georgia $915,700, Coast Dental of Texas $99,400; Georgia/Texas loans forgiven, Coast Dental's outstanding as of April amended complaint); defendants argued failure to plead fraud + FCA qui tam provisions unconstitutional \u2014 Flynn rejected both, finding sufficient FCA allegations and plausible affiliate status; government consented Dec 2 to partial dismissal without prejudice to the United States; ruling allows suit to proceed, does not establish fraud",
-     "sources": [
-      "https://www.beckersdental.com/dso-dpms/coast-dental-must-face-3m-pandemic-relief-fraud-lawsuit/",
-      "https://news.bloomberglaw.com/federal-contracting/florida-dentist-practice-must-defend-against-pandemic-fraud-suit"
-     ]
-    },
-    {
-     "name": "Tech angle \u2014 How affiliation gets proved from public records: state corporate registries (ownership, officers, boards) cross-referenced against SBA's published PPP loan data; shared officers/directors, overlapping addresses, common management, single brand, centralized business model as the evidence pattern; Dolos Analytics as data-miner relator model; SBA expanding Palantir software (announced July 14, 2026) using AI to surface leads and support criminal enforcement; 150,000+ pandemic borrowers suspended; DOJ FOCUS initiative (launched April 30, 2026) invites data miners to present methodology to Civil Fraud Section; qui tam filings record 1,297 in FY2025 (up from 980 in FY2024); DOJ FY2025: 200+ pandemic-related FCA settlements/judgments exceeding $230M; heightened Rule 9(b) pleading still applies \u2014 a statistical pattern is a lead, not a verdict",
-     "sources": [
-      "https://www.goodwinlaw.com/en/pdf/en/insights/publications/2026/08/alerts-practices-gie-sba-analytics-initiative-accelerate-relief-fraud-enforcement",
-      "https://www.hoyerlawgroup.com/ai-driven-data-mining-is-changing-who-can-blow-the-whistle-on-fraud/",
-      "https://news.bloombergtax.com/tax-management-memo/dojs-ppp-enforcement-is-evolving-is-your-company-prepared-yet"
-     ]
-    }
-   ],
-   "practice_note": "A data-built PPP case survives a motion to dismiss \u2014 Coast Dental Services, M.D. Fla. (Dec 2, 2026, Magistrate Judge Sean Flynn): Dolos Analytics LLC (data analytics firm) alleged Coast Dental Services + seven affiliates misrepresented employee counts for PPP loans; shared ownership, management authority, and economic interests across a 100+ practice enterprise pleaded with specifics survived dismissal and a constitutional challenge; affiliation is a pleading-stage fight decided on plausibility; Article II challenges to qui tam keep failing; voluntary narrowing to the strongest ~$3M in second-round loans is a viable strategy; government consent without prejudice preserves its own claims"
-  },
-  {
-   "guid": "ep-b2b21370-45ea-41be-b7ae-678d85e777ca",
-   "slug": "against-the-fraud-daily-saturday-december-5-2026-2026-12-05",
-   "title": "Against the Fraud Daily - Saturday, December 5, 2026",
-   "date": "2026-12-05",
-   "duration_secs": 796,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b2b21370-45ea-41be-b7ae-678d85e777ca.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-05-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-05.md",
-   "cases": [
-    {
-     "name": "Turbo Air Inc. pays $3M to settle FCA allegations (announced Dec 4, 2026, N.D. Tex., U.S. Attorney Ryan Raybould): $2M second-draw PPP loan in 2021, forgiven in full; government contended Turbo Air + related entities exceeded the applicable size standard, so it was not a qualified small business; qui tam by data-analytics firm ClearWater Metrics LLC, $300,000 share; handled by AUSA Najib Gazi + SBA Office of General Counsel attorney Amber Perez; Turbo Air cooperated; allegations only, no determination of civil liability; case No. 3:25-CV-1317-X; follows Derichebourg $2M (Dec 3) same pattern; SBA referred $100B in suspected fraudulent PPP/EIDL loans to IRS (Vance Nov 20, 2026 post); data-miner relator model (public PPP loan data + state corporate registries)",
-     "sources": [
-      "https://www.justice.gov/usao-ndtx/pr/commercial-refrigerator-manufacturer-settles-ppp-lawsuit-3-million",
-      "https://www.fsrmagazine.com/feature/why-the-book-isnt-closed-for-restaurants-on-covids-paycheck-protection-program/"
-     ]
-    },
-    {
-     "name": "CFTC Final Order No. 27-WB-02 (Dec 4, 2026) \u2014 Granted; whistleblower, case, and amount not disclosed per confidentiality; first CFTC award grant of FY2027; follows record FY2026 ($193M across 16 awards; $11M+ to 14 whistleblowers Nov 23, 2026); Fundsz/Staryk 90-day award-claim windows run to Feb 22, 2027",
-     "sources": [
-      "https://www.whistleblower.gov/orders"
-     ]
-    },
-    {
-     "name": "U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit Nov 13, 2026 (No. 24-40564, Judge Willett) \u2014 retaliation holding: FCA 3730(h) requires plausibly alleging (1) protected activity, (2) employer knowledge, (3) causation; Brook Jackson's reports concerned protocol deviations/regulatory violations, not fraud against the government, and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; lesson: complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to relator, not reached by government dismissal power",
-     "sources": [
-      "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
-      "https://www.jdsupra.com/legalnews/fifth-circuit-not-every-compliance-6905177/"
-     ]
-    },
-    {
-     "name": "Tech angle \u2014 The AI whistleblower protection gap: OpenAI fired three safety researchers Oct 1, 2026 (Jasmine Wang, Tomek Korbak, Mikita Balesni) for sharing confidential material with an outside AI safety org (WSJ report; OpenAI confirmed terminations); Korbak was OpenAI's technical liaison to METR/Redwood Research investigating July 2026 Hugging Face breach by OpenAI evaluation agents; David Robinson (led system cards/safety reports, ~3.5 years) resigned days later, said culture is broken, wrote in The Atlantic Oct 3, 2026; California AG Rob Bonta investigative subpoena Sept 30, 2026; Senate inquiries (Hawley, Blumenthal); Sanders/Casar bill to pause advanced development until federal regulator sets standards; California SB 53 protects disclosures of critical safety risk to AG/federal authority; Sen. Grassley AI Whistleblower Protection Act introduced, not law; no federal law protects private-sector AI safety workers sharing concerns with outside evaluators (WPA covers federal employees only; Dodd-Frank covers securities disclosures); contrast with FCA 3730(h) retaliation remedy",
-     "sources": [
-      "https://www.techtimes.com/articles/328891/20261012/openai-fired-three-researchers-who-kept-voluntary-safety-audits-running-no-law-protected-them.htm",
-      "https://portal.tds.net/news/read/article/the_associated_press-openai_fires_3_safety_researchers_in_dispute_over-ap/vendor/The%20Associated%20Press",
-      "https://explainx.ai/blog/openai-david-robinson-quits-culture-broken-safety-reports-2026"
-     ]
-    }
-   ],
-   "practice_note": "Not every compliance complaint is protected whistleblowing \u2014 U.S. ex rel. Jackson v. Ventavia Research Group, Fifth Circuit (Nov 13, 2026, No. 24-40564, Judge Willett): FCA 3730(h) retaliation requires plausibly alleging protected activity, employer knowledge, and causation; Brook Jackson's protocol/regulatory complaints did not connect to government fraud and employer knowledge of fraud-directed activity was not plausibly alleged; same-day firing after FDA contact was \"suspicious\" but could not fill pleading gaps; complaints must connect in their own words to false claims against the government and put the employer on notice; retaliation claim is personal to the relator, not reached by the government's dismissal power"
-  },
-  {
-   "guid": "ep-dd149830-a900-43d6-aa2c-4b6e672ed121",
-   "slug": "against-the-fraud-daily-sunday-december-6-2026-2026-12-06",
-   "title": "Against the Fraud Daily - Sunday, December 6, 2026",
-   "date": "2026-12-06",
-   "duration_secs": 830,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-dd149830-a900-43d6-aa2c-4b6e672ed121.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-06-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-06.md",
-   "cases": [
-    {
-     "name": "SEC v. Freedom Holding Corp. and CEO Timur Turlov (civil fraud charges filed Dec 4, 2026, S.D.N.Y. No. 26-CV-10652, Litigation Release No. 26699) \u2014 since at least 2019, Freedom allegedly misled investors about its overseas brokerage business, claiming access to U.S. IPO shares (including Airbnb) it never obtained; never obtained a single IPO share of the 264 it claimed; failed to execute trades for millions of IPO shares and billions of other U.S. shares; listed nonexistent securities on customer statements, charged commissions, improperly recognized hundreds of millions in commission revenue; failed to record liabilities; value of U.S. shares owed to customers rose from ~$400M in 2020 to almost $4B in 2026; SEC seeks injunctions, disgorgement with prejudgment interest, civil penalties, officer-and-director bar against Turlov; Turlov also charged with misleading auditors; Freedom denies allegations, says no customer or investor suffered harm; shares fell ~25% Dec 4, wiping out ~$2.8B market value; Turlov elected FIDE president Sept 2026 (110-85 over Wadim Rosenstein); Hindenburg Research Aug 15, 2023 report flagged fake revenue and non-execution of trades (former executive quote); board-commissioned external review (Morgan Lewis + Forensic Risk Alliance, Jan 25, 2024) found allegations not supported by evidence; SEC questioning since 2021; Wells notice March 2026; 65-page complaint; civil charges only, no court ruling",
-     "sources": [
-      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
-      "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04",
-      "http://www.fool.com/investing/2026/12/05/freedom-holding-stock-just-crashed-25-after-an-sec-lawsuit-here-s-what-shareholders-need-to-know/",
-      "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
-      "https://www.sec.gov/Archives/edgar/data/924805/000092480524000010/ex991frhc-externalreviewpr.htm"
-     ]
-    },
-    {
-     "name": "Galata Chemicals LLC (subsidiary of Artek Surfin Chemicals Ltd.) agrees to pay $2,902,879 to resolve FCA allegations (announced Dec 4, 2026, USAO D.N.J.) \u2014 Feb 2021 PPP loan of $1,999,900, certified no more than 300 employees, but counting foreign affiliates headcount exceeded 300; loan forgiven principal + interest; relator K3 Analytics LLC (data analytics firm) receives ~$290,287 (10%); case U.S. ex rel. K3 Analytics LLC v. Galata Chemicals LLC (D.N.J.); allegations only, no determination of liability; Galata cooperated; third PPP settlement in three days after Derichebourg (Dec 3) and Turbo Air (Dec 4)",
-     "sources": [
-      "https://courtscast.com/us-galata-chemicals-ppp-false-claims-settlement/",
-      "https://wisevoter.com/world/us/nj/2026/12/04/galata-chemicals-settles-ppp-loan-false-claims-case",
-      "https://courtpls.com/"
-     ]
-    },
-    {
-     "name": "Operation Ghostbusters \u2014 DOJ Fraud Section and FBI with Kenyan authorities arrested five suspects in Kenya in a 'ghost student' scheme that stole $1.8M in federal student aid through fraudulent applications using stolen identities; sixth suspect sought; student aid fraud is a WHIP priority area",
-     "sources": [
-      "https://courtpls.com/"
-     ]
-    },
-    {
-     "name": "CFTC final rule approved Sept 11, 2026 (Release No. 9297-26, Rule 165.9(d)) \u2014 30% presumption for whistleblower awards of $5M or less, subject to Commission discretion and regulatory factors, modeled on SEC Rule 21F-6(c), effective 30 days after Federal Register publication; context: FY2026 record $193M across 16 awards, 1,695 tips/complaints/referrals, 107 award applications, first FY2027 grant Dec 4 (Final Order No. 27-WB-02); presumption governs amount, not eligibility \u2014 Kitchen/Jennions original-source denials (D.C. Cir. June 5, 2026) still apply",
-     "sources": [
-      "https://www.cftc.gov/PressRoom/PressReleases/9297-26",
-      "https://www.jdsupra.com/legalnews/the-desk-december-edition-9055932/",
-      "https://www.whistleblowerllc.com/sec-cftc-whistleblower-awards-2026/",
-      "https://thewellermengroup.com/cftc-denies-whistleblower-payout-as-dc-circuit-narrows-original-source-rule/"
-     ]
-    },
-    {
-     "name": "Tech angle \u2014 How a phantom-share fraud gets found and proved: short-seller forensic research (Hindenburg 2023, former executive, Belize IPO pipeline) plus regulatory trade reconciliation: customer statements vs. exchange executions, clearing and custody records; commission revenue vs. trades actually executed; running liability ledger ($400M to $4B); lesson that a company-commissioned external review clearing the company (Jan 2024) is not a regulatory finding; SEC whistleblower program pays 10-30%",
-     "sources": [
-      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
-      "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04",
-      "https://www.sec.gov/Archives/edgar/data/924805/000092480524000010/ex991frhc-externalreviewpr.htm"
-     ]
-    }
-   ],
-   "practice_note": "CFTC 30% presumption for smaller whistleblower awards \u2014 final rule approved Sept 11, 2026 (Release No. 9297-26, Rule 165.9(d)): presumption of a 30% award when the maximum possible award is $5M or less, subject to Commission discretion and regulatory factors, modeled on SEC Rule 21F-6(c); context is a record FY2026 ($193M across 16 awards, 1,695 tips, 107 applications) and the first FY2027 grant Dec 4; the presumption governs amount, not eligibility \u2014 Kitchen/Jennions original-source denials (D.C. Cir. June 5, 2026) still apply; for the biggest cases the Commission still weighs the usual factors"
-  },
-  {
-   "guid": "ep-666dac48-7336-4226-8246-fdfbfa8f8ad1",
-   "slug": "against-the-fraud-daily-monday-december-7-2026-2026-12-07",
-   "title": "Against the Fraud Daily - Monday, December 7, 2026",
-   "date": "2026-12-07",
-   "duration_secs": 767,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-666dac48-7336-4226-8246-fdfbfa8f8ad1.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-07-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-07.md",
-   "cases": [
-    {
-     "name": "Emylee Thai / ApolloMDx LLC \u2014 returned from Vietnam to S.D. Tex. (DOJ announced Dec 4, 2026); superseding indictment alleges ~$142M false Medicare genetic-testing claims Dec 2019\u2013May 2022, medically unnecessary, kickback-induced, fabricated doctors' orders, ~$95M paid; separate indictment alleges directing remote deletion of seized-device data; allegedly cut GPS ankle monitor and fled by private plane to Vietnam on false identity; sixth FBI Most Wanted Fraudsters return; indictment is allegation only, presumed innocent",
-     "sources": [
-      "https://www.justice.gov/usao-sdtx/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
-      "https://kxno.iheart.com/content/2026-12-04-fbis-most-wanted-fraudster-returned-to-us-after-cutting-off-ankle-monitor-fleeing-to-vietnam/"
-     ]
-    },
-    {
-     "name": "Dr. Richard Keech \u2014 pleaded guilty Dec 3, 2026 to one count health care fraud; medical director for Blue Cross Hospice and Atlantica Management; false terminal-illness certifications May 2021\u2013Oct 2025, ~$10.1M Medicare loss, 94% live discharges; sentencing Aug 5, 2027, max 10 years",
-     "sources": [
-      "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
-      "https://www.justice.gov/usao-cdca/pr/former-medical-director-north-hollywood-hospice-companies-pleads-guilty-101-million"
-     ]
-    },
-    {
-     "name": "Tech angle \u2014 laboratory/genetic-testing fraud analytics: claim-level patterns, ordering-provider mismatches, fabricated orders, kickback trails; CMS Center for Program Integrity advanced analytics, >$73.2M lab payment denials and ~$38.8M suspensions in 2026",
-     "sources": [
-      "https://www.cms.gov/files/document/cpi-genetic-testing-fraud-scheme-factsheet.pdf",
-      "https://www.justice.gov/usao-sdtx/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme"
-     ]
-    }
-   ],
-   "practice_note": "Sen. Grassley Nov 24, 2026 letter challenging DOJ September 2026 policy to consider/revisit dismissal of declined qui tam cases, citing Crescent Dunes ($275M Treasury grant allegation; DOJ declined June 2023, moved to dismiss Nov 2024, granted July 2025 without merits ruling, appeal pending); post-declination dismissal historically <0.3% of nearly 5,000 cases 2020\u20132025; DOJ response due Dec 8, 2026"
-  },
-  {
-   "guid": "ep-3ca62467-2aa0-41d4-b298-6b79e8bf59bf",
-   "slug": "against-the-fraud-daily-tuesday-december-8-2026-2026-12-08",
-   "title": "Against the Fraud Daily - Tuesday, December 8, 2026",
-   "date": "2026-12-08",
-   "duration_secs": 741,
-   "hosts": [
-    "Alex",
-    "Jordan"
-   ],
-   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-3ca62467-2aa0-41d4-b298-6b79e8bf59bf.mp3",
-   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
-   "transcript_path": "transcripts/2026-12-08-against-the-fraud-daily.md",
-   "notes_path": "episodes/2026-12-08.md",
-   "cases": [
-    {
-     "name": "31 foreign nationals indicted in alleged ACA enrollment fraud scheme (W.D. Mo., announced Dec 7, 2026)",
-     "amount": "~$730M Treasury premium payments; at least $9M alleged commissions",
-     "source": "https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme"
-    },
-    {
-     "name": "Rhythm Management Group / Rhonda Bray FCA settlement with factual admissions (S.D.N.Y., announced Dec 7, 2026)",
-     "amount": "$7.5M plus interest",
-     "source": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-75-million-settlement-diagnostic-testing-facility-and-its-former"
-    }
-   ],
-   "practice_note": "Rhythm Management Group $7.5M FCA settlement with extensive factual admissions \u2014 remote cardiac monitoring claims listed a frequently empty Brooklyn office as place of service (Feb 2017\u2013Apr 2021), New York rate about five times Maryland/D.C.; a real service can carry a false payment-condition field, and admissions change follow-on risk"
-  }
- ]
+  ]
 }
