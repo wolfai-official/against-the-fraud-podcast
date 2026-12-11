@@ -1030,6 +1030,36 @@
     }
    ],
    "practice_note": "DOJ Dec 3, 2026 AI compliance guidance: no new legal obligations, ECCP three questions applied to AI, delegation does not insulate, governance facts bear on FCA scienter, memo cites qui tam provision 31 U.S.C. 3730; technical uncertainty need not delay self-disclosure consideration"
+  },
+  {
+   "guid": "ep-784be654-c23d-4717-b5de-1e2515f63edc",
+   "slug": "against-the-fraud-daily-friday-december-11-2026-2026-12-11",
+   "title": "Against the Fraud Daily - Friday, December 11, 2026",
+   "date": "2026-12-11",
+   "duration_secs": 774,
+   "hosts": [
+    "Alex",
+    "Jordan"
+   ],
+   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-784be654-c23d-4717-b5de-1e2515f63edc.mp3",
+   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+   "transcript_path": "transcripts/2026-12-11-against-the-fraud-daily.md",
+   "notes_path": "episodes/2026-12-11.md",
+   "cases": [
+    {
+     "name": "IRS record whistleblower award (unnamed taxpayer offshore tax shelter)",
+     "amount": "more than $310M award; more than $1B recovered",
+     "relator": "Three anonymous whistleblowers",
+     "source": "https://www.businesswire.com/news/home/20261208414912/en/Whistleblowers-Receive-Record-Over-%24310-Million-Payment-from-IRS-Largest-Known-Whistleblower-Award-in-U.S.-History"
+    },
+    {
+     "name": "Basden Steel Corporation and Big B Crane, LLC",
+     "amount": "$11,690,943.53",
+     "relator": "SITBD, LLC",
+     "source": "https://www.justice.gov/usao-ndtx/pr/north-texas-construction-companies-settle-ppp-lawsuit-116-million"
+    }
+   ],
+   "practice_note": "Fourth Circuit, United States ex rel. Day v. Boeing (Dec 1, 2026, unpublished): relator cannot remove United States/entire DOJ for alleged agency complicity; no property interest before judgment; Polansky dismissal deference"
   }
  ]
 }
