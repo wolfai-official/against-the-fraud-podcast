@@ -1060,6 +1060,36 @@
     }
    ],
    "practice_note": "Fourth Circuit, United States ex rel. Day v. Boeing (Dec 1, 2026, unpublished): relator cannot remove United States/entire DOJ for alleged agency complicity; no property interest before judgment; Polansky dismissal deference"
+  },
+  {
+   "guid": "ep-b31e2d22-125c-4aa8-aef5-7a972e408fa0",
+   "slug": "against-the-fraud-daily-saturday-december-12-2026-2026-12-12",
+   "title": "Against the Fraud Daily - Saturday, December 12, 2026",
+   "date": "2026-12-12",
+   "duration_secs": 756,
+   "hosts": [
+    "Alex",
+    "Jordan"
+   ],
+   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b31e2d22-125c-4aa8-aef5-7a972e408fa0.mp3",
+   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+   "transcript_path": "transcripts/2026-12-12-against-the-fraud-daily.md",
+   "notes_path": "episodes/2026-12-12.md",
+   "cases": [
+    {
+     "name": "Creaghan Harry (telemedicine companies)",
+     "amount": "more than $784M billed; more than $247M paid",
+     "relator": "Jury conviction, D.N.J. Dec 9, 2026; sentencing Apr 22, 2027",
+     "source": "https://oig.hhs.gov/fraud/enforcement/telemedicine-company-owner-convicted-of-784m-medicare-fraud-for-durable-medicine-equipment-scheme/"
+    },
+    {
+     "name": "Alicia Hiller / Lifeline Recruiting, Inc.",
+     "amount": "$11,470,148 restitution; $603,692 forfeiture; 6 months",
+     "relator": "Guilty plea Mar 2025; sentenced Dec 9, 2026",
+     "source": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud"
+    }
+   ],
+   "practice_note": "DOJ/SDNY Health Care Fraud Task Force announced Dec 10, 2026: joint USAO SDNY + Health Care Fraud Section, 10th Strike Force location, corporate health care fraud and laundering through financial channels; self-disclosure protocol and parallel-proceedings implications for relators"
   }
  ]
 }
