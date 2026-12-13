@@ -1090,6 +1090,36 @@
     }
    ],
    "practice_note": "DOJ/SDNY Health Care Fraud Task Force announced Dec 10, 2026: joint USAO SDNY + Health Care Fraud Section, 10th Strike Force location, corporate health care fraud and laundering through financial channels; self-disclosure protocol and parallel-proceedings implications for relators"
+  },
+  {
+   "guid": "ep-c127f308-e8c3-4cee-9dfd-1a7cf483ea5c",
+   "slug": "against-the-fraud-daily-sunday-december-13-2026-2026-12-13",
+   "title": "Against the Fraud Daily - Sunday, December 13, 2026",
+   "date": "2026-12-13",
+   "duration_secs": 722,
+   "hosts": [
+    "Alex",
+    "Jordan"
+   ],
+   "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-c127f308-e8c3-4cee-9dfd-1a7cf483ea5c.mp3",
+   "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+   "transcript_path": "transcripts/2026-12-13-against-the-fraud-daily.md",
+   "notes_path": "episodes/2026-12-13.md",
+   "cases": [
+    {
+     "name": "Jason Pallante fake presidential fundraising conviction (D.D.C., Dec 11, 2026)",
+     "amount": "about $700,000 diverted",
+     "relator": "Jury conviction: 3 mail fraud + 4 wire fraud counts; sentencing Apr 20, 2027",
+     "source": "https://www.justice.gov/usao-dc/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential"
+    },
+    {
+     "name": "eClinicalWorks declined cyber qui tam settlement (M.D. Ga., trial July 2026; reported Dec 10, 2026)",
+     "amount": "reportedly $14.96M to government + $15.1M relators' counsel fees",
+     "relator": "Three IT specialists; DOJ declined 2021",
+     "source": "https://www.arnoldporter.com/en/perspectives/blogs/fca-qui-notes/posts/2026/12/rare-cyber-fca-trial-ends-in-settlement"
+    }
+   ],
+   "practice_note": "White Ink Brain Clinic (S.D. Cal., Judge Huie, reported Dec 11, 2026): DOJ intervened then obtained Polansky dismissal of qui tam alleging unnecessary Medicare billing; government may dismiss over relator objection if it intervened sometime, with notice/hearing under Rule 41; intervention can mean shutdown, so build record early and protect terms/retaliation claim"
   }
  ]
 }
