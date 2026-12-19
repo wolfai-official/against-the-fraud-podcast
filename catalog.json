@@ -1240,6 +1240,42 @@
         }
       ],
       "practice_note": "Settlement arithmetic: Sattler payment about 2.34x loan face amount is not a damages finding; treble damages plus per-claim penalties at judgment vs negotiated discounts; missing denominators and relator-share ranges 15-25% intervened / 25-30% declined"
+    },
+    {
+      "guid": "ep-49fc314f-7815-4db4-8e7b-c676edcade30",
+      "slug": "against-the-fraud-daily-saturday-december-19-2026-2026-12-19",
+      "title": "Against the Fraud Daily - Saturday, December 19, 2026",
+      "date": "2026-12-19",
+      "duration_secs": 923,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-49fc314f-7815-4db4-8e7b-c676edcade30.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-19-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-19.md",
+      "cases": [
+        {
+          "name": "Brenda Lee Lopez (Medicare lab testing fraud guilty plea)",
+          "amount": "$9,087,013 billed / $2,117,994 paid",
+          "relator": "",
+          "source": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare"
+        },
+        {
+          "name": "Thurman v. United States / Heartland Plastic Surgery (8th Cir. dismissal affirmed)",
+          "amount": "",
+          "relator": "Tracie Thurman and Kathleen Kelly-Diblasi",
+          "source": "https://rulesofcivilprocedure.com/opinions/federal/11450781-tracie-thurman-v-united-states/"
+        },
+        {
+          "name": "Deuschel v. Newsom et al. (hearing opportunity)",
+          "amount": "",
+          "relator": "Michael Deuschel",
+          "source": "https://news.bloomberglaw.com/federal-contracting/california-medicaid-whistleblower-must-get-hearing-court-says"
+        }
+      ],
+      "practice_note": "3730(c)(2)(A) hearing: written briefing can satisfy (Thurman), no opportunity at all cannot (Deuschel); expressly request live hearing, identify prejudice, preserve constitutional claims, file before public disclosure"
     }
   ]
 }
