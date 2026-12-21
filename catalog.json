@@ -1312,6 +1312,42 @@
         }
       ],
       "practice_note": "First-to-file material-elements test: earlier Pennsylvania nationwide-scheme complaint barred later Maryland qui tam; adding facilities/defendants is not materially different; jurisdictional in 4th Cir. vs nonjurisdictional in 3rd"
+    },
+    {
+      "guid": "ep-5f730de1-1231-4e9b-ba13-3600fb871a16",
+      "slug": "against-the-fraud-daily-monday-december-21-2026-2026-12-21",
+      "title": "Against the Fraud Daily - Monday, December 21, 2026",
+      "date": "2026-12-21",
+      "duration_secs": 1024,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-5f730de1-1231-4e9b-ba13-3600fb871a16.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-21-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-21.md",
+      "cases": [
+        {
+          "name": "Veloxis Pharmaceuticals (Envarsus XR kickback settlement)",
+          "amount": "$34.45 million",
+          "relator": "Toulsor1, Inc.",
+          "source": "https://portal.ct.gov/ag/press-releases/2026-press-releases/veloxis-settlement"
+        },
+        {
+          "name": "TotalCare ER Benbrook/Denton (FEHBP COVID-19 test billing settlement)",
+          "amount": "$4.9 million",
+          "relator": "",
+          "source": "https://www.justice.gov/usao-ndtx/pr/north-texas-emergency-rooms-and-owners-agree-pay-nearly-5-million-resolve-false-claims"
+        },
+        {
+          "name": "United States ex rel. Zafirov v. Florida Medical Associates (remand, Vesting/Take Care)",
+          "amount": "",
+          "relator": "Clarissa Zafirov",
+          "source": "https://www.jdsupra.com/legalnews/suit-challenging-the-false-claims-act-s-6837758"
+        }
+      ],
+      "practice_note": "Zafirov remand: Appointments Clause resolved by 11th Cir.; Vesting/Take Care remain; U.S. and relator argue severance of limits on government control, not dismissal, if unconstitutional; preserve arguments and brief remedy"
     }
   ]
 }
