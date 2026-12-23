@@ -1378,6 +1378,42 @@
         }
       ],
       "practice_note": "Admissions architecture: GWC enrollment/kickback/incident-to admissions and Philips DPA admissions vs allegations-only civil remainder; enrollment materiality, phoenix-company continuity, supervision facts, headline vs collectability in bankruptcy"
+    },
+    {
+      "guid": "ep-6926a67e-4517-4861-a362-cb2c69cf41e5",
+      "slug": "against-the-fraud-daily-wednesday-december-23-2026-2026-12-23",
+      "title": "Against the Fraud Daily - Wednesday, December 23, 2026",
+      "date": "2026-12-23",
+      "duration_secs": 862,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-6926a67e-4517-4861-a362-cb2c69cf41e5.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-23-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-23.md",
+      "cases": [
+        {
+          "name": "Attending Home Care Services LLC (Wage Parity / Medicaid settlement)",
+          "amount": "$4 million ($2.1M wages + $1.9M Medicaid FCA)",
+          "relator": "Qui tam filed 2017 E.D.N.Y.; share not stated",
+          "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-4-million-home-health-agency-underpaying-aides"
+        },
+        {
+          "name": "Axel Royal, LLC (PPP affiliation settlement)",
+          "amount": "$1,728,215.37",
+          "relator": "GNGH2, Inc.",
+          "source": "https://www.justice.gov/usao-ndok/pr/tulsa-company-agrees-pay-over-17-million-resolve-false-claims-act-allegations-relating"
+        },
+        {
+          "name": "United States ex rel. LaGatta v. Midwest Urological Group (causing vs conspiracy)",
+          "amount": "",
+          "relator": "Lorine LaGatta",
+          "source": "https://fcablog.sidley.com/2026/12/21/court-draws-line-between-causing-and-conspiring-in-fca-claims-against-alleged-kickback-broker/"
+        }
+      ],
+      "practice_note": "LaGatta: causing-submission claim against kickback broker dismissed under Rule 9(b) without link to particular claim; conspiracy survived on shared aim and overt acts; Article II challenge rejected"
     }
   ]
 }
