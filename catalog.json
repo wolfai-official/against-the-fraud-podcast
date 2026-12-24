@@ -1414,6 +1414,48 @@
         }
       ],
       "practice_note": "LaGatta: causing-submission claim against kickback broker dismissed under Rule 9(b) without link to particular claim; conspiracy survived on shared aim and overt acts; Article II challenge rejected"
+    },
+    {
+      "guid": "ep-06dc5e56-9358-4719-b0bf-0dabcf5f3d05",
+      "slug": "against-the-fraud-daily-thursday-december-24-2026-2026-12-24",
+      "title": "Against the Fraud Daily - Thursday, December 24, 2026",
+      "date": "2026-12-24",
+      "duration_secs": 1047,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-06dc5e56-9358-4719-b0bf-0dabcf5f3d05.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-24-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-24.md",
+      "cases": [
+        {
+          "name": "Devereux Foundation (Medicaid psychiatric residential treatment settlement)",
+          "amount": "$7,750,000",
+          "relator": "Not stated",
+          "source": "https://www.justice.gov/usao-edpa/pr/devereux-foundation-pay-775-million-resolve-allegations-related-psychiatric"
+        },
+        {
+          "name": "Block Inc. / Cash App (Bank Secrecy Act deferred prosecution agreement)",
+          "amount": "$964,432,110",
+          "relator": "No whistleblower role announced",
+          "source": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+        },
+        {
+          "name": "FinCEN whistleblower final rule",
+          "amount": "10-30% of collected penalties",
+          "relator": "",
+          "source": "https://home.treasury.gov/news/press-releases/sb0719"
+        },
+        {
+          "name": "United States ex rel. Hirsch v. Tubi Connect Inc. (alternate remedy share)",
+          "amount": "",
+          "relator": "V.B. Hirsch",
+          "source": "https://www.hklaw.com/en/insights/publications/2026/12/no-strings-court-wont-reserve-false-claims-act-relators-share?pdf=1"
+        }
+      ],
+      "practice_note": "Hirsch: DOJ dismissal under 3730(c)(2)(A)/Rule 41(a)(1) with prejudice as to relator; court refused to reserve alternate-remedy share under 3730(c)(5) and declined unripe share decision"
     }
   ]
 }
