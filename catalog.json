@@ -1456,6 +1456,35 @@
         }
       ],
       "practice_note": "Hirsch: DOJ dismissal under 3730(c)(2)(A)/Rule 41(a)(1) with prejudice as to relator; court refused to reserve alternate-remedy share under 3730(c)(5) and declined unripe share decision"
+    },
+    {
+      "guid": "ep-b7e14964-0c41-48ff-8647-5b5c03e8124f",
+      "slug": "against-the-fraud-daily-friday-december-25-2026-2026-12-25",
+      "title": "Against the Fraud Daily - Friday, December 25, 2026",
+      "date": "2026-12-25",
+      "duration_secs": 843,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-b7e14964-0c41-48ff-8647-5b5c03e8124f.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-25-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-25.md",
+      "cases": [
+        {
+          "name": "Karl Storz Endoscopy-America Inc.",
+          "amount": "$53M",
+          "relator": "Victoria Browning and Charissa Shalat",
+          "source": "https://www.justice.gov/usao-nj/pr/medical-device-company-pay-53-million-resolve-false-claims-act-allegations-relating"
+        },
+        {
+          "name": "Christophe Rivoire (CFTC consent order)",
+          "amount": "$180,000 penalty and eight-year ban",
+          "source": "https://www.cftc.gov/PressRoom/PressReleases/9340-26"
+        }
+      ],
+      "practice_note": "U.S. ex rel. Pacira BioSciences v. QuVa Pharma (1st Cir. Dec. 23, 2026): public disclosure bar, bundled billing, and original source material addition for competitor relators"
     }
   ]
 }
