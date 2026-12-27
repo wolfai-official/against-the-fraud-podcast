@@ -1508,6 +1508,41 @@
         }
       ],
       "practice_note": "Guidehouse Inc. v. Continental Casualty Co. (E.D. Va. Sept. 29, 2026): insurer must cover $7.6M FCA qui tam settlement and CID costs; deliberate-acts exclusion, executive-officer imputation, final adjudication, unallocated settlement"
+    },
+    {
+      "guid": "ep-eea0ff30-7adc-4f06-ac79-52587e126e7c",
+      "slug": "against-the-fraud-daily-sunday-december-27-2026-2026-12-27",
+      "title": "Against the Fraud Daily - Sunday, December 27, 2026",
+      "date": "2026-12-27",
+      "duration_secs": 872,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-eea0ff30-7adc-4f06-ac79-52587e126e7c.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-27-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-27.md",
+      "cases": [
+        {
+          "name": "Ibrahim Bashir Abdi / North Home Health Care LLC (Minnesota Medicaid Housing Stabilization Services guilty plea)",
+          "amount": "$3.4M billed, $3.2M paid",
+          "source": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services"
+        },
+        {
+          "name": "American Maplan Corporation (Second Draw PPP affiliation settlement)",
+          "amount": "$1,273,673",
+          "relator": "Blockquote, Inc.",
+          "source": "https://www.justice.gov/usao-ks/pr/kansas-company-agrees-pay-over-12-million-resolve-false-claims-act-allegations-involving"
+        },
+        {
+          "name": "United States ex rel. Martin v. Commercial Diving Academy (11th Cir. Rule 60(b) timeliness)",
+          "amount": "",
+          "relator": "Christopher R. Martin",
+          "source": "https://www.govinfo.gov/content/pkg/USCOURTS-ca11-26-10903/pdf/USCOURTS-ca11-26-10903-0.pdf"
+        }
+      ],
+      "practice_note": "Martin (11th Cir. Dec. 22, 2026, unpublished): Rule 60(b) motion filed more than two years after qui tam dismissal held untimely; counsel suspension predated dismissal; court expressed no opinion on alternate-remedy share of claimed Treasury savings"
     }
   ]
 }
