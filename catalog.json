@@ -1543,6 +1543,39 @@
         }
       ],
       "practice_note": "Martin (11th Cir. Dec. 22, 2026, unpublished): Rule 60(b) motion filed more than two years after qui tam dismissal held untimely; counsel suspension predated dismissal; court expressed no opinion on alternate-remedy share of claimed Treasury savings"
+    },
+    {
+      "guid": "ep-f0a4e470-d917-4016-89e7-230bae08778c",
+      "slug": "against-the-fraud-daily-monday-december-28-2026-2026-12-28",
+      "title": "Against the Fraud Daily - Monday, December 28, 2026",
+      "date": "2026-12-28",
+      "duration_secs": 986,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-f0a4e470-d917-4016-89e7-230bae08778c.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-28-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-28.md",
+      "cases": [
+        {
+          "name": "Sharon Jackson (Indianapolis daycare CCDF/CACFP fraud sentencing)",
+          "amount": "$664,296.07 restitution ordered; ~$352,879.60 CCDF funds",
+          "source": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud"
+        },
+        {
+          "name": "Dempsey Spears (Medicare psychotherapy fraud sentencing)",
+          "amount": "$1,206,189.96 restitution ordered",
+          "source": "https://www.justice.gov/usao-sdtx/pr/clinic-owner-sentenced-multimillion-dollar-fraud-scheme-involving-non-existent"
+        },
+        {
+          "name": "Dustin Marshall York and Vince Carter / Discover DME (Medicare/TRICARE kickback sentencing)",
+          "amount": "$989,777.68 restitution ordered",
+          "source": "https://www.justice.gov/usao-wdok/pr/oklahoma-city-pair-ordered-serve-prison-time-and-pay-989000-restitution-medicare-fraud"
+        }
+      ],
+      "practice_note": "WHIP vs qui tam timing: $10,000-$30,000 discretionary award at criminal charging (daycare a stated priority, meaningful participants excluded, original firsthand information) vs percentage of civil recovery years later; forum mapping at intake; SEC FY2026 delay/cooperation lessons"
     }
   ]
 }
