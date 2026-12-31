@@ -1633,6 +1633,30 @@
         }
       ],
       "practice_note": "Retaliation vs qui tam tracks; protected-activity and adverse-action chronologies, decision-maker knowledge, workload records, seal drafting"
+    },
+    {
+      "guid": "ep-995d4130-5d69-4b1a-96e9-f995d777ebc3",
+      "slug": "against-the-fraud-daily-thursday-december-31-2026-2026-12-31",
+      "title": "Against the Fraud Daily - Thursday, December 31, 2026",
+      "date": "2026-12-31",
+      "duration_secs": 702,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-995d4130-5d69-4b1a-96e9-f995d777ebc3.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2026-12-31-against-the-fraud-daily.md",
+      "notes_path": "episodes/2026-12-31.md",
+      "cases": [
+        {
+          "name": "United States ex rel. John Oot v. WGACA, LLC / What Goes Around Comes Around and Seth Weisser (customs and wildlife complaint-in-intervention)",
+          "amount": "More than $30M in customs duties and FWS inspection fees alleged",
+          "relator": "John Oot",
+          "source": "https://www.justice.gov/usao-sdny/pr/us-attorney-files-suit-against-luxury-secondhand-goods-retailer-and-its-ceo-customs"
+        }
+      ],
+      "practice_note": "Intervention after nearly 7 years under seal; relator share 15-25%; customs reverse-payment pleading (obligation, entry, false record, materiality); healthcare self-disclosure pilot through Apr 22, 2027"
     }
   ]
 }
