@@ -1657,6 +1657,30 @@
         }
       ],
       "practice_note": "Intervention after nearly 7 years under seal; relator share 15-25%; customs reverse-payment pleading (obligation, entry, false record, materiality); healthcare self-disclosure pilot through Apr 22, 2027"
+    },
+    {
+      "guid": "ep-6f92a4ab-1ff9-4bac-8e70-f6b334d00413",
+      "slug": "against-the-fraud-daily-friday-january-1-2027-2027-01-01",
+      "title": "Against the Fraud Daily - Friday, January 1, 2027",
+      "date": "2027-01-01",
+      "duration_secs": 862,
+      "hosts": [
+        "Alex",
+        "Jordan"
+      ],
+      "audio_url": "https://muse.ai/podcasts/media/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab/ep-6f92a4ab-1ff9-4bac-8e70-f6b334d00413.mp3",
+      "feed_url": "https://muse.ai/podcasts/feed/1296615416870816/5da72c16-813d-4986-a7f7-014d18b94fab",
+      "transcript_path": "transcripts/2027-01-01-against-the-fraud-daily.md",
+      "notes_path": "episodes/2027-01-01.md",
+      "cases": [
+        {
+          "name": "DOJ National Fraud Enforcement Division first-year results",
+          "amount": "more than $8B alleged fraud in charged cases",
+          "relator": null,
+          "source": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results"
+        }
+      ],
+      "practice_note": "September 18, 2026 Justice Manual revisions: guidance alone cannot premise FCA violation; dismissal assessment in every declination, re-evaluated later; meritless factor broadened"
     }
   ]
 }
